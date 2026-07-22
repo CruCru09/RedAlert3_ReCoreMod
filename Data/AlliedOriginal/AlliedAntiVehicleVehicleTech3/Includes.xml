@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 幻影坦克 GameObject -->
+		<Include type="all" source="AlliedAntiVehicleVehicleTech3.xml" />
+		
+		<!-- 幻影坦克 COL残骸 -->
+		<Include type="all" source="AlliedAntiVehicleVehicleTech3_Collapse.xml" />
+		
+		<!-- 幻影坦克 SKL -->
+		<Include type="all" source="Art/AlliedAntiVehicleVehicleTech3_SKL.w3x" />
+		
+		<!-- 幻影坦克 SKN -->
+		<Include type="all" source="Art/AlliedAntiVehicleVehicleTech3_SKN.w3x" />
+		
+		<!-- 幻影坦克 MOVA 动画 -->
+		<Include type="all" source="Art/AlliedAntiVehicleVehicleTech3_MOVA.w3x" />
+		
+		<!-- 幻影坦克 IDLA 动画 -->
+		<Include type="all" source="Art/AlliedAntiVehicleVehicleTech3_IDLA.w3x" />
+		
+		<!-- 幻影坦克 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+	</Includes>
+</AssetDeclaration>

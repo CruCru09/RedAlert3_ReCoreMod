@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+	<AudioFile id="SOV_LargeBear_BodyFalla" File="AUDIO:Units/Ursa Major/SOV_LargeBear_BodyFalla.wav" GUIPreset="Default" />
+	<AudioFile id="SOV_LargeBear_BodyFallb" File="AUDIO:Units/Ursa Major/SOV_LargeBear_BodyFallb.wav" GUIPreset="Default" />
+	<AudioFile id="SOV_LargeBear_BodyFallc" File="AUDIO:Units/Ursa Major/SOV_LargeBear_BodyFallc.wav" GUIPreset="Default" />
+	<AudioFile id="SOV_LargeBear_BodyFalld" File="AUDIO:Units/Ursa Major/SOV_LargeBear_BodyFalld.wav" GUIPreset="Default" />
+
+	<AudioFile id="SUBigBe_footStepa" File="AUDIO:Units/Ursa Major/SUBigBe_footStepa.wav" GUIPreset="Default" />
+	<AudioFile id="SUBigBe_footStepb" File="AUDIO:Units/Ursa Major/SUBigBe_footStepb.wav" GUIPreset="Default" />
+	<AudioFile id="SUBigBe_footStepc" File="AUDIO:Units/Ursa Major/SUBigBe_footStepc.wav" GUIPreset="Default" />
+	<AudioFile id="SUBigBe_footStepd" File="AUDIO:Units/Ursa Major/SUBigBe_footStepd.wav" GUIPreset="Default" />
+	<AudioFile id="SUBigBe_footStepe" File="AUDIO:Units/Ursa Major/SUBigBe_footStepe.wav" GUIPreset="Default" />
+	<AudioFile id="SUBigBe_footStepf" File="AUDIO:Units/Ursa Major/SUBigBe_footStepf.wav" GUIPreset="Default" />
+	<AudioFile id="SUBigBe_footStepg" File="AUDIO:Units/Ursa Major/SUBigBe_footStepg.wav" GUIPreset="Default" />
+	<AudioFile id="SUBigBe_footSteph" File="AUDIO:Units/Ursa Major/SUBigBe_footSteph.wav" GUIPreset="Default" />
+	<AudioFile id="SUBigBe_footStepi" File="AUDIO:Units/Ursa Major/SUBigBe_footStepi.wav" GUIPreset="Default" />
+	<AudioFile id="SUBigBe_footStepj" File="AUDIO:Units/Ursa Major/SUBigBe_footStepj.wav" GUIPreset="Default" />
+
+	<AudioFile id="SUBear_footstepa" File="AUDIO:Units/Ursa Major/SUBear_footstepa.wav" GUIPreset="Default" />
+	<AudioFile id="SUBear_footstepb" File="AUDIO:Units/Ursa Major/SUBear_footstepb.wav" GUIPreset="Default" />
+	<AudioFile id="SUBear_footstepc" File="AUDIO:Units/Ursa Major/SUBear_footstepc.wav" GUIPreset="Default" />
+	<AudioFile id="SUBear_footstepd" File="AUDIO:Units/Ursa Major/SUBear_footstepd.wav" GUIPreset="Default" />
+	<AudioFile id="SUBear_footstepe" File="AUDIO:Units/Ursa Major/SUBear_footstepe.wav" GUIPreset="Default" />
+	<AudioFile id="SUBear_footstepf" File="AUDIO:Units/Ursa Major/SUBear_footstepf.wav" GUIPreset="Default" />
+	<AudioFile id="SUBear_footstepg" File="AUDIO:Units/Ursa Major/SUBear_footstepg.wav" GUIPreset="Default" />
+	<AudioFile id="SUBear_footsteph" File="AUDIO:Units/Ursa Major/SUBear_footsteph.wav" GUIPreset="Default" />
+
+	<AudioFile id="WIFootS_dirtA01" File="AUDIO:Units/Ursa Major/WIFootS_dirtA01.wav" GUIPreset="Default" />
+	<AudioFile id="WIFootS_dirtA02" File="AUDIO:Units/Ursa Major/WIFootS_dirtA02.wav" GUIPreset="Default" />
+	<AudioFile id="WIFootS_dirtA03" File="AUDIO:Units/Ursa Major/WIFootS_dirtA03.wav" GUIPreset="Default" />
+	<AudioFile id="WIFootS_dirtA04" File="AUDIO:Units/Ursa Major/WIFootS_dirtA04.wav" GUIPreset="Default" />
+	<AudioFile id="WIFootS_dirtA05" File="AUDIO:Units/Ursa Major/WIFootS_dirtA05.wav" GUIPreset="Default" />
+	<AudioFile id="WIFootS_dirtA06" File="AUDIO:Units/Ursa Major/WIFootS_dirtA06.wav" GUIPreset="Default" />
+	<AudioFile id="WIFootS_dirtA07" File="AUDIO:Units/Ursa Major/WIFootS_dirtA07.wav" GUIPreset="Default" />
+	<AudioFile id="WIFootS_dirtA08" File="AUDIO:Units/Ursa Major/WIFootS_dirtA08.wav" GUIPreset="Default" />
+
+	<AudioFile id="SUBearL_pawImpact1a" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact1a.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_pawImpact1b" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact1b.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_pawImpact1c" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact1c.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_pawImpact1d" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact1d.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_pawImpact1e" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact1e.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_pawImpact1f" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact1f.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_pawImpact1g" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact1g.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_pawImpact1h" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact1h.wav" GUIPreset="Default" />
+
+	<AudioFile id="SUBearL_pawImpact2a" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact2a.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_pawImpact2b" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact2b.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_pawImpact2c" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact2c.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_pawImpact2d" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact2d.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_pawImpact2e" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact2e.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_pawImpact2f" File="AUDIO:Units/Ursa Major/SUBearL_pawImpact2f.wav" GUIPreset="Default" />
+
+	<AudioFile id="SUBearL_swipea" File="AUDIO:Units/Ursa Major/SUBearL_swipea.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_swipeb" File="AUDIO:Units/Ursa Major/SUBearL_swipeb.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_swipec" File="AUDIO:Units/Ursa Major/SUBearL_swipec.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_swiped" File="AUDIO:Units/Ursa Major/SUBearL_swiped.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_swipee" File="AUDIO:Units/Ursa Major/SUBearL_swipee.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_swipef" File="AUDIO:Units/Ursa Major/SUBearL_swipef.wav" GUIPreset="Default" />
+
+	<AudioFile id="SUBearL_voiAttacka" File="AUDIO:Units/Ursa Major/SUBearL_voiAttacka.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiAttackb" File="AUDIO:Units/Ursa Major/SUBearL_voiAttackb.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiAttackc" File="AUDIO:Units/Ursa Major/SUBearL_voiAttackc.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiAttackd" File="AUDIO:Units/Ursa Major/SUBearL_voiAttackd.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiAttacke" File="AUDIO:Units/Ursa Major/SUBearL_voiAttacke.wav" GUIPreset="Default" />
+
+	<AudioFile id="SUBearL_voiSelecta" File="AUDIO:Units/Ursa Major/SUBearL_voiSelecta.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiSelectb" File="AUDIO:Units/Ursa Major/SUBearL_voiSelectb.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiSelectc" File="AUDIO:Units/Ursa Major/SUBearL_voiSelectc.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiSelectd" File="AUDIO:Units/Ursa Major/SUBearL_voiSelectd.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiSelecte" File="AUDIO:Units/Ursa Major/SUBearL_voiSelecte.wav" GUIPreset="Default" />
+
+	<AudioFile id="SUBearL_voiMovea" File="AUDIO:Units/Ursa Major/SUBearL_voiMovea.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiMoveb" File="AUDIO:Units/Ursa Major/SUBearL_voiMoveb.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiMovec" File="AUDIO:Units/Ursa Major/SUBearL_voiMovec.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiMoved" File="AUDIO:Units/Ursa Major/SUBearL_voiMoved.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiMovee" File="AUDIO:Units/Ursa Major/SUBearL_voiMovee.wav" GUIPreset="Default" />
+
+	<AudioFile id="SUBearL_voiDieFalla" File="AUDIO:Units/Ursa Major/SUBearL_voiDieFalla.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiDieFallb" File="AUDIO:Units/Ursa Major/SUBearL_voiDieFallb.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiDieWatea" File="AUDIO:Units/Ursa Major/SUBearL_voiDieWatea.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiDieWateb" File="AUDIO:Units/Ursa Major/SUBearL_voiDieWateb.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiDieWatec" File="AUDIO:Units/Ursa Major/SUBearL_voiDieWatec.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiDieWated" File="AUDIO:Units/Ursa Major/SUBearL_voiDieWated.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiDieWatee" File="AUDIO:Units/Ursa Major/SUBearL_voiDieWatee.wav" GUIPreset="Default" />
+	<AudioFile id="SUBearL_voiDieWatef" File="AUDIO:Units/Ursa Major/SUBearL_voiDieWatef.wav" GUIPreset="Default" />
+</AssetDeclaration>

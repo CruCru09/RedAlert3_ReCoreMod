@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 声音 -->
+		<Include type="all" source="Sounds/SoundEffects.xml" />
+	</Includes>
+</AssetDeclaration>

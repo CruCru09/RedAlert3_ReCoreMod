@@ -1,0 +1,369 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<!-- 世纪轰炸机 炸弹爆炸 地面特效 -->
+	<FXList id="FX_ALL_CenturyBomber_BombExplosionGround">
+		<NuggetList>
+      <ParticleSystem	Particle="AlliedBombExplosionStreaks"/>
+      <ParticleSystem	Particle="AlliedBombExplosionShockwave"/>
+      <ParticleSystem	Particle="AlliedBombExplosionLight"/>
+      <ParticleSystem	Particle="AlliedBombExplosionFire"/>
+      <ParticleSystem	Particle="AlliedBombExplosionFireMushroom"/>
+      <ParticleSystem	Particle="AlliedBombExplosionFlash"/>
+      <ParticleSystem	Particle="AlliedBombExplosionGlow"/>
+      <ParticleSystem	Particle="AlliedBombExplosionSmoke"/>
+      <ParticleSystem	Particle="AlliedBombExplosionSmokeGround"/>
+      <ParticleSystem	Particle="AlliedBombExplosionSmokeMushroom"/>
+      <ParticleSystem	Particle="AlliedBombExplosionAfterFire"/>
+	  
+			<ParticleSystem
+				Particle="GermanImpactLrgBeams"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GermanImpactLrgBeams02"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GermanImpactLrgBeamsAir"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GermanImpactDirt"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Sparks"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Debris"
+				OrientToObject="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+      <!-- Water FX -->
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWake"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWaterMist"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <Sound Value="ALL_CenturyBomber_BombExplosion" />
+			<ForceFeedback Event="DefaultBombExplode" />
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "15" >
+      </TerrainScorch>
+		</NuggetList>
+	</FXList>
+
+  <!-- 世纪轰炸机 炸弹爆炸 地面特效 Vet -->
+  <FXList id="FX_ALL_CenturyBomber_BombExplosionGround_Vet">
+    <NuggetList>
+      <ParticleSystem	Particle="AlliedBombExplosionBits_Vet"/>
+      <ParticleSystem	Particle="AlliedBombExplosionStreaks_Vet"/> 
+      <ParticleSystem	Particle="AlliedBombExplosionShockwave_Vet"/>
+      <ParticleSystem	Particle="AlliedBombExplosionLight_Vet"/>
+      <ParticleSystem	Particle="AlliedBombExplosionFire_Vet"/>
+      <ParticleSystem	Particle="AlliedBombExplosionFireMushroom_Vet"/>
+      <ParticleSystem	Particle="AlliedBombExplosionFlash_Vet"/>
+      <ParticleSystem	Particle="AlliedBombExplosionGlow"/>
+      <ParticleSystem	Particle="AlliedBombExplosionSmoke"/>
+      <ParticleSystem	Particle="AlliedBombExplosionSmokeGround"/>
+      <ParticleSystem	Particle="AlliedBombExplosionSmokeMushroom"/>
+      <ParticleSystem	Particle="AlliedBombExplosionAfterFire"/>
+	  
+			<ParticleSystem
+				Particle="GermanImpactLrgBeams"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GermanImpactLrgBeams02"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GermanImpactLrgBeamsAir"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GermanImpactDirt"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Sparks"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Debris"
+				OrientToObject="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+      <!-- Water FX -->
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWake"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWaterMist"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <Sound Value="ALL_CenturyBomber_BombExplosion" />
+      <ForceFeedback Event="DefaultBombExplode" />
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "15" >
+      </TerrainScorch>
+    </NuggetList>
+  </FXList>
+  
+	<!-- 盟军小型质子炮击中特效 -->
+  <FXList id="FX_AlliedGunshipProtonHitSmall">
+    <NuggetList>
+      <Sound Value="ALL_Gunship_ColliderCannonExploMS" />
+      <ParticleSystem	Particle="FXAlliedGunshipProton01Small"/>
+      <ParticleSystem	Particle="FXAlliedGunshipProton02Small"/>
+      <ParticleSystem	Particle="FXAlliedGunshipProton03Small"/>
+      <ParticleSystem	Particle="FXAlliedGunshipProton04Small"/>
+      <ParticleSystem	Particle="FXAlliedGunshipProton05Small"/>
+      <ParticleSystem	Particle="FXAlliedGunshipProton06Small"/>
+      <ParticleSystem	Particle="FXAlliedGunshipProtonFlashSmall"/>
+      <ParticleSystem	Particle="FXAlliedGunshipProtonCoreSmall"/>
+      <ParticleSystem	Particle="FXAlliedGunshipProtonDistSmall"/>
+      <ParticleSystem	Particle="FXAlliedGunshipProtonSWSmall"/>
+    </NuggetList>
+  </FXList>
+  
+	<!-- 盟军IFV导弹发射特效 -->
+  <FXList id="FX_AlliedIFVMissileFire">
+    <NuggetList>
+      <ParticleSystem
+		Particle="AlliedMissileFlash"
+		OrientToObject="true">
+		<Offset x="-5.0" y="0.0" z="0.0" />
+      </ParticleSystem>
+      <ParticleSystem
+		Particle="AlliedMissileFire"
+		OrientToObject="true" >
+		<Offset x="-5.0" y="0.0" z="0.0" />
+      </ParticleSystem>
+      <ParticleSystem
+		Particle="AlliedMissileIFVLight"
+		OrientToObject="true" />
+      <ParticleSystem
+		Particle="Damage_Smoke"
+		OrientToObject="true" >
+		<Offset x="-5.0" y="0.0" z="0.0" />
+      </ParticleSystem>
+    </NuggetList>
+  </FXList>
+  
+	<!-- 盟军导弹击中地面特效 A版本 -->
+	<FXList id="FX_ALL_MissilesBomber_ExplosionA">
+		<NuggetList>
+      <ParticleSystem	Particle="AlliedBombExplosionStreaks"/>
+      <ParticleSystem	Particle="AlliedBombExplosionShockwave"/>
+      <ParticleSystem	Particle="AlliedBombExplosionLight"/>
+      <ParticleSystem	Particle="AlliedBombExplosionFire"/>
+      <ParticleSystem	Particle="AlliedBombExplosionFireMushroom"/>
+      <ParticleSystem	Particle="AlliedBombExplosionFlash"/>
+      <ParticleSystem	Particle="AlliedBombExplosionGlow"/>
+      <ParticleSystem	Particle="AlliedBombExplosionSmoke"/>
+      <ParticleSystem	Particle="AlliedBombExplosionSmokeGround"/>
+      <ParticleSystem	Particle="AlliedBombExplosionSmokeMushroom"/>
+      <ParticleSystem	Particle="AlliedBombExplosionAfterFire"/>
+			<ParticleSystem
+				Particle="GermanImpactLrgBeamsAir"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GermanImpactLrgBeams02"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GermanImpactLrgBeams"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+      <Sound Value="ALL_CenturyBomber_BombExplosion" />
+			<ForceFeedback Event="DefaultBombExplode" />
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "15" >
+      </TerrainScorch>
+	  
+      <!-- Water FX -->
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWake"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWaterMist"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+		</NuggetList>
+	</FXList>
+	
+	<!-- 盟军标枪士兵导弹爆炸 -->
+	<FXList id="FX_ALL_JavelinSoldier_MissileExplosion">
+		<NuggetList>
+      <ParticleSystem
+				Particle="SovietFlakHitFlash"
+				OrientToObject = "true"/>
+      <ParticleSystem
+				Particle="SovietFlakHitSmoke"
+				OrientToObject = "true"/>
+      <ParticleSystem
+				Particle="SovietFlakHitEmbers"
+				OrientToObject = "true"/>
+      <ParticleSystem
+				Particle="SovietFlakHitLight"
+				OrientToObject = "true"/>
+      <ParticleSystem
+				Particle="SovietDieSmoke"
+				OrientToObject = "true"/>
+      <ParticleSystem
+				Particle="Damage_Sparks"
+				OrientToObject = "true"/>
+      <ParticleSystem
+				Particle="Damage_Embers"
+				OrientToObject = "true"/>
+      <Sound Value="ALL_JavelinSoldier_MissileExplosion" />
+		</NuggetList>
+  </FXList>
+  
+  <!-- 盟军战斗机子弹击中 -->
+  <FXList id="FX_AircraftBulletHitAllied">
+    <NuggetList>
+      <ParticleSystem
+				Particle="BulletHitAlliesAASpark"
+				Ricochet="true" />
+      <ParticleSystem
+				Particle="BulletHitAlliesAAFlash"
+				Ricochet="true" />
+      <ParticleSystem
+				Particle="BulletHitAlliesAAEmbers"
+				Ricochet="true" />
+      <ParticleSystem
+				Particle="SovietFlakHitLight"
+				OrientToObject = "true"/>
+      <ParticleSystem
+				Particle="AlliedAircraftHitSmoke"
+				OrientToObject = "true"/>
+      <ParticleSystem
+				Particle="AlliedAircraftHitEmbers"
+				OrientToObject = "true"/>
+      <Sound Value="Impact_Bullet" />
+    </NuggetList>
+  </FXList>
+  
+  <!-- 陆地单位死亡特效 盟军 -->
+  <FXList id="FX_ALL_ChieftanDie_Small">
+    <NuggetList>
+		<Sound Value="RA3VehicleExplosionMedium" />
+		<Sound Value="Event_TankExplosion_MS" />
+      <ParticleSystem Particle="FXFire05_Small">
+        <Offset x="0.0" y="0.0" z="20.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="AlliedDieRays">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="AlliedDieFlash">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="AlliedDieGlow">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="DieSmoke">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="DieSmoke02">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="FX_ChieftanDie_Fire">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+	<ParticleSystem Particle="FX_BuildingScatterSmoke_DustSlave">
+		<Offset x="0.0" y="0.0" z="0.0"/>
+	</ParticleSystem>
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "25" >
+      </TerrainScorch>
+
+			<ViewShake 
+				Type = "SUBTLE" />
+    </NuggetList>
+  </FXList>
+  
+ 
+  <!-- 空军单位死亡特效 盟军 -->
+	<FXList id="FX_ALL_VindicatorDieNew">
+		<NuggetList>
+			<!-- <Sound Value="RA3VehicleExplosionMedium" /> moved to collapse and dying OCL's -->
+			<Sound RequiredSourceModelConditions="FLYING" Value="ALL_Vindicator_VoiceFalling"/>
+			<ParticleSystem Particle="AlliedDieRays">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+			<ParticleSystem Particle="AlliedDieFlash">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+			<ParticleSystem Particle="AlliedDieGlow">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+			<ParticleSystem Particle="AlliedDieSmoke">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+			<ParticleSystem Particle="AlliedDieSmoke02">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+			<ParticleSystem Particle="FXFire05_Small">
+				<Offset x="0.0" y="0.0" z="20.0"/>
+			</ParticleSystem>
+			<ParticleSystem Particle="FX_ChieftanDie_Fire">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+				<TerrainScorch
+					Type		= "TERRAIN_MAPPED"
+					Radius		= "25" >
+				</TerrainScorch>
+		</NuggetList>
+  </FXList>
+</AssetDeclaration>

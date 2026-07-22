@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 天启坦克 GameObject -->
+		<Include type="all" source="SovietAntiVehicleVehicleTech3.xml" />
+		
+		<!-- 天启坦克 炮弹抛射体 -->
+		<Include type="all" source="SovietAntiVehicleVehicleTech3Projectile.xml" />
+		
+		<!-- 天启坦克 移动 -->
+		<Include type="all" source="Locomotor.xml" />
+		
+		<!-- 天启坦克 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- 残骸代码 -->
+		<Include type="all" source="SovietAntiVehicleVehicleTech3_Collapse.xml" />
+		
+		<!-- 天启坦克 SKL -->
+		<Include type="all" source="Art/SovietAntiVehicleVehicleTech3_SKL.w3x" />
+		
+		<!-- 天启坦克 MOVA -->
+		<Include type="all" source="Art/SovietAntiVehicleVehicleTech3_MOVA.w3x" />
+	</Includes>
+</AssetDeclaration>

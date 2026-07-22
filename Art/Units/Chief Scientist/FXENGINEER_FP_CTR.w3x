@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<W3DContainer
+		id="FXENGINEER_FP"
+		Hierarchy="FXENGINEER_FP">
+		<SubObject
+			SubObjectID="PLANE02"
+			BoneIndex="2">
+			<RenderObject>
+				<Mesh>FXENGINEER_FP.PLANE02</Mesh>
+			</RenderObject>
+		</SubObject>
+		<SubObject
+			SubObjectID="PLANE01"
+			BoneIndex="1">
+			<RenderObject>
+				<Mesh>FXENGINEER_FP.PLANE01</Mesh>
+			</RenderObject>
+		</SubObject>
+	</W3DContainer>
+</AssetDeclaration>

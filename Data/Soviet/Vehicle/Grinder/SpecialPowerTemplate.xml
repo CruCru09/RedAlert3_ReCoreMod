@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<SpecialPowerTemplate
+		id="SpecialPower_TriggerNitrousBoost"
+		ReloadTime="10s"
+		TargetType="NONE"
+		NameOfVoiceNameToUseAsInitiateIntendToDoVoice="voiceNitroBoost"
+		PreventConditions="NO_SPECIAL_ABILITY UNDER_FROZEN INSIDE_GARRISON"/>
+</AssetDeclaration>

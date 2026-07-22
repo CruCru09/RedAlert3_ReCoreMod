@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- There is no guarantee that the extracted animation is correct! - Bibber -->
+	<W3DAnimation id="FXHEALINGAURA_DIE" Hierarchy="FXHEALINGAURA" NumFrames="16" FrameRate="30">
+		<Channels>
+			<ChannelScalar Pivot="1" Type="Visibility" FirstFrame="0">
+				<Frame>1.000000</Frame>
+				<Frame>0.988763</Frame>
+				<Frame>0.956551</Frame>
+				<Frame>0.907110</Frame>
+				<Frame>0.843435</Frame>
+				<Frame>0.768523</Frame>
+				<Frame>0.686120</Frame>
+				<Frame>0.598473</Frame>
+				<Frame>0.509329</Frame>
+				<Frame>0.421682</Frame>
+				<Frame>0.338530</Frame>
+				<Frame>0.264367</Frame>
+				<Frame>0.200693</Frame>
+				<Frame>0.151251</Frame>
+				<Frame>0.119039</Frame>
+				<Frame>0.107802</Frame>
+			</ChannelScalar>
+		</Channels>
+	</W3DAnimation>
+</AssetDeclaration>

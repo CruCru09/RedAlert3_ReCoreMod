@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
+	<Tags></Tags>
+	<Includes>
+    <Include
+		type="instance"
+		source="DATA:BaseObjects/BaseCollapsingObject.xml" />
+	</Includes>
+	<GameObject
+		id="ReCore_Bus01_Collapse"
+		inheritFrom="BaseCollapsingObject" 
+		EditorName="ReCore_Bus01_Collapse">
+		<Draws>
+			<DynamicsDraw 
+			id="ModuleTag_Draw" 
+			Collision="INTERCOLLIDING"
+			FlingPerturbation="2"
+			Explodiness="5" >
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model 
+						Name="Bus01_CoL" />
+					<Texture
+						Original="Bus"
+						New="Bus_Col" />	
+
+				<xi:include
+					href="DATA:Includes/VehicleCollapseParticles/AlliedVehicleCollapseParticles.xml"
+					xpointer="xmlns(n=uri:ea.com:eala:asset) xpointer(/n:AlliedVehicleCollapseParticles/child::*)" />
+					
+				</ModelConditionState>
+
+				<BoneVolumes>
+
+<BoneVolume BoneName="BONE_D_01" Mass="74725" Spinniness="3.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="47.0984" HalfSizeY="10.9918" HalfSizeZ="14.2561" >
+		<Translation x="0.239258" y="0.0292118" z="0.0" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_02" Mass="276" Spinniness="3.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="4.56662" HalfSizeY="4.3783" HalfSizeZ="1.36528" >
+		<Translation x="28.1676" y="11.0165" z="4.35821" />
+		<Rotation x="0.707107" y="0.0" z="0.0" w="0.707107" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_03" Mass="276" Spinniness="3.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="4.56662" HalfSizeY="4.3783" HalfSizeZ="1.36528" >
+		<Translation x="-19.454" y="11.0165" z="4.35821" />
+		<Rotation x="0.707107" y="0.0" z="0.0" w="0.707107" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_04" Mass="276" Spinniness="3.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="4.56662" HalfSizeY="4.3783" HalfSizeZ="1.36528" >
+		<Translation x="27.8265" y="-8.19302" z="4.35821" />
+		<Rotation x="0.707107" y="0.0" z="0.0" w="0.707107" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_05" Mass="276" Spinniness="3.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="4.56662" HalfSizeY="4.3783" HalfSizeZ="1.36528" >
+		<Translation x="-19.4535" y="-8.19302" z="4.35821" />
+		<Rotation x="0.707107" y="0.0" z="0.0" w="0.707107" />
+	</Box>
+</BoneVolume>
+
+				</BoneVolumes>
+			<Lifetime
+				Delay="5s"
+				FadeTime="4s" />
+		</DynamicsDraw>
+	</Draws>
+	
+	<Behaviors>
+		<LifetimeUpdate
+			id="ModuleTag_LifeTime"
+			MinLifetime="8s"
+			MaxLifetime="10s" />	
+		<SlowDeath
+			id="ModuleTag_Death"
+			SinkDelay="1s"
+			SinkRate="1.5"
+			DestructionDelay="8s">
+			<DieMuxData
+				DeathTypes="ALL" />
+		</SlowDeath>
+	</Behaviors>
+	
+</GameObject>
+</AssetDeclaration>

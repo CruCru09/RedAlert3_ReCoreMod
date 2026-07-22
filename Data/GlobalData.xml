@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 通用武器 -->
+		<Include type="all" source="GlobalData/Weapon.xml" />
+		
+		<!-- 通用特效组 -->
+		<Include type="all" source="GlobalData/FXList.xml" />
+		
+		<!-- 通用特殊能力模板 [包括协议] -->
+		<Include type="all" source="GlobalData/SpecialPowerTemplates.xml" />
+		
+		<!-- 盟军特效组 -->
+		<Include type="all" source="GlobalData/FXListAllied.xml" />
+		
+		<!-- 帝国特效组 -->
+		<Include type="all" source="GlobalData/FXListJapan.xml" />
+		
+		<!-- 苏联特效组 -->
+		<Include type="all" source="GlobalData/FXListSoviet.xml" />
+		
+		<!-- ShaderOverrides -->
+		<Include type="all" source="GlobalData/ShaderOverrides.xml" />
+		
+		<!-- 护甲 -->
+		<Include type="all" source="GlobalData/Armor.xml" />
+		
+		<!-- 通用命令集 -->
+		<Include type="all" source="GlobalData/LogicCommandSet.xml" />
+	</Includes>
+</AssetDeclaration>

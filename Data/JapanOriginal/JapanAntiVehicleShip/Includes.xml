@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 薙刀巡洋舰 -->
+		<Include type="all" source="JapanAntiVehicleShip.xml" />
+		
+		<!-- SKL -->
+		<Include type="all" source="Art/JapanAntiVehicleShip_SKL.w3x" />
+		
+		<!-- SKN -->
+		<Include type="all" source="Art/JapanAntiVehicleShip_SKN.w3x" />
+		
+		<!-- 移动 -->
+		<Include type="all" source="Locomotor.xml" />
+		
+		<!-- 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+	</Includes>
+</AssetDeclaration>

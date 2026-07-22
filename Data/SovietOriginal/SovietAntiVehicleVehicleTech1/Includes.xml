@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 铁锤坦克 炮弹抛射体 -->
+		<Include type="all" source="SovietAntiVehicleVehicleTech1TankProjectile.xml" />
+		
+		<!-- 铁锤坦克 特殊能力 -->
+		<Include type="all" source="SpecialPowerTemplates.xml" />
+	</Includes>
+</AssetDeclaration>

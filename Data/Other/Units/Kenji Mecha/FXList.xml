@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <FXList id="FX_JAP_KenjiMechaDie">
+	<NuggetList>
+      <ParticleSystem	Particle="SovietV4RocketExplosion"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionShockwave"/>      
+      <ParticleSystem	Particle="SovietV4RocketExplosionFlash"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireMushroom" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionFire" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmoke" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeMushroom" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeGround" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionLight" />
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "25" >
+      </TerrainScorch>
+
+      <!-- Water FX -->
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWake" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWaterMist" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>      
+
+      <Sound Value="RA3VehicleExplosionLarge" />
+
+			<ForceFeedback Event="V4MissleExplosionRumble" />
+			
+		</NuggetList> 
+  </FXList>
+</AssetDeclaration>

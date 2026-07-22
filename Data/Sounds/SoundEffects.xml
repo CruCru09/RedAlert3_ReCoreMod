@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Tags />
+	<Includes>
+		<Include
+			type="instance"
+			source="DATA:SageXml/Sounds/BaseSoundEffect.xml" />
+	</Includes>
+
+<!--
+voiceAlert
+voiceAttack
+voiceAttackAfterMoving 				//Attack an target which is not in range of your weapons
+voiceAttackAir
+voiceAttackCharge
+voiceAttackGarrisonedStructure
+voiceAttackMachine
+voiceAttackStructure
+voiceBombard
+voiceBuildResponse					//"It'll look real nice when it's done"
+voiceCaptureBuildingComplete		//"We have their building"
+voiceCombatDrop
+voiceCombineWithHorde
+voiceCreated
+voiceDefectingAway					//I am ceasing to be owned by you now
+voiceDefectingTowards				//I am now being owned by you
+voiceDeliverRing
+voiceDesperateAttack
+voiceDock
+voiceEnter
+voiceEnterHostile
+voiceFear
+voiceFullyCreated
+voiceGarrison
+voiceGetHealed
+voiceGuard
+voiceLowFuel						//Airplane can't find an airport to refuel at
+voiceMove
+voiceMoveOverWalls  				//Currently broken, never plays
+voiceMoveToCamp
+voiceMoveToHigherGround
+voiceMoveWhileAttacking
+voiceNoBuild						//"Can't do that, sir"
+voicePrimaryWeaponMode
+voiceRapidFire
+voiceRepair							//"Could use a little touchup"
+voiceRetreatToCastle
+voiceSalvage
+voiceSecondaryWeaponMode			//"Grabbing a flashbang"
+voiceSelect
+voiceSelectBattle
+voiceSelectIdleWorker
+voiceSelectUnderConstruction
+voiceSendToSlaughterhouse
+voiceStartCharging					//Mumakil trumpet
+voiceSupply							//"Resuming supply chain"
+voiceTaskComplete
+voiceTertiaryWeaponMode
+voiceUnload							//"Everybody out"
+
+voiceEnterStateAttack
+voiceEnterStateAttackAfterMoving		
+voiceEnterStateAttackAir
+voiceEnterStateAttackCharge
+voiceEnterStateAttackGarrisonedStructure
+voiceEnterStateAttackMachine
+voiceEnterStateAttackStructure
+voiceEnterStateMove
+voiceEnterStateMoveOverWalls
+voiceEnterStateMoveToCamp
+voiceEnterStateMoveToHigherGround
+voiceEnterStateMoveWhileAttacking
+voiceEnterStateRetreatToCastle
+
+		//Special voices which must only work when targetting or interacting with a specific type of object
+voiceAttackUnit						//Special voice for attacking a specific type of unit e.g. attacking an Orca
+voiceCreatedFrom					//Special voice for being created from a specific type of production building e.g. being created from Inn
+voiceEnterStateAttackUnit
+voiceEnterStateEnterUnit
+voiceEnterUnit						//Special voice for entering a specific type of unit e.g. entering an Ox
+voiceFullyCreatedFrom
+
+soundAfterburner
+soundAmbient
+soundAmbientBattle
+soundAmbientDamaged
+soundAmbientReallyDamaged
+soundAmbientRubble
+soundCreated
+soundCrushing
+soundDeploy
+soundDisabled 						//Overrides MiscAudio's BuildingDisabled/VehicleDisabled if present
+soundDisabledOnCreation				//Overrides soundDisabled on the first frame of an object's life
+soundDisguiseRevealedFailure
+soundDisguiseRevealedSuccess
+soundDisguiseStarted
+soundEnter
+soundExit
+soundFalling
+soundImpact
+soundImpactCyclonic
+soundMoveLoop
+soundMoveLoopDamaged
+soundMoveStart
+soundMoveStartDamaged
+soundOnDamaged
+soundOnReallyDamaged
+soundPrepositioned 					//For Nod turrets - GUI sound when the hub & first 2 ghost turrets are put down, before anything actually builds
+soundPromotedElite
+soundPromotedHero
+soundPromotedVeteran
+soundReenabled						//Overrides MiscAudio's BuildingReenabled/VehicleReenabled if present
+soundStealthOff 					//Not completely functional with InvisibilitySystem; use sounds in InvisibilityNuggets instead
+soundStealthOn  					//Not completely functional with InvisibilitySystem; use sounds in InvisibilityNuggets instead
+soundTurretMoveLoop
+soundUndeploy
+soundUnderConstruction
+soundUnderRepairFromDamage
+soundUnderRepairFromRubble
+-->
+
+	<Defines>
+			<!-- === CNC3 DEFINITIONS BEGIN === -->
+		<Define
+	name="AMBIENT_VOLUME"
+	value="70" />
+			<!-- === CNC3 DEFINITIONS END === -->
+			<!-- === RA3 DEFINITIONS BEGIN === -->
+		<Define
+	name="ALL_UNITRESPONSE_VOLUME"
+	value="100" />
+		<Define
+	name="ALL_UNITRESPONSE_MINVOLUME"
+	value="90" />
+		<Define
+	name="ALL_UNITRESPONSE_PITCHSHIFT_LOW"
+	value="-1" />
+		<Define
+	name="ALL_UNITRESPONSE_PITCHSHIFT_HIGH"
+	value="1" />
+		<Define
+	name="ALL_VOICEDIE_VOLUME"
+	value="70" />
+		<Define
+	name="ALL_VOICEDIE_VOLUMESHIFT"
+	value="-10" />
+		<Define
+	name="ALL_VOICEDIE_PITCHSHIFT_LOW"
+	value="-1" />
+		<Define
+	name="ALL_VOICEDIE_PITCHSHIFT_HIGH"
+	value="1" />
+		<Define
+	name="ALL_VOICEHELP_VOLUME"
+	value="70" />
+		<Define
+	name="ALL_VOICEHELP_VOLUMESHIFT"
+	value="-10" />
+		<Define
+	name="ALL_VOICEHELP_PITCHSHIFT_LOW"
+	value="-1" />
+		<Define
+	name="ALL_VOICEHELP_PITCHSHIFT_HIGH"
+	value="1" />
+			<!-- === RA3 DEFINITIONS END === -->
+	</Defines>
+	
+	<AudioEvent
+	id="Amb_MusicSkylineLoop"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="=$AMBIENT_VOLUME + 100"
+	PerFileVolumeShift="-2"
+	MinRange="=$AMB_MIN_RANGE + 10000000"
+	MaxRange="=$AMB_MAX_RANGE + 10000000"
+	Limit="3"
+	Priority="LOWEST"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="LOOP FADE_ON_KILL FADE_ON_START"
+	SubmixSlider="MUSIC">
+	<PerFilePitchShift
+		Low="0"
+		High="0" />
+	<Sound>Skyline</Sound>
+	</AudioEvent>
+	
+	<AudioEvent
+	id="Amb_MusicShadowsLoop"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="=$AMBIENT_VOLUME + 100"
+	PerFileVolumeShift="-2"
+	MinRange="=$AMB_MIN_RANGE + 10000000"
+	MaxRange="=$AMB_MAX_RANGE + 10000000"
+	Limit="3"
+	Priority="LOWEST"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="LOOP FADE_ON_KILL FADE_ON_START"
+	SubmixSlider="MUSIC">
+	<PerFilePitchShift
+		Low="0"
+		High="0" />
+	<Sound>Shadows</Sound>
+	</AudioEvent>
+	
+	<AudioEvent
+	id="Amb_MusicTranquilityLoop"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="=$AMBIENT_VOLUME + 100"
+	PerFileVolumeShift="-2"
+	MinRange="=$AMB_MIN_RANGE + 10000000"
+	MaxRange="=$AMB_MAX_RANGE + 10000000"
+	Limit="3"
+	Priority="LOWEST"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="LOOP FADE_ON_KILL FADE_ON_START"
+	SubmixSlider="MUSIC">
+	<PerFilePitchShift
+		Low="0"
+		High="0" />
+	<Sound>Tranquility</Sound>
+	</AudioEvent>
+	
+	<AudioEvent
+	id="Amb_MusicHoloLoop"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="=$AMBIENT_VOLUME + 100"
+	PerFileVolumeShift="-2"
+	MinRange="=$AMB_MIN_RANGE + 10000000"
+	MaxRange="=$AMB_MAX_RANGE + 10000000"
+	Limit="3"
+	Priority="LOWEST"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="LOOP FADE_ON_KILL FADE_ON_START"
+	SubmixSlider="MUSIC">
+	<PerFilePitchShift
+		Low="0"
+		High="0" />
+	<Sound>Holo</Sound>
+	</AudioEvent>
+	
+	<AudioEvent
+	id="Amb_MusicChampionsLoop"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="=$AMBIENT_VOLUME + 100"
+	PerFileVolumeShift="-2"
+	MinRange="=$AMB_MIN_RANGE + 10000000"
+	MaxRange="=$AMB_MAX_RANGE + 10000000"
+	Limit="3"
+	Priority="LOWEST"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="LOOP FADE_ON_KILL FADE_ON_START"
+	SubmixSlider="MUSIC">
+	<PerFilePitchShift
+		Low="0"
+		High="0" />
+	<Sound>Champions</Sound>
+	</AudioEvent>
+	
+</AssetDeclaration>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include
+			type="all"
+			source="AlliedConstructionYard.xml" />
+		<Include
+			type="all"
+			source="AlliedMCV.xml" />
+			
+		<Include
+			type="all"
+			source="Assets/AUMCV_COL.NEWSKIN.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_COL.NEWSKIN_TREADS.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_COL.OBBOX01.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_COL_CTR.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_COL_HRC.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_FX_CTR.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_FX_HRC.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_HOVER.NEWSKIN.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_HOVER.OBBOX01.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_HOVER.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_HOVER_CTR.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_HOVER_HRC.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_IDLA.w3x" />	
+		<Include
+			type="all"
+			source="Assets/AUMCV_INSTALLED.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_MOVA.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_SKL.w3x" />			
+		<Include
+			type="all"
+			source="Assets/AUMCV_SKN.NEWSKIN.w3x" />			
+		<Include
+			type="all"
+			source="Assets/AUMCV_SKN.NEWSKIN_TREADS.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_SKN.OBBOX01.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_SKN.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_TRANS.NEWSKIN.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_TRANS.NEWSKIN_TREADS.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_TRANS.OBBOX01.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_TRANS.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_TRANS_CTR.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_TRANS_HRC.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_TRANSFIX.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_TRNL.w3x" />
+		<Include
+			type="all"
+			source="Assets/AUMCV_TRNR.w3x" />
+		<Include
+			type="all"
+			source="Assets/EX_HEADLIGHTS.PLANE05.w3x" />
+		<Include
+			type="all"
+			source="Assets/EX_HEADLIGHTS.RPG.w3x" />
+		<Include
+			type="all"
+			source="Assets/EX_HEADLIGHTS_CTR.w3x" />
+		<Include
+			type="all"
+			source="Assets/EX_HEADLIGHTS_HRC.w3x" />
+      </Includes>
+</AssetDeclaration>

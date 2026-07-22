@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include source="art:fxsmoke01.xml" type="instance"/>
+	</Includes>
+	<FXParticleSystemTemplate IsParticleUpTowardsEmitter="true" ParticleTexture="FXSmoke01" PerParticleAttachedSystem="ZuckovMain10x10" Priority="ALWAYS_RENDER" Shader="ALPHA" SystemLifetime="100" Type="TRAIL" id="ZukovSmoke10x10">
+		<Lifetime High="30" Low="25"/>
+		<Size High="10" Low="10"/>
+		<BurstCount High="1" Low="1"/>
+		<Alphas>
+			<Alpha Frame="2" High="0.35" Low="0.35" RelativeAge="9"/>
+			<Alpha Frame="3" High="0.35" Low="0.35" RelativeAge="50"/>
+			<Alpha Frame="4" High="0" Low="0" RelativeAge="100"/>
+		</Alphas>
+		<Colors>
+			<Color Frame="1" RelativeAge="0">
+				<Color b="0.282353" g="0.309804" r="0.329412"/>
+			</Color>
+			<Color Frame="2" RelativeAge="25">
+				<Color b="0.27451" g="0.301961" r="0.337255"/>
+			</Color>
+			<Color Frame="3" RelativeAge="50">
+				<Color b="0.431373" g="0.431373" r="0.431373"/>
+			</Color>
+			<Color Frame="4" RelativeAge="100">
+				<Color b="1" g="1" r="1"/>
+			</Color>
+		</Colors>
+		<Physics>
+			<Default Gravity="-0.01" Swirly="true">
+				<VelocityDamping High="1" Low="1"/>
+				<DriftVelocity x="-0.5" y="0.5" z="0"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu GeometryType="CENTERED_QUAD" Shader="GPUParticleLitAccumLight.fx" SpeedMultiplier="1"/>
+		</Draw>
+		<Volume>
+			<Cylinder>
+				<Offset x="0" y="0" z="0"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="0" Low="0"/>
+					<y High="0" Low="0"/>
+					<z High="0" Low="0"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRate High="0.4" Low="0.2"/>
+				<SizeRateDamping High="1" Low="1"/>
+				<AngleZ High="7" Low="-7"/>
+				<AngularRateZ High="0.1" Low="-0.1"/>
+				<AngularDamping High="1" Low="1"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Tags />
+	<Includes />
+	<!-- 
+		Group and Index are used to map a hotkey to a slot in the keyboard setup flash file.
+		The group is the section they are in while the Index is the button index as defined
+		in the flash file.  You should not try to reindex or regroup anything without 
+		consulting the CustomHotKeys.swf.
+	-->
+
+	<!-- Bookmarks group -->
+	<HotKeySlot id="QuickChatMenu" Name="QuickChatMenu" Group="Bookmarks" Index="5"/>
+</AssetDeclaration>

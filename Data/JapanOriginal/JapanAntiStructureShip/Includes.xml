@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 将军战舰 -->
+		<Include type="all" source="JapanAntiStructureShip.xml" />
+		
+		<!-- 修改器 -->
+		<Include type="all" source="AttributeModifier.xml" />
+		
+		<!-- COL -->
+		<Include type="all" source="JapanAntiStructureShip_Collapse.xml" />
+		
+		<!-- 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- 移动 -->
+		<Include type="all" source="Locomotor.xml" />
+		
+		<!-- 将军副炮 抛射体 -->
+		<Include type="all" source="JapanAntiStructureShipCannonProjectile.xml" />
+		
+		<!-- 将军副炮 抛射体Upgrade -->
+		<Include type="all" source="JapanAntiStructureShipCannon_UpgradeProjectile.xml" />
+		
+		<!-- 将军 主炮武器 抛射体 -->
+		<Include type="all" source="JapanAntiStructureShipWeaponProjectile.xml" />
+		
+		<!-- 将军 主炮武器 抛射体Upgrade -->
+		<Include type="all" source="JapanAntiStructureShipWeaponProjectile_Upgrade.xml" />
+		
+		<!-- SKL -->
+		<Include type="all" source="Art/JapanAntiStructureShip_SKL.w3x" />
+		
+		<!-- SKN -->
+		<Include type="all" source="Art/JapanAntiStructureShip_SKN.w3x" />
+		
+		<!-- COL -->
+		<Include type="all" source="Art/JapanAntiStructureShip_COL.w3x" />
+	</Includes>
+</AssetDeclaration>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<ButtonSingleStateData
+		id="ButtonStateAbilityToggleAlliedArtillerySiegeWeapon">
+		<State
+			Image="AUA_Pacifier_Artillery"
+			Title="NAME:ToggleAlliedArtillerySiegeWeaponEP"
+			Description="DESC:ToggleAlliedArtillerySiegeWeaponEP" />
+	</ButtonSingleStateData>
+
+	<ButtonSingleStateData
+		id="ButtonStateAbilityToggleAlliedArtilleryAutoCannon">
+		<State
+			Image="AUA_Pacifier_Machineguns"
+			Title="NAME:ToggleAlliedArtilleryAutoCannonEP"
+			Description="DESC:ToggleAlliedArtilleryAutoCannonEP" />
+	</ButtonSingleStateData>
+</AssetDeclaration>

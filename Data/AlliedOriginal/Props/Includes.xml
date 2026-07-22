@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+				<!-- 代码 -->
+		<Include type="all" source="AlliedCryoSatelliteLvl1.xml" />
+		<Include type="all" source="AlliedCryoSatelliteLvl2.xml" />
+		<Include type="all" source="AlliedCryoSatelliteLvl3.xml" />
+		
+				<!-- 模型 -->
+		<Include type="all" source="Art/FXCryoSatelliteBeamLvl1_Fix.w3x" />
+		<Include type="all" source="Art/FXCryoSatelliteBeamLvl2_Fix.w3x" />
+		<Include type="all" source="Art/FXCryoSatelliteBeamLvl3_Fix.w3x" />
+	</Includes>
+</AssetDeclaration>

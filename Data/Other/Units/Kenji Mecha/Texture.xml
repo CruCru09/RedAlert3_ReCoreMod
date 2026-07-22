@@ -1,0 +1,7 @@
+﻿<?xml version='1.0' encoding='UTF-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Texture id="JUKenjiMech" File="ART:Units/Kenji Mecha/JUKenjiMech.dds" GenerateMipMaps="false" AllowAutomaticResize="false" />
+	<Texture id="JUKenjiMecha_D" File="ART:Units/Kenji Mecha/JUKenjiMecha_D.dds" GenerateMipMaps="false" AllowAutomaticResize="false" />
+	<Texture id="JUKenjiMech_NRM" File="ART:Units/Kenji Mecha/JUKenjiMech_NRM.dds" GenerateMipMaps="false" AllowAutomaticResize="false" />
+	<Texture id="JUKenjiMech_SPM" File="ART:Units/Kenji Mecha/JUKenjiMech_SPM.dds" GenerateMipMaps="false" AllowAutomaticResize="false" />
+</AssetDeclaration>

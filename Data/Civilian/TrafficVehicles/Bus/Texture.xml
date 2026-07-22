@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Texture id="Bus" File="Art/Bus.tga"/>
+	<Texture id="Bus_NRM" File="Art/Bus_NRM.tga"/>
+	<Texture id="Bus_SPM" File="Art/Bus_SPM.tga"/>
+	<Texture id="Bus_Col" File="Art/Bus_Col.tga"/>
+</AssetDeclaration>

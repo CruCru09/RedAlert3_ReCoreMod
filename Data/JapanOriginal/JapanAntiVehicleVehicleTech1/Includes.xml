@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 海啸坦克 GameObject -->
+		<Include type="all" source="JapanAntiVehicleVehicleTech1.xml" />
+		
+		<!-- 海啸坦克 抛射体 -->
+		<Include type="all" source="JapanAntiVehicleVehicleTech1Projectile.xml" />
+		
+		<!-- 海啸坦克 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- 海啸坦克 移动 -->
+		<Include type="all" source="Locomotor.xml" />
+	</Includes>
+</AssetDeclaration>

@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Tags></Tags>
+	<Includes>
+		<!-- CNC4 -->
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryMiss_Dirt.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryMiss_Dots.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryMiss_Explosion.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryMiss_Fire.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryMiss_Flash.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryMiss_Light.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryMiss_Shockwave.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryMiss_Sparks.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryMiss_SphereShock.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryMiss_Dust.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryMiss_Smoke.xml" />
+		
+		
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIMachineGun_MedHit_Fire.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIMachineGun_MedHit_Ric.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIMachineGun_MedHit_Sparks.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIMachineGun_MedMiss_Dirt.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIMachineGun_MedMiss_Rock.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/Dam_Small.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleMED_DeathFire.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDI_Shield_Hit.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDI_Shield_Hit_Sparks.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleLRG_DeathDirt.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleLRG_DeathDist.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleLRG_DeathExpl.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleLRG_DeathFinalDirt.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleLRG_DeathFire.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleLRG_DeathLight.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleLRG_DeathShockwave.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleLRG_DeathSmoke.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleLRG_DeathSphereShock.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/DirtHit_Dirt.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/DirtHit_Dust.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/DirtHit_Rocks.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/Groundpound_Debris.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/Groundpound_Dust.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/Groundpound_Shockwave.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/RailgunCore.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/RailgunThreads.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIShellMissDebris.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIShellMissFlash.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIShellMissSparks.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIShellMissSparks02.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIRocket_Med_Hit_ExplAOE.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIRocket_Med_Hit_Fire.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIRocket_Med_Hit_FireAOE.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIRocket_Med_Hit_Flash.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIRocket_Med_Hit_Light.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIRocket_Med_Hit_ShockwaveAOE.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIRocket_Med_Hit_Sparks.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIRocket_Med_Hit_Blast.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIRocket_Med_Hit_Debris.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryHit_Distortion.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryHit_Dots.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryHit_Fire.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryHit_Light.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryHit_Shockwave.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryHit_Smoke.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtilleryHit_SphereShock.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBlastLight_Miss_Dirt.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBlastLight_Miss_Light.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBlastLight_Miss_Shockwave.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBlastLight_Miss_SphereShock.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBlastLight_Hit_Distortion.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBlastLight_Hit_Dots.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBlastLight_Hit_Fire.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBlastLight_Hit_Light.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBlastLight_Hit_Shockwave.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBlastLight_Hit_Smoke.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBlastLight_Hit_Sphereshock.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/SonicEarthquake_Cracks.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/SonicEarthquake_CracksCenter.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/SonicEarthquake_Shockwave.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/SonicEarthquake_Distort.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/SonicEarthquake_Dust.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIShellMissDirt.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDISWDebris.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDISWDirt.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDISWDots.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDISWExplosion.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBombDebris.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBombDots.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBombExplosion.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleN_DeathChunks.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleN_DeathDebrisSlave.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleN_DeathDebrisTrail.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleN_DeathEmbers.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleN_DeathEmbersLarge.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleN_DeathFire.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleN_DeathFlash.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleN_DeathLight.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleN_DeathShockwave.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleN_DeathSmoke.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleN_DeathSphereShock.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleN_LargeDebrisTrail.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleN_LargeDebrisTrail02.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleL_DeathDebrisSlave.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleL_DeathDirt.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleL_DeathDistortion.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleL_DeathExp.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleL_DeathFire.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleL_DeathLight.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleL_DeathShockwave.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleL_DeathSmoke.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleL_DeathSphereShock.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleMed_DeathChunks.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleMed_DeathEmbers.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleMed_DeathEmbersLarge.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleMed_DeathFlash.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleMed_DeathLight.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleMed_DeathSphereShock.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleMED_DeathSmokeBase.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleMED_DeathSmoke.xml" />
+		
+		<!-- 引擎追踪特效 但是CNC4有CreateOverrideBone="FXExhaust01" 可惜raaa没有 -->
+		<Include type="all" source="FXParticleSystemsCNC4/GDIAircraftA_Afterburner.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIAircraftA_AfterburnerDiamonds.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIAircraftA_AfterburnerDist.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtillery_Dots.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtillery_Dust.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtillery_Fire.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtillery_FireDistort.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtillery_FireLight.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIArtillery_Smoke.xml" />
+		
+		
+		
+		
+		
+		<!-- 以下为抛射体追踪特效CNC4 GDI -->
+		<Include type="all" source="FXParticleSystemsCNC4/GDIMissileMedium_Trail.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIMissileMedium_TrailThin.xml" />
+		
+		
+		
+		
+		
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleL_DamageChunks.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleL_DamageEmbers.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleL_DamageExpl.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIVehicleL_DamageSmokeHit.xml" />
+		
+		<!-- 炮弹落下 GDI -->
+		<Include type="all" source="FXParticleSystemsCNC4/FP_Debris.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/FP_StepLarge.xml" />
+		
+		
+		
+		
+		<Include type="all" source="FXParticleSystemsCNC4/AirBomb_Exp.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/AirBomb_Exp2.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/AirBomb_Exp3.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/AirBomb_Glow.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/AirBomb_Glow2.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/AirBomb_Shockwave.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/DecoyArmyDeath.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/DecoyArmyDeath02.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/DecoyArmyDeath03.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/DecoyArmyGrid.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/TiberiumBomb_Explosion.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/TiberiumBomb_Dirt.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/TiberiumBomb_Dots.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/TiberiumBomb_Fire.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/TiberiumBomb_Flash.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/TiberiumBomb_Shockwave.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/TiberiumBomb_SphereShock.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/TiberiumBomb_Sparks.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/TiberiumBomb_Light.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GarStruct_DamageChunksBig.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GarStruct_DamageEmbers.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GarStruct_DamageFlash.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GarStruct_DamageLight.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GarStruct_DamageSmokeHit.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDICannon_Hit_Blast.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDICannon_Hit_Debris.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDICannon_Hit_Fire.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDICannon_Hit_Flash.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDICannon_Hit_Light.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDICannon_Hit_Sparks.xml" />
+		
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBombHit_Dist.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBombHit_Dots.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBombHit_Expl.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBombHit_Fire.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBombHit_Light.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBombHit_Shockwave.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBombHit_Smoke.xml" />
+		<Include type="all" source="FXParticleSystemsCNC4/GDIBombHit_SphereShock.xml" />
+      </Includes>
+</AssetDeclaration>

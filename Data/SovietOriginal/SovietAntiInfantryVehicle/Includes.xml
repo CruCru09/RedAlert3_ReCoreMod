@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 镰刀机甲 GameObject -->
+		<Include type="all" source="SovietAntiInfantryVehicle.xml" />
+		
+	</Includes>
+</AssetDeclaration>

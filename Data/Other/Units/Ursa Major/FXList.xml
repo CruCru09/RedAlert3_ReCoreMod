@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXList id="FX_SOV_LargeBearBloodImpact">
+		<NuggetList>
+			<ParticleSystem Particle="Blood" OrientToObject="true"/>
+			<Sound Value="SOV_LargeBear_PawImpactHuman" StopIfPlayed="true">
+				<SourceObjectFilter Rule="ANY">
+					<IncludeThing>AlliedAntiInfantryInfantry</IncludeThing>
+				</SourceObjectFilter>
+			</Sound>
+		</NuggetList>
+	</FXList>
+
+	<FXList id="FX_BIGBEAR">
+		<NuggetList>
+			<Sound Value="SOV_LargeBear_PawImpactVehicle" />
+			<ParticleSystem
+				Particle="Soviet_BearGrowl"/>
+		</NuggetList>
+	</FXList>
+
+	<FXList id="FX_BIGBEARBlood">
+		<NuggetList>
+			<Sound Value="SOV_LargeBear_PawImpactHuman" />
+			<ParticleSystem
+				Particle="Soviet_BearGrowl"/>
+			<ParticleSystem Particle="Blood" OrientToObject="true"/>
+		</NuggetList>
+	</FXList>
+</AssetDeclaration>

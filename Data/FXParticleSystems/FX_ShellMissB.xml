@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include source="art:fxblast03.xml" type="instance"/>
+		<Include source="art:fxabaloneenv.xml" type="instance"/>
+	</Includes>
+	<FXParticleSystemTemplate ParticleTexture="FXDustBeam01" PerParticleAttachedSystem="" Priority="ALWAYS_RENDER" Shader="ALPHA" SortLevel="1" SystemLifetime="5" Type="GPU_PARTICLE" id="B_ShellExplosionStreaks">
+		<Lifetime High="40" Low="30"/>
+		<Size High="50" Low="50"/>
+		<BurstCount High="15" Low="15"/>
+		<InitialDelay High="1" Low="1"/>
+		<Colors>
+			<Color Frame="1" RelativeAge="0">
+				<Color b="0.290196" g="0.290196" r="0.290196"/>
+			</Color>
+			<Color Frame="2" RelativeAge="50">
+				<Color b="0.290196" g="0.290196" r="0.290196"/>
+			</Color>
+			<Color Frame="3" RelativeAge="100">
+				<Color b="0.290196" g="0.290196" r="0.290196"/>
+			</Color>
+		</Colors>
+		<Physics>
+			<Default>
+				<VelocityDamping High="0.95" Low="0.95"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu DetailTexture="FXAbaloneEnv" GeometryType="TWO_QUADS" Shader="GpuParticlePerpendicularBottom.fx" SpeedMultiplier="1"/>
+		</Draw>
+		<Volume>
+			<Cylinder>
+				<Offset x="0" y="0" z="0"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="0.15" Low="-0.15"/>
+					<y High="0.15" Low="-0.15"/>
+					<z High="0.2" Low="0.05"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<RenderObject Rotation="ROTATE_AROUND_VELOCITY">
+				<AngleX High="7" Low="-7"/>
+				<AngularDamping High="1" Low="1"/>
+				<StartSize>
+					<x High="60" Low="60"/>
+					<y High="50" Low="50"/>
+					<z High="20" Low="20"/>
+				</StartSize>
+				<SizeRate>
+					<x High="5" Low="4"/>
+					<y High="0.66" Low="0.66"/>
+					<z High="0.66" Low="0.66"/>
+				</SizeRate>
+				<SizeDamping>
+					<x High="0.85" Low="0.85"/>
+					<y High="0.96" Low="0.96"/>
+					<z High="0.96" Low="0.96"/>
+				</SizeDamping>
+			</RenderObject>
+		</Update>
+	</FXParticleSystemTemplate>
+	
+	<FXParticleSystemTemplate ParticleTexture="FXSparkGDI" PerParticleAttachedSystem="" Priority="ALWAYS_RENDER" SortLevel="1" SystemLifetime="3" Type="GPU_PARTICLE" id="B_ShellMissSparks">
+		<Lifetime High="8" Low="8"/>
+		<Size High="22" Low="14"/>
+		<BurstCount High="4" Low="4"/>
+		<Colors>
+			<Color Frame="1" RelativeAge="0">
+				<Color b="0.8" g="0.976471" r="1"/>
+			</Color>
+			<Color Frame="2" RelativeAge="100">
+				<Color b="0.545098" g="0.8" r="0.988235"/>
+			</Color>
+		</Colors>
+		<Physics>
+			<Default>
+				<VelocityDamping High="0.9" Low="0.9"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu FramesPerRow="3" SpeedMultiplier="1" TotalFrames="9"/>
+		</Draw>
+		<Volume>
+			<Sphere IsHollow="false" Radius="10"/>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="3" Low="1"/>
+					<y High="0" Low="0"/>
+					<z High="0" Low="0"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRateDamping High="0.6" Low="0.6"/>
+				<AngleZ High="7" Low="0"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+	
+	<FXParticleSystemTemplate ParticleTexture="FXLenzFlare01" PerParticleAttachedSystem="" Priority="MEDIUM_OR_ABOVE" SortLevel="1" SystemLifetime="1" Type="GPU_PARTICLE" id="B_ShellMissFlash">
+		<Lifetime High="4" Low="4"/>
+		<Size High="50" Low="25"/>
+		<BurstCount High="1" Low="1"/>
+		<Colors>
+			<Color Frame="1" RelativeAge="0">
+				<Color b="0.792157" g="0.917647" r="1"/>
+			</Color>
+			<Color Frame="2" RelativeAge="100">
+				<Color b="0" g="0" r="0"/>
+			</Color>
+			<Color Frame="3" RelativeAge="200">
+				<Color b="0" g="0" r="0"/>
+			</Color>
+		</Colors>
+		<Physics>
+			<Default>
+				<VelocityDamping High="0.9" Low="0.9"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu SpeedMultiplier="1"/>
+		</Draw>
+		<Volume>
+			<Sphere IsHollow="false" Radius="5"/>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="3" Low="0"/>
+					<y High="0" Low="0"/>
+					<z High="0" Low="0"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRateDamping High="0.6" Low="0.6"/>
+				<AngleZ High="7" Low="0"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+	
+	<FXParticleSystemTemplate ParticleTexture="FX_Debris01" PerParticleAttachedSystem="" Priority="ALWAYS_RENDER" Shader="ALPHA" SortLevel="1" SystemLifetime="5" Type="GPU_PARTICLE" id="B_ShellMissDebris">
+		<Lifetime High="40" Low="40"/>
+		<Size High="15" Low="10"/>
+		<BurstCount High="15" Low="5"/>
+		<Alphas>
+			<Alpha Frame="1" High="1" Low="1" RelativeAge="0"/>
+			<Alpha Frame="2" High="1" Low="1" RelativeAge="100"/>
+		</Alphas>
+		<Colors>
+			<Color Frame="1" RelativeAge="0">
+				<Color b="0.6" g="0.67451" r="0.733333"/>
+			</Color>
+			<Color Frame="2" RelativeAge="100">
+				<Color b="0.505882" g="0.6" r="0.670588"/>
+			</Color>
+		</Colors>
+		<Physics>
+			<Default Gravity="-0.1" Swirly="true">
+				<VelocityDamping High="0.95" Low="0.95"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu Shader="GPUParticleLit.fx" SpeedMultiplier="1"/>
+		</Draw>
+		<Volume>
+			<Cylinder Radius="15">
+				<Offset x="0" y="0" z="0"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="3" Low="1"/>
+					<y High="2" Low="-2"/>
+					<z High="2" Low="-2"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRateDamping High="1" Low="1"/>
+				<AngleZ High="7" Low="-7"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+	
+	<FXParticleSystemTemplate ParticleTexture="FXEmbersLight" PerParticleAttachedSystem="" SortLevel="1" SystemLifetime="1" Type="GPU_PARTICLE" id="B_ShellEmbers">
+		<Lifetime High="20" Low="15"/>
+		<Size High="10" Low="5"/>
+		<BurstCount High="10" Low="10"/>
+		<Alphas>
+			<Alpha Frame="2" High="0.75" Low="0.75" RelativeAge="9"/>
+			<Alpha Frame="3" High="0.5" Low="0.5" RelativeAge="50"/>
+			<Alpha Frame="4" High="0" Low="0" RelativeAge="100"/>
+		</Alphas>
+		<Colors>
+			<Color Frame="1" RelativeAge="0">
+				<Color b="0.596078" g="0.933333" r="0.980392"/>
+			</Color>
+			<Color Frame="2" RelativeAge="30.000002">
+				<Color b="0.25098" g="0.576471" r="0.733333"/>
+			</Color>
+			<Color Frame="3" RelativeAge="100">
+				<Color b="0" g="0" r="0"/>
+			</Color>
+			<ColorScale High="10" Low="10"/>
+		</Colors>
+		<Physics>
+			<Default Gravity="-0.1">
+				<VelocityDamping High="0.85" Low="0.8"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu SpeedMultiplier="1"/>
+		</Draw>
+		<Volume>
+			<Cylinder IsHollow="true" Length="5" Radius="5">
+				<Offset x="0" y="0" z="0"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="0" Low="-10"/>
+					<y High="4" Low="-4"/>
+					<z High="5" Low="3"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRate High="1" Low="1"/>
+				<SizeRateDamping High="1" Low="1"/>
+				<AngleZ High="7" Low="-7"/>
+				<AngularRateZ High="0.05" Low="-0.05"/>
+				<AngularDamping High="1" Low="1"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

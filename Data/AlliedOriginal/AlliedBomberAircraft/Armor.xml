@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<ArmorTemplate
+		id="AlliedBomberAircraftArmor">
+		<Armor
+			Damage="CANNON"
+			Percent="200" />		<!-- 主炮 -->
+		<Armor
+			Damage="AUTO_CANNON"
+			Percent="100" />		<!-- 自动炮 -->
+		<Armor
+			Damage="FLAK"
+			Percent="100" />		<!-- 高射炮 -->
+		<Armor
+			Damage="ROCKET"
+			Percent="90" />		<!-- 火箭 -->
+		<Armor
+			Damage="EXPLOSIVE"
+			Percent="200" />		<!-- 爆炸 -->
+		<Armor
+			Damage="GUN"
+			Percent="75" />		<!-- 枪 -->
+		<Armor
+			Damage="SNIPER"
+			Percent="1" />		<!-- 狙击手 -->
+		<Armor
+			Damage="MELEE"
+			Percent="0" />		<!-- 近战 -->
+		<Armor
+			Damage="RADIATION"
+			Percent="5" />		<!-- 辐射 -->
+	</ArmorTemplate>
+</AssetDeclaration>

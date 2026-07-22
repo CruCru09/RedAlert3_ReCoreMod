@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<FXParticleSystemTemplate ParticleTexture="FXFire03" PerParticleAttachedSystem="" Priority="ALWAYS_RENDER" SortLevel="1" SystemLifetime="3" Type="GPU_PARTICLE" id="ConnonFireFlash01">
+		<Lifetime High="8.5" Low="8.5"/>
+		<Size High="13" Low="13"/>
+		<BurstCount High="3" Low="3"/>
+		<Colors>
+			<Color Frame="2" RelativeAge="1">
+				<Color b="0.219608" g="0.380392" r="0.647059"/>
+			</Color>
+			<Color Frame="3" RelativeAge="100">
+				<Color b="0.101961" g="0.117647" r="0.14902"/>
+			</Color>
+			<ColorScale High="4" Low="3"/>
+		</Colors>
+		<Physics>
+			<Default>
+				<VelocityDamping High="0.9" Low="0.85"/>
+				<DriftVelocity x="0" y="0" z="0"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu FramesPerRow="6" SpeedMultiplier="4" TotalFrames="36"/>
+		</Draw>
+		<Volume>
+			<Sphere IsHollow="true" Radius="0"/>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="4" Low="2"/>
+					<y High="0" Low="0"/>
+					<z High="0" Low="0"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRate High="1" Low="1"/>
+				<SizeRateDamping High="0.99" Low="0.95"/>
+				<AngleZ High="7" Low="0"/>
+				<AngularRateZ High="0.05" Low="-0.05"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+	
+	<!--Drawable="IMPACTSPLASH02"-->
+	<FXParticleSystemTemplate ParticleTexture="FXFire03" PerParticleAttachedSystem="" Priority="ALWAYS_RENDER" SortLevel="1" SystemLifetime="1" Type="GPU_PARTICLE" id="ConnonFireFlash02">
+		<Lifetime High="13" Low="13"/>
+		<Size High="30" Low="30"/>
+		<BurstCount High="1" Low="1"/>
+		<InitialDelay High="2" Low="2"/>
+		<Alphas>
+			<Alpha Frame="1" High="1" Low="1" RelativeAge="0"/>
+			<Alpha Frame="2" High="0" Low="0" RelativeAge="100"/>
+		</Alphas>
+		<Colors>
+			<Color Frame="2" RelativeAge="1">
+				<Color b="0.219608" g="0.380392" r="0.647059"/>
+			</Color>
+			<Color Frame="3" RelativeAge="100">
+				<Color b="0.101961" g="0.117647" r="0.14902"/>
+			</Color>
+			<ColorScale High="4" Low="3"/>
+		</Colors>
+		<Physics>
+			<Default>
+				<VelocityDamping High="0.5" Low="0.5"/>
+				<DriftVelocity x="0" y="0" z="0"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu FramesPerRow="6" SpeedMultiplier="2.5" TotalFrames="36"/>
+		</Draw>
+		<Volume>
+			<Cylinder>
+				<Offset x="0" y="0" z="0"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="19" Low="19"/>
+					<y High="0" Low="0"/>
+					<z High="0" Low="0"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRate High="0.55" Low="0.55"/>
+				<SizeRateDamping High="0.95" Low="0.95"/>
+				<AngleZ High="7" Low="0"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+	
+	<FXParticleSystemTemplate ParticleTexture="FXLenzFlare01" PerParticleAttachedSystem="" Priority="ULTRA_HIGH_ONLY" SystemLifetime="1" id="TankShootFireLight">
+		<Lifetime High="7" Low="7"/>
+		<Size High="45" Low="45"/>
+		<BurstCount High="1" Low="1"/>
+		<InitialDelay High="2" Low="2"/>
+		<Alphas>
+			<Alpha Frame="1" High="0.6" Low="0.6" RelativeAge="0"/>
+			<Alpha Frame="2" High="0" Low="0" RelativeAge="100"/>
+		</Alphas>
+		<Colors>
+			<Color Frame="2" RelativeAge="30.000002">
+				<Color b="0.482353" g="0.713726" r="0.917647"/>
+			</Color>
+			<Color Frame="3" RelativeAge="100">
+				<Color b="0" g="0" r="0"/>
+			</Color>
+		</Colors>
+		<Physics>
+			<Default>
+				<VelocityDamping High="1" Low="1"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<LightSource MaximumIntensityRadiusRatio="0.5"/>
+		</Draw>
+		<Volume>
+			<Cylinder>
+				<Offset x="-20" y="0" z="5"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="7" Low="7"/>
+					<y High="0" Low="0"/>
+					<z High="0" Low="0"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRateDamping High="1" Low="1"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 天穹阵线 Units -->
+	<Include type="all" source="AetherMCV/index.xml" />
+	</Includes>
+</AssetDeclaration>

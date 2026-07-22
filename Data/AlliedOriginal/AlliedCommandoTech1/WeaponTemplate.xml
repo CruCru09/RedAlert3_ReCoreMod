@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <!-- Tanya's anti-structure and andti-vehicle weapon Tanya的反结构和反坦克武器 -->
+    <WeaponTemplate
+		id="AlliedCommandoAttachWeapon"
+		AttackRange="1.0"
+		WeaponSpeed="999999.0"
+		ClipSize="1"
+		AutoReloadsClip="AUTO"
+        Flags="ATTACK_NEEDS_LINE_OF_SIGHT IGNORE_TARGET_AS_OBSTACLE NOT_ATTRACTED_BY_MAGNETS"
+		CanFireWhileMoving="false"
+		InstantLoadClipOnActivate="true"
+		ContactWeapon="false"
+		ChaseWeapon="true"
+        FireSound="ALL_Commando_C4MS"
+		FireFX="FX_TimeBombExplosionLvl1"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		AcceptableAimDelta="180d"
+		>
+        <FiringDuration
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s"
+		/>
+        <ClipReloadTime
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+        <Nuggets>            
+            <AttachNugget
+				id="ModuleTag_AttachNugget" 
+				AttachModuleId="ModuleTag_AttachUpdate"				
+				Radius="1">
+                <SpecialObjectFilter
+					Rule="ANY"
+					Include="STRUCTURE VEHICLE VALID_TARGET_FOR_C4"
+					Exclude="WALL_PIECE" 
+                    StatusBitFlagsExclude="AIRBORNE_TARGET NOT_IN_WORLD UNDER_IRON_CURTAIN">
+                    <ExcludeThing>AlliedWallPiece</ExcludeThing>
+                    <ExcludeThing>SovietWallPiece</ExcludeThing>
+                    <ExcludeThing>JapanWallPiece</ExcludeThing>
+                </SpecialObjectFilter>
+            </AttachNugget>
+            <!-- temporary tint until we get some sort of real feedback 临时色调，直到我们得到某种真实的反馈 -->
+			<TintObjectsNugget
+				id="ModuleTag_TintObjectNugget" 
+				PreColorTime="1s"
+				SustainedColorTime="1s"
+				PostColorTime="1s"
+				Frequency="0"
+				Amplitude="0">				
+				<Color R="2" G="0" B="0"/>
+			</TintObjectsNugget>
+        </Nuggets>
+    </WeaponTemplate>
+	<!-- AlliedCommandoTech1 爆破武器 -->
+    <WeaponTemplate
+		id="AlliedCommandoDetonationWeapon"
+		RadiusDamageAffects="ENEMIES NEUTRALS NOT_SIMILAR"
+		AttackRange="1.0"
+		ChaseWeapon="true"
+		WeaponSpeed="999999.0"
+		ReAcquireDetailType="PER_SHOT"
+		ClipSize="1"		
+		AcceptableAimDelta="180d"
+		CanFireWhileMoving="true"
+		VirtualDamage="SHARE"
+        Flags="NOT_ATTRACTED_BY_MAGNETS" 
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER ANTI_SUBMERGED"
+		FinishAttackOnceStarted="true">
+        <PreAttackDelay
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+        <FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+        <ClipReloadTime
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+        <Nuggets>
+            <DamageNugget
+				  Damage="2000"
+				  DamageType="GRENADE"
+				  DeathType="DETONATED">
+                <SpecialObjectFilter
+					Rule="ANY"
+					Include="STRUCTURE VEHICLE VALID_TARGET_FOR_C4"
+					Exclude="WALL_PIECE" 
+                    StatusBitFlags="MARCH_OF_DEATH"
+                    StatusBitFlagsExclude="AIRBORNE_TARGET">
+                    <ExcludeThing>AlliedWallPiece</ExcludeThing>
+                    <ExcludeThing>SovietWallPiece</ExcludeThing>
+                    <ExcludeThing>JapanWallPiece</ExcludeThing>
+                </SpecialObjectFilter>
+            </DamageNugget>
+        
+       	 	<!-- Sets status bit so that Tanya knows to detach -->
+            <AttributeModifierNugget
+				AttributeModifierName="AttributeModifier_AlliedCommandoDetonationWeapon"
+				AttributeModifierOwnerName="AttributeModifier_AlliedCommandoDetonationWeaponOwner">
+                <SpecialObjectFilter
+					Rule="ANY"
+					Include="STRUCTURE VEHICLE VALID_TARGET_FOR_C4"
+                    StatusBitFlags="MARCH_OF_DEATH"
+                    StatusBitFlagsExclude="AIRBORNE_TARGET">
+                    <ExcludeThing>AlliedWallPiece</ExcludeThing>
+                    <ExcludeThing>SovietWallPiece</ExcludeThing>
+                    <ExcludeThing>JapanWallPiece</ExcludeThing>
+                </SpecialObjectFilter>
+			</AttributeModifierNugget>                
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

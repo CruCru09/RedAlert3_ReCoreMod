@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<FXParticleSystemTemplate ParticleTexture="FX_Debris01" PerParticleAttachedSystem="FXDIRT" Shader="ALPHA" SortLevel="1" SystemLifetime="1" Type="GPU_PARTICLE" id="VehicleN_DeathChunks">
+		<Lifetime High="30" Low="10"/>
+		<Size High="9" Low="5"/>
+		<BurstCount High="20" Low="10"/>
+		<Alphas>
+			<Alpha Frame="1" High="0.75" Low="0.7" RelativeAge="0"/>
+			<Alpha Frame="2" High="0.75" Low="0.7" RelativeAge="50"/>
+			<Alpha Frame="3" High="0" Low="0" RelativeAge="100"/>
+		</Alphas>
+		<Colors UseHouseColor="true">
+			<Color Frame="2" RelativeAge="100">
+				<Color b="0.27451" g="0.27451" r="0.27451"/>
+			</Color>
+		</Colors>
+		<Physics>
+			<Default Gravity="-0.2" Swirly="true">
+				<VelocityDamping High="0.95" Low="0.8"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu FramesPerRow="4" RandTex="1" SpeedMultiplier="0.001" TotalFrames="16"/>
+		</Draw>
+		<Volume>
+			<Cylinder>
+				<Offset x="0" y="0" z="0"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="3" Low="-3"/>
+					<y High="3" Low="-3"/>
+					<z High="5" Low="2"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRateDamping High="0.85" Low="0.8"/>
+				<AngleZ High="7" Low="0"/>
+				<AngularRateZ High="0.1" Low="-0.1"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+	
+	<FXParticleSystemTemplate ParticleTexture="FXSparks" PerParticleAttachedSystem="" SortLevel="1" SystemLifetime="1" Type="GPU_PARTICLE" id="VehicleN_DeathEmbers">
+		<Lifetime High="30" Low="10"/>
+		<Size High="20" Low="20"/>
+		<BurstCount High="5" Low="2"/>
+		<InitialDelay High="2" Low="2"/>
+		<Colors>
+			<Color Frame="1" RelativeAge="0">
+				<Color b="0.403922" g="0.792157" r="0.980392"/>
+			</Color>
+			<Color Frame="2" RelativeAge="100">
+				<Color b="0" g="0" r="0"/>
+			</Color>
+			<ColorScale High="3" Low="3"/>
+		</Colors>
+		<Physics>
+			<Default>
+				<VelocityDamping High="0.85" Low="0.8"/>
+				<DriftVelocity x="0.3" y="0" z="0.25"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu SpeedMultiplier="1"/>
+		</Draw>
+		<Volume>
+			<Point/>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="2" Low="-2"/>
+					<y High="2" Low="-2"/>
+					<z High="2" Low="-2"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRate High="2" Low="1"/>
+				<SizeRateDamping High="0.99" Low="0.95"/>
+				<AngleZ High="7" Low="0"/>
+				<AngularRateZ High="0.15" Low="-0.15"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+	
+	<FXParticleSystemTemplate ParticleTexture="FXEmbersLight" PerParticleAttachedSystem="" SortLevel="1" SystemLifetime="1" Type="GPU_PARTICLE" id="VehicleN_DeathEmbersLarge">
+		<Lifetime High="35" Low="25"/>
+		<Size High="7" Low="5"/>
+		<BurstCount High="25" Low="20"/>
+		<Colors>
+			<Color Frame="1" RelativeAge="0">
+				<Color b="1" g="1" r="1"/>
+			</Color>
+			<Color Frame="2" RelativeAge="100">
+				<Color b="1" g="1" r="1"/>
+			</Color>
+			<ColorScale High="3" Low="1"/>
+		</Colors>
+		<Physics>
+			<Default Gravity="-0.05" Swirly="true">
+				<VelocityDamping High="0.95" Low="0.7"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu FramesPerRow="8" SingleRow="1" SpeedMultiplier="0.3" TotalFrames="64"/>
+		</Draw>
+		<Volume>
+			<Cylinder Radius="5">
+				<Offset x="0" y="0" z="0"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="6" Low="-6"/>
+					<y High="6" Low="-6"/>
+					<z High="5" Low="1"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRate High="0" Low="-1"/>
+				<SizeRateDamping High="1" Low="1"/>
+				<AngleZ High="7" Low="-7"/>
+				<AngularRateZ High="0.05" Low="-0.05"/>
+				<AngularDamping High="1" Low="1"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+	
+	<FXParticleSystemTemplate ParticleTexture="FXBloomAdd" PerParticleAttachedSystem="" Priority="VERY_LOW_OR_ABOVE" SortLevel="1" SystemLifetime="1" Type="GPU_PARTICLE" id="VehicleN_DeathFlash">
+		<Lifetime High="10" Low="7"/>
+		<Size High="25" Low="20"/>
+		<BurstCount High="3" Low="3"/>
+		<Colors>
+			<Color Frame="1" RelativeAge="0">
+				<Color b="1" g="1" r="1"/>
+			</Color>
+			<Color Frame="2" RelativeAge="10">
+				<Color b="0.447059" g="0.447059" r="0.447059"/>
+			</Color>
+			<Color Frame="3" RelativeAge="20">
+				<Color b="1" g="1" r="1"/>
+			</Color>
+			<Color Frame="4" RelativeAge="100">
+				<Color b="0" g="0" r="0"/>
+			</Color>
+			<ColorScale High="2" Low="2"/>
+		</Colors>
+		<Physics>
+			<Default>
+				<VelocityDamping High="1" Low="1"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu SpeedMultiplier="1"/>
+		</Draw>
+		<Volume>
+			<Cylinder>
+				<Offset x="0" y="0" z="0"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="0" Low="0"/>
+					<y High="0" Low="0"/>
+					<z High="0" Low="0"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRate High="2" Low="2"/>
+				<SizeRateDamping High="1.1" Low="1.1"/>
+				<AngleZ High="7" Low="0"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+	
+	<FXParticleSystemTemplate ParticleTexture="FXLenzFlare01" PerParticleAttachedSystem="" Priority="MEDIUM_OR_ABOVE" SystemLifetime="1" id="VehicleN_DeathLight">
+		<Lifetime High="25" Low="25"/>
+		<Size High="110" Low="110"/>
+		<BurstCount High="1" Low="1"/>
+		<Colors>
+			<Color Frame="1" RelativeAge="0">
+				<Color b="0" g="0.501961" r="1"/>
+			</Color>
+			<Color Frame="2" RelativeAge="9.999999">
+				<Color b="0.156863" g="0.494118" r="1"/>
+			</Color>
+			<Color Frame="3" RelativeAge="100">
+				<Color b="0" g="0" r="0"/>
+			</Color>
+			<ColorScale High="2" Low="2"/>
+		</Colors>
+		<Physics>
+			<Default>
+				<VelocityDamping High="1" Low="1"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<LightSource MaximumIntensityRadiusRatio="0.5"/>
+		</Draw>
+		<Volume>
+			<Cylinder>
+				<Offset x="0" y="0" z="0"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="0" Low="0"/>
+					<y High="0" Low="0"/>
+					<z High="1" Low="1"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRate High="1.5" Low="1.5"/>
+				<SizeRateDamping High="0.99" Low="0.99"/>
+				<AngleZ High="3" Low="-3"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+	
+	<FXParticleSystemTemplate IsEmitAboveGroundOnly="true" ParticleTexture="FXFlakExplosion_5x5" PerParticleAttachedSystem="" Priority="MEDIUM_OR_ABOVE" Shader="ALPHA" SystemLifetime="1" Type="GPU_PARTICLE" id="VehicleN_DeathSmoke">
+		<Lifetime High="45" Low="30"/>
+		<Size High="55" Low="40"/>
+		<BurstCount High="25" Low="15"/>
+		<InitialDelay High="1" Low="1"/>
+		<Alphas>
+			<Alpha Frame="1" High="1" Low="1" RelativeAge="0"/>
+			<Alpha Frame="2" High="0" Low="0" RelativeAge="100"/>
+		</Alphas>
+		<Colors>
+			<Color Frame="1" RelativeAge="0">
+				<Color b="1" g="1" r="1"/>
+			</Color>
+			<Color Frame="2" RelativeAge="100">
+				<Color b="1" g="1" r="1"/>
+			</Color>
+			<ColorScale High="1.5" Low="1"/>
+		</Colors>
+		<Physics>
+			<Default Gravity="-0.005">
+				<VelocityDamping High="0.9" Low="0.8"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu FramesPerRow="5" SpeedMultiplier="0.6" TotalFrames="25"/>
+		</Draw>
+		<Volume>
+			<Cylinder Radius="8">
+				<Offset x="0" y="0" z="0"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="4" Low="-4"/>
+					<y High="4" Low="-4"/>
+					<z High="6" Low="2"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRate High="2" Low="1.5"/>
+				<SizeRateDamping High="1" Low="0.95"/>
+				<AngleZ High="15" Low="-15"/>
+				<AngularRateZ High="0.01" Low="-0.01"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+	
+	<FXParticleSystemTemplate ParticleTexture="FXBlast01" PerParticleAttachedSystem="" Priority="MEDIUM_OR_ABOVE" SortLevel="1" SystemLifetime="1" Type="GPU_PARTICLE" id="VehicleN_DeathSphereShock">
+		<Lifetime High="8" Low="7"/>
+		<Size High="45" Low="35"/>
+		<BurstCount High="10" Low="8"/>
+		<Colors>
+			<Color Frame="1" RelativeAge="0">
+				<Color b="0.533333" g="0.803922" r="0.984314"/>
+			</Color>
+			<Color Frame="2" RelativeAge="100">
+				<Color b="0" g="0" r="0"/>
+			</Color>
+			<ColorScale High="2" Low="1"/>
+		</Colors>
+		<Physics>
+			<Default>
+				<VelocityDamping High="1" Low="1"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu SpeedMultiplier="1"/>
+		</Draw>
+		<Volume>
+			<Cylinder>
+				<Offset x="0" y="0" z="10"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x High="0" Low="0"/>
+					<y High="0" Low="0"/>
+					<z High="0" Low="0"/>
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default>
+				<SizeRate High="8" Low="-8"/>
+				<SizeRateDamping High="1" Low="1"/>
+				<AngleZ High="7" Low="0"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

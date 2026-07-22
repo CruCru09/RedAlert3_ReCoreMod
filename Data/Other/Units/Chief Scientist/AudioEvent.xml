@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include type="instance" source="DATA:Base/BaseMissionEvaDialogue.xml" />
+		<Include type="instance" source="DATA:SageXml/Sounds/BaseSoundEffect.xml" />
+	</Includes>
+	
+	<!-- Mission dialogue -->
+	<AudioEvent id="MSIn_Scientist" inheritFrom="AudioEvent:BaseMissionEvaDialogue">
+		<Sound>MSIn_Scientist</Sound> 
+	</AudioEvent>
+	
+	
+	
+	<!-- Sound effect -->
+
+	<AudioEvent
+	id="SOV_Scientist_MoveStart"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="50"
+	VolumeShift="-5"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="-5"
+	High="5" />
+		<Delay
+	Low="0"
+	High="150" />
+		<Sound>SUScien_movStarta</Sound>
+		<Sound>SUScien_movStartb</Sound>
+		<Sound>SUScien_movStartc</Sound>
+		<Sound>SUScien_movStartd</Sound> 
+	</AudioEvent>
+
+
+	<!-- Voice -->
+
+	<AudioEvent id="SOV_SovietScientist_VoiceAttack" 
+		inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "110"
+		MinVolume = "105"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<!-- EP1 -->
+		<Sound>SUScien_voiAttacka</Sound>
+		<Sound>SUScien_voiAttackb</Sound>
+		<Sound>SUScien_voiAttackc</Sound>
+		<Sound>SUScien_voiAttackd</Sound>
+		<Sound>SUScien_voiAttacke</Sound>
+		<Sound>SUScien_voiAttackf</Sound>
+		<Sound>SUScien_voiAttackg</Sound>
+		<Sound>SUScien_voiAttackh</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_SovietScientist_VoiceDie" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "80"
+		VolumeShift = "-10"
+		MinVolume="0"
+		Type = "WORLD SHROUDED EVERYONE VOICE"
+		SubmixSlider = "SOUNDFX" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>SUScien_voiDiea</Sound>
+		<Sound>SUScien_voiDieb</Sound>
+		<Sound>SUScien_voiDiec</Sound>
+		<Sound>SUScien_voiDied</Sound>
+		<Sound>SUScien_voiDiee</Sound>
+		<Sound>SUScien_voiDief</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_SovietScientist_VoiceDieFire" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "80"
+		VolumeShift = "-10"
+		MinVolume="0"
+		Type = "WORLD SHROUDED EVERYONE VOICE"
+		SubmixSlider = "SOUNDFX" >
+		<PitchShift Low="-1" High="1" />
+		<Delay Low = "0" High = "750" />
+		<Sound>SUScien_voiDieFirea</Sound>
+		<Sound>SUScien_voiDieFireb</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_SovietScientist_VoiceDiePoison" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "80"
+		VolumeShift = "-10"
+		MinVolume="0"
+		Type = "WORLD SHROUDED EVERYONE VOICE"
+		SubmixSlider = "SOUNDFX" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>SUScien_voiDiePoisona</Sound>
+		<Sound>SUScien_voiDiePoisonb</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_SovietScientist_VoiceDieShock" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "80"
+		VolumeShift = "-10"
+		MinVolume="0"
+		Type = "WORLD SHROUDED EVERYONE VOICE"
+		SubmixSlider = "SOUNDFX" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>SUScien_voiDieShocka</Sound>
+		<Sound>SUScien_voiDieShockb</Sound>
+		<Sound>SUScien_voiDieShockc</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_SovietScientist_VoiceDieYurikoFall" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "80"
+		VolumeShift = "-10"
+		MinVolume="0"
+		Limit="1"
+		Type = "WORLD SHROUDED EVERYONE VOICE"
+		SubmixSlider = "SOUNDFX" >
+		<PitchShift Low="-1" High="1" />
+		<Sound>SUScien_voiDieYurikoFalla</Sound>
+		<Sound>SUScien_voiDieYurikoFallb</Sound>
+		<Sound>SUScien_voiDieYurikoFallc</Sound>
+		<Sound>SUScien_voiDieYurikoFalld</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_SovietScientist_VoiceDieYurikoUp" inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "80"
+		VolumeShift = "-10"
+		MinVolume="0"
+		Limit="1"
+		Type = "WORLD SHROUDED EVERYONE VOICE"
+		SubmixSlider = "SOUNDFX" >
+		<PitchShift Low="-1" High="1" />
+		<Delay Low = "0" High = "750" />
+		<Sound>SUScien_voiDieYurikoUpa</Sound>
+		<Sound>SUScien_voiDieYurikoUpb</Sound>
+		<Sound>SUScien_voiDieYurikoUpc</Sound>
+		<Sound>SUScien_voiDieYurikoUpd</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_SovietScientist_VoiceFear" 
+		inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "110"
+		MinVolume = "105"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<!-- EP1 -->
+		<Sound>SUScien_voiHelpMea</Sound>
+		<Sound>SUScien_voiHelpMeb</Sound>
+		<Sound>SUScien_voiHelpMec</Sound>
+		<Sound>SUScien_voiHelpMed</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_SovietScientist_VoiceMove" 
+		inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "110"
+		MinVolume = "105"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<!-- EP1 -->
+		<Sound>SUScien_voiMovea</Sound>
+		<Sound>SUScien_voiMoveb</Sound>
+		<Sound>SUScien_voiMovec</Sound>
+		<Sound>SUScien_voiMoved</Sound>
+		<Sound>SUScien_voiMovee</Sound>
+		<Sound>SUScien_voiMovef</Sound>
+		<Sound>SUScien_voiMoveg</Sound>
+		<Sound>SUScien_voiMoveh</Sound>
+		<Sound>SUScien_voiMovei</Sound>
+		<Sound>SUScien_voiMovej</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_SovietScientist_VoiceMoveAttack" 
+		inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "110"
+		MinVolume = "105"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<!-- EP1 -->
+		<Sound>SUScien_voiMvAtta</Sound>
+		<Sound>SUScien_voiMvAttb</Sound>
+		<Sound>SUScien_voiMvAttc</Sound>
+		<Sound>SUScien_voiMvAttd</Sound>
+		<Sound>SUScien_voiMvAtte</Sound>
+		<Sound>SUScien_voiMvAttf</Sound>
+		<Sound>SUScien_voiMvAttg</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_SovietScientist_VoiceSelect" 
+		inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "110"
+		MinVolume = "105"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<!-- EP1 -->
+		<Sound>SUScien_voiSelecta</Sound>
+		<Sound>SUScien_voiSelectb</Sound>
+		<Sound>SUScien_voiSelectc</Sound>
+		<Sound>SUScien_voiSelectd</Sound>
+		<Sound>SUScien_voiSelecte</Sound>
+		<Sound>SUScien_voiSelectf</Sound>
+		<Sound>SUScien_voiSelectg</Sound>
+		<Sound>SUScien_voiSelecth</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_SovietScientist_VoiceSelectBattle" 
+		inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "110"
+		MinVolume = "105"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<!-- EP1 -->
+		<Sound>SUScien_voiSelBata</Sound>
+		<Sound>SUScien_voiSelBatb</Sound>
+		<Sound>SUScien_voiSelBatc</Sound>
+		<Sound>SUScien_voiSelBatd</Sound>
+		<Sound>SUScien_voiSelBate</Sound>
+		<Sound>SUScien_voiSelBatf</Sound>
+		<Sound>SUScien_voiSelBatg</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_SovietScientist_VoiceSelectUnderFire" 
+		inheritFrom="AudioEvent:BaseUnitResponse"
+		Volume = "110"
+		MinVolume = "105"
+		Priority = "HIGH"
+		Type = "WORLD PLAYER VOICE"
+		SubmixSlider = "VOICE" >
+		<PitchShift Low="-1" High="1" />
+		<!-- EP1 -->
+		<Sound>SUScien_voiSelUnda</Sound>
+		<Sound>SUScien_voiSelUndb</Sound>
+		<Sound>SUScien_voiSelUndc</Sound>
+		<Sound>SUScien_voiSelUndd</Sound>
+		<Sound>SUScien_voiSelUnde</Sound>
+		<Sound>SUScien_voiSelUndf</Sound>
+	</AudioEvent>
+</AssetDeclaration>

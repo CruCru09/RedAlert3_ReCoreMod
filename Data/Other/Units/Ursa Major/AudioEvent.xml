@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include type="instance" source="DATA:Base/BaseMissionEvaDialogue.xml" />
+		<Include type="instance" source="DATA:SageXml/Sounds/BaseSoundEffect.xml" />
+	</Includes>
+
+	<!-- Sound effect -->
+
+	<AudioEvent id="SOV_LargeBear_AmbientDelayedLoop"
+	inheritFrom="AudioEvent:BaseUnitResponse"
+	Volume="40"
+	VolumeShift="-15"
+	MinVolume="0"
+	Control="LOOP"
+	Priority="LOWEST"
+	Type="WORLD SHROUDED EVERYONE VOICE"
+	SubmixSlider="SOUNDFX">
+	<Delay Low="10000" High="25000" />
+	<PitchShift Low="-13" High="-6" />
+	<Sound>SUBearL_voiSelectc</Sound>
+	<Sound>SUBearL_voiSelectd</Sound>
+	<Sound>SUBearL_voiSelecte</Sound>
+	<Sound>SUBearL_voiMovea</Sound>
+	<Sound>SUBearL_voiMoveb</Sound>
+	<Sound>SUBearL_voiMovec</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_LargeBear_BodyfallDirt" inheritFrom="AudioEvent:BaseSoundEffect"
+		Volume = "90"
+		VolumeShift = "-10"
+		Limit = "3"
+		Control = "INTERRUPT"
+		Type = "WORLD SHROUDED EVERYONE"
+		SubmixSlider = "SOUNDFX" >
+		<NonInterruptibleTime Low="0.0s" High="0.75s" />	
+		<PitchShift Low = "-20" High = "-15" />
+		<Delay Low = "0" High = "10" />
+		<Sound>SOV_LargeBear_BodyFalla</Sound> 
+		<Sound>SOV_LargeBear_BodyFallb</Sound> 
+		<Sound>SOV_LargeBear_BodyFallc</Sound> 
+		<Sound>SOV_LargeBear_BodyFalld</Sound> 
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_footstep"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="45"
+	VolumeShift="-5"
+	Control = "INTERRUPT"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	SubmixSlider="SOUNDFX">
+	<NonInterruptibleTime Low="0.0s" High="1.0s" />	
+	<PitchShift Low="-5" High="5" />
+		<Sound>SUBigBe_footStepa</Sound>
+		<Sound>SUBigBe_footStepb</Sound>
+		<Sound>SUBigBe_footStepc</Sound>
+		<Sound>SUBigBe_footStepd</Sound>
+		<Sound>SUBigBe_footStepe</Sound>
+		<Sound>SUBigBe_footStepf</Sound>
+		<Sound>SUBigBe_footStepg</Sound>
+		<Sound>SUBigBe_footSteph</Sound>
+		<Sound>SUBigBe_footStepi</Sound>
+		<Sound>SUBigBe_footStepj</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_Footstep2"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="30"
+	VolumeShift="-5"
+	Priority = "LOW"
+	Control = "INTERRUPT"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	SubmixSlider="SOUNDFX">
+	<NonInterruptibleTime Low="0.0s" High="0.5s" />	
+	<PitchShift Low="-15" High="-6" />
+		<Sound>WIFootS_dirtA01</Sound>
+		<Sound>WIFootS_dirtA02</Sound>
+		<Sound>WIFootS_dirtA03</Sound>
+		<Sound>WIFootS_dirtA04</Sound>
+		<Sound>WIFootS_dirtA05</Sound>
+		<Sound>WIFootS_dirtA06</Sound>
+		<Sound>WIFootS_dirtA07</Sound>
+		<Sound>WIFootS_dirtA08</Sound>
+		<Sound>SUBear_footstepa</Sound>
+		<Sound>SUBear_footstepb</Sound>
+		<Sound>SUBear_footstepc</Sound>
+		<Sound>SUBear_footstepd</Sound>
+		<Sound>SUBear_footstepe</Sound>
+		<Sound>SUBear_footstepf</Sound>
+		<Sound>SUBear_footstepg</Sound>
+		<Sound>SUBear_footsteph</Sound>
+	</AudioEvent>
+
+
+	<AudioEvent
+	id="SOV_LargeBear_MoveLoopWater"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="35"
+	VolumeShift="-10"
+	Limit="3"
+	Control="LOOP"
+	Type="WORLD SHROUDED EVERYONE"
+	SubmixSlider="SOUNDFX">
+	<!--<Delay Low = "5" High = "10" />-->
+	<!--PerFileVolumeShift="-70"-->
+	<PerFilePitchShift Low="-15" High="-5" />
+		<Sound>WInfantry_swimA</Sound> <Sound>WInfantry_swimB</Sound> <Sound>WInfantry_swimC</Sound> <Sound>WInfantry_swimD</Sound> <Sound>WInfantry_swimE</Sound> <Sound>WInfantry_swimF</Sound> <Sound>WInfantry_swimG</Sound> <Sound>WInfantry_swimH</Sound> <Sound>WInfantry_swimI</Sound> <Sound>WInfantry_swimJ</Sound>
+		<Sound>WInfantry_swimK</Sound> <Sound>WInfantry_swimL</Sound> <Sound>WInfantry_swimM</Sound> <Sound>WInfantry_swimN</Sound> <Sound>WInfantry_swimO</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_MoveStartWater"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="40"
+	VolumeShift="-15"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="-25"
+	High="-16" />
+		<Sound>SUComma_movStaWatea</Sound> <Sound>SUComma_movStaWateb</Sound> <Sound>SUComma_movStaWatec</Sound> <Sound>SUComma_movStaWated</Sound> <Sound>SUComma_movStaWatee</Sound> 
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_ParachuteOpen"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="70"
+	VolumeShift="-5"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="-15"
+	High="-5" />
+		<Sound>TEMP_RA2_gparacha</Sound> <Sound>TEMP_RA2_gparachb</Sound> <Sound>TEMP_RA2_gparachc</Sound> 
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_PawImpactHuman"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="65"
+	VolumeShift="-10"
+	Control = "INTERRUPT"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	SubmixSlider="SOUNDFX">
+	<NonInterruptibleTime Low="0.0s" High="0.6s" />	
+	<PitchShift Low="-5" High="5" />
+	<Sound>SUBearL_pawImpact1a</Sound>
+	<Sound>SUBearL_pawImpact1b</Sound>
+	<Sound>SUBearL_pawImpact1c</Sound>
+	<Sound>SUBearL_pawImpact1d</Sound>
+	<Sound>SUBearL_pawImpact1e</Sound>
+<!--
+	<Sound>SUBearL_pawImpact1f</Sound>
+	<Sound>SUBearL_pawImpact1g</Sound>
+-->
+	<Sound>SUBearL_pawImpact1h</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_PawImpactVehicle"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="65"
+	VolumeShift="-10"
+	Control = "INTERRUPT"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	SubmixSlider="SOUNDFX">
+	<NonInterruptibleTime Low="0.0s" High="0.6s" />	
+	<PitchShift Low="-5" High="5" />
+	<Sound>SUBearL_pawImpact2a</Sound>
+	<Sound>SUBearL_pawImpact2b</Sound>
+	<Sound>SUBearL_pawImpact2c</Sound>
+	<Sound>SUBearL_pawImpact2d</Sound>
+	<Sound>SUBearL_pawImpact2e</Sound>
+	<Sound>SUBearL_pawImpact2f</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_RoarStun"
+	inheritFrom="AudioEvent:BaseUnitResponse"
+	Volume="105"
+	MinVolume="0"
+	VolumeShift="-10"
+	Limit="2"
+	Priority="HIGH"
+	Type="WORLD SHROUDED EVERYONE VOICE"
+	SubmixSlider="SOUNDFX">
+	<Delay
+	Low="0"
+	High="75" />
+	<PitchShift
+	Low="-15"
+	High="-5" />
+		<Sound>SUBear_roara</Sound> 
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_SelectWater"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="40"
+	VolumeShift="-10"
+	MinVolume="30"
+	Limit="3"
+	Type="WORLD PLAYER"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="-25"
+	High="-16" />
+		<Sound>SUComma_selWatera</Sound> <Sound>SUComma_selWaterb</Sound> <Sound>SUComma_selWaterc</Sound> <Sound>SUComma_selWaterd</Sound> <Sound>SUComma_selWatere</Sound> 
+		<Sound>SUComma_selWaterf</Sound> 
+	</AudioEvent>
+
+	<AudioEvent id="SOV_LargeBear_Swipe" inheritFrom="AudioEvent:BaseSoundEffect"
+		Volume = "75"
+		VolumeShift = "-10"
+		Limit = "3"
+		Type = "WORLD SHROUDED EVERYONE"
+		SubmixSlider = "SOUNDFX" >
+		<PitchShift Low = "-5" High = "5" />
+		<InitialDelay Low = "0" High = "33" />
+		<Sound>SUBearL_swipea</Sound> 
+		<Sound>SUBearL_swipeb</Sound> 
+		<Sound>SUBearL_swipec</Sound> 
+		<Sound>SUBearL_swiped</Sound> 
+		<Sound>SUBearL_swipee</Sound> 
+		<Sound>SUBearL_swipef</Sound> 
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_WaterSplash"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="70"
+	VolumeShift="-10"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="-25"
+	High="-15" />	
+		<Sound>GUInfan_waterSplasha</Sound> <Sound>GUInfan_waterSplashb</Sound> <Sound>GUInfan_waterSplashc</Sound> <Sound>GUInfan_waterSplashd</Sound> 
+		<Sound>GUInfan_waterSplashe</Sound> <Sound>GUInfan_waterSplashf</Sound> <Sound>GUInfan_waterSplashg</Sound> <Sound>GUInfan_waterSplashh</Sound> 
+		<Sound>GUInfan_waterSplashi</Sound> <Sound>GUInfan_waterSplashj</Sound> <Sound>GUInfan_waterSplashk</Sound> <Sound>GUInfan_waterSplashl</Sound> 
+		<Sound>GUInfan_waterSplashm</Sound> <Sound>GUInfan_waterSplashn</Sound> <Sound>GUInfan_waterSplasho</Sound> <Sound>GUInfan_waterSplashp</Sound> 
+		<Sound>GUInfan_waterSplashq</Sound> <Sound>GUInfan_waterSplashr</Sound> <Sound>GUInfan_waterSplashs</Sound> <Sound>GUInfan_waterSplasht</Sound> 
+		<Sound>GUInfan_waterSplashu</Sound> <Sound>GUInfan_waterSplashv</Sound> <Sound>GUInfan_waterSplashw</Sound> <Sound>GUInfan_waterSplashx</Sound> 
+	</AudioEvent>
+
+	<!-- Voice -->
+
+	<AudioEvent
+	id="SOV_LargeBear_VoiceAttack"
+	inheritFrom="AudioEvent:BaseUnitResponse"
+	Volume="115"
+	MinVolume="105"
+	Priority="HIGH"
+	Type="WORLD PLAYER VOICE"
+	SubmixSlider="SOUNDFX">
+	<PitchShift Low="-13" High="-6" />
+	<Sound>SUBearL_voiSelecta</Sound>
+	<Sound>SUBearL_voiAttacka</Sound>
+	<Sound>SUBearL_voiAttackb</Sound>
+	<Sound>SUBearL_voiAttackc</Sound>
+	<Sound>SUBearL_voiAttackd</Sound>
+	<Sound>SUBearL_voiAttacke</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_VoiceCreate"
+	inheritFrom="AudioEvent:BaseUnitResponse"
+	Volume="110"
+	MinVolume="100"
+	Priority="HIGH"
+	Type="WORLD PLAYER VOICE"
+	SubmixSlider="SOUNDFX">
+	<PitchShift Low="-13" High="-6" />
+	<Sound>SUBearL_voiSelectb</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_VoiceDieOnLand"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="90"
+	Type="WORLD SHROUDED EVERYONE VOICE"
+	SubmixSlider="SOUNDFX">
+	<PitchShift Low="-13" High="-6" />
+	<Sound>SUBearL_voiSelecta</Sound>
+	<Sound>SUBearL_voiSelectc</Sound>
+	<Sound>SUBearL_voiSelectd</Sound>
+	<Sound>SUBearL_voiSelecte</Sound>
+	<Sound>SUBearL_voiAttacka</Sound>
+	<Sound>SUBearL_voiAttackb</Sound>
+	<Sound>SUBearL_voiAttackc</Sound>
+	<Sound>SUBearL_voiAttackd</Sound>
+	<Sound>SUBearL_voiAttacke</Sound>
+	<Sound>SUBearL_voiMovea</Sound>
+	<Sound>SUBearL_voiMoveb</Sound>
+	<Sound>SUBearL_voiMovec</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_VoiceDieInWater"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="90"
+	Type="WORLD SHROUDED EVERYONE VOICE"
+	SubmixSlider="SOUNDFX">
+	<PitchShift Low="-13" High="-6" />
+	<Sound>SUBearL_voiSelecta</Sound>
+	<Sound>SUBearL_voiSelectc</Sound>
+	<Sound>SUBearL_voiSelectd</Sound>
+	<Sound>SUBearL_voiSelecte</Sound>
+	<Sound>SUBearL_voiAttacka</Sound>
+	<Sound>SUBearL_voiAttackb</Sound>
+	<Sound>SUBearL_voiAttackc</Sound>
+	<Sound>SUBearL_voiAttackd</Sound>
+	<Sound>SUBearL_voiAttacke</Sound>
+	<Sound>SUBearL_voiMovea</Sound>
+	<Sound>SUBearL_voiMoveb</Sound>
+	<Sound>SUBearL_voiMovec</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_LargeBear_VoiceDieYurikoFall" inheritFrom="AudioEvent:BaseUnitResponse"
+	Volume = "95"
+	VolumeShift = "-10"
+	MinVolume="0"
+	Limit="1"
+	Type = "WORLD SHROUDED EVERYONE VOICE"
+	SubmixSlider = "SOUNDFX" >
+	<PitchShift Low="-13" High="-6" />
+	<Sound>SUBearL_voiDieFalla</Sound>
+	<Sound>SUBearL_voiDieFallb</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="SOV_LargeBear_VoiceDieYurikoUp" inheritFrom="AudioEvent:BaseUnitResponse"
+	Volume = "105"
+	VolumeShift = "-10"
+	MinVolume="0"
+	Limit="1"
+	Type = "WORLD SHROUDED EVERYONE VOICE"
+	SubmixSlider = "SOUNDFX" >
+	<PitchShift Low="-13" High="-6" />
+	<Delay Low = "0" High = "750" />
+	<Sound>SUBearL_voiDieWatea</Sound>
+	<Sound>SUBearL_voiDieWateb</Sound>
+	<Sound>SUBearL_voiDieWatec</Sound>
+	<Sound>SUBearL_voiDieWated</Sound>
+	<Sound>SUBearL_voiDieWatee</Sound>
+	<Sound>SUBearL_voiDieWatef</Sound>
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_VoiceFall"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="85"
+	Type="WORLD SHROUDED EVERYONE VOICE"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="-20"
+	High="0" />
+		<!-- 
+		<Sound>SUBear_voiDieFalla</Sound> <Sound>SUBear_voiDieFallb</Sound> 
+		<Sound>SUBear_voiDieLanda</Sound> <Sound>SUBear_voiDieLandb</Sound> <Sound>SUBear_voiDieLandc</Sound> <Sound>SUBear_voiDieLandd</Sound> <Sound>SUBear_voiDieLande</Sound> -->
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_VoiceFear"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="85"
+	PlayPercent="100"
+	Priority="LOW"
+	Limit="1"
+	Type="WORLD SHROUDED EVERYONE VOICE"
+	SubmixSlider="SOUNDFX">
+	<PitchShift Low="-13" High="-6" />
+		<!-- <Sound>SUBear_voiDieWated</Sound> -->
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_VoiceMove"
+	inheritFrom="AudioEvent:BaseUnitResponse"
+	Volume="110"
+	MinVolume="100"
+	Priority="HIGH"
+	Type="WORLD PLAYER VOICE"
+	SubmixSlider="SOUNDFX">
+	<PitchShift Low="-13" High="-6" />
+	<Sound>SUBearL_voiMovea</Sound>
+	<Sound>SUBearL_voiMoveb</Sound>
+	<Sound>SUBearL_voiMovec</Sound>
+	<Sound>SUBearL_voiMoved</Sound>
+	<Sound>SUBearL_voiMovee</Sound> 
+	</AudioEvent>
+
+	<AudioEvent
+	id="SOV_LargeBear_VoiceSelect"
+	inheritFrom="AudioEvent:BaseUnitResponse"
+	Volume="110"
+	MinVolume="100"
+	Priority="HIGH"
+	Type="WORLD PLAYER VOICE"
+	SubmixSlider="SOUNDFX">
+	<PitchShift Low="-13" High="-6" />
+	<Sound>SUBearL_voiSelectc</Sound>
+	<Sound>SUBearL_voiSelectd</Sound>
+	<Sound>SUBearL_voiSelecte</Sound>
+	</AudioEvent>
+</AssetDeclaration>

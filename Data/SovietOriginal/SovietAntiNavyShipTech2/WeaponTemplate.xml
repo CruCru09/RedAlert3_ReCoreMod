@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- 普通鱼雷武器 -->
+	<WeaponTemplate
+		id="SovietAntiNavyShipTech2Torpedo"
+		AttackRange="150.0"
+		WeaponSpeed="250"
+		CanFireWhileMoving="true"
+		ClipSize="2"
+		FireSound="SOV_AkulaSub_WeaponFire_TorpedoMS"
+        Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		AcceptableAimDelta="5d"
+		RequiredAntiMask="ANTI_WATER ANTI_SUBMERGED ANTI_STRUCTURE"
+		ForbiddenAntiMask="ANTI_GROUND"
+		FinishAttackOnceStarted="true">
+		<FiringDuration
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<ClipReloadTime
+			MinSeconds="3s"
+			MaxSeconds="3s" />
+		<Nuggets>
+			<ProjectileNugget
+				id="SovietAntiNavyShipTech2TorpedoProjectileNugget"
+				ProjectileTemplate="SovietAntiNavyShipTech2TorpedoProjectile"
+				WarheadTemplate="SovietAntiNavyShipTech2TorpedoWarhead">
+        		<VeterancyProjectiles
+          			VeterancyLevel="HEROIC"
+           			ProjectileTemplate="SovietAntiNavyShipTech2TorpedoProjectile_Veteran"/>
+      		</ProjectileNugget>
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- This weapon should only affect bridges 普通鱼雷攻击桥梁 -->
+	<WeaponTemplate
+		id="SovietAntiNavyShipTech2TorpedoForBridges"
+		inheritFrom="SovietAntiNavyShipTech2Torpedo"
+		RequiredAntiMask="ANTI_STRUCTURE"
+		ForbiddenAntiMask="ANTI_SUBMERGED">
+		<Nuggets>
+			<ProjectileNugget
+				id="SovietAntiNavyShipTech2TorpedoProjectileNugget">
+            	<SpecialObjectFilter
+					Rule="ANY"
+					Include="BRIDGE_SEGMENT BRIDGE" />	
+      		</ProjectileNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 普通鱼雷 弹头 -->
+    <WeaponTemplate
+		id="SovietAntiNavyShipTech2TorpedoWarhead"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+        Flags="NOT_ATTRACTED_BY_MAGNETS" 
+		RequiredAntiMask="ANTI_WATER ANTI_SUBMERGED ANTI_STRUCTURE"
+ 		>
+		<Nuggets>
+			<DamageNugget
+				Damage="150.0"
+				Radius="15.0"
+				DamageType="CONCUSSIVE"
+				DeathType="EXPLODED" />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- 超级普通鱼雷武器 -->
+	<WeaponTemplate
+		id="SovietAntiNavyShipTech2SuperTorpedos"
+		WeaponSpeed="150.0"
+		AttackRange="100000.0"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		FireFX="FX_SovietTorpedoFire"
+		ClipSize="2"
+		FireSound="SOV_AkulaSub_WeaponFire_UltraTorpedoMS"
+		FireVeteranFX="FX_SovietTorpedoFire"
+		CanFireWhileMoving="true"
+		RequiredAntiMask="ANTI_WATER ANTI_SUBMERGED ANTI_STRUCTURE ANTI_AIRBORNE_VEHICLE"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS" >
+		<FiringDuration
+			MinSeconds="1s"
+			MaxSeconds="1s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="SovietAntiNavyShipTech2SuperTorpedoProjectile"
+				WarheadTemplate="SovietAntiNavyShipTech2TorpedoWarhead">
+				<AttackOffset x="5000.0" y="150.0"/>
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="SovietAntiNavyShipTech2SuperTorpedoProjectile"/>
+				<SpecificBarrelOverride>0</SpecificBarrelOverride>
+			</ProjectileNugget>
+			<ProjectileNugget
+				ProjectileTemplate="SovietAntiNavyShipTech2SuperTorpedoProjectile"
+				WarheadTemplate="SovietAntiNavyShipTech2TorpedoWarhead">
+				<AttackOffset x="5000.0" y="-150.0"/>
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="SovietAntiNavyShipTech2SuperTorpedoProjectile"/>
+				<SpecificBarrelOverride>1</SpecificBarrelOverride>
+			</ProjectileNugget>
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- 超级普通鱼雷 弹头 -->
+	<WeaponTemplate
+		id="SovietAntiNavyShipTech2SuperTorpedoWarhead"
+		AttackRange="100000.0"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_WATER ANTI_SUBMERGED ANTI_STRUCTURE ANTI_AIRBORNE_VEHICLE"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+        Flags="NOT_ATTRACTED_BY_MAGNETS">
+		<Nuggets>
+			<DamageNugget
+				id="DefaultDamageNugget" 
+				Damage="350.0"
+				Radius="20.0"
+				DamageTaperOff="100"
+				DamageType="CONCUSSIVE"
+				DamageFXType="SOVIET_TORPEDO"
+				DeathType="EXPLODED"/>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<Include type="all" source="FXParticleSystemTemplate.xml" />
+
+		<Include type="all" source="Structures/Castle Gate.xml" />
+		<Include type="all" source="Structures/Castle Square.xml" />
+		<Include type="all" source="Structures/Castle Tower.xml" />
+		<Include type="all" source="Structures/Castle Wall.xml" />
+
+		<Include type="all" source="Units/Chief Scientist.xml" />
+		<Include type="all" source="Units/Kenji Mecha.xml" />
+		<Include type="all" source="Units/Ursa Major.xml" />
+	</Includes>
+</AssetDeclaration>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<W3DContainer
+		id="SULARGESCOUTINFANTRY_ELEC_SKN"
+		Hierarchy="SULARGESCOUTINFANTRY_ELEC_SKL">
+		<SubObject
+			SubObjectID="BEAR_SKELETON"
+			BoneIndex="0">
+			<RenderObject>
+				<Mesh>SULARGESCOUTINFANTRY_ELEC_SKN.BEAR_SKELETON</Mesh>
+			</RenderObject>
+		</SubObject>
+	</W3DContainer>
+</AssetDeclaration>

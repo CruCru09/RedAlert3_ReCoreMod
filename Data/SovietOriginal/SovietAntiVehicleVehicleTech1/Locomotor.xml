@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!-- 铁锤坦克 -->
+	<LocomotorTemplate
+		id="SovietAntiVehicleVehicleTech1Locomotor"
+		Surfaces="GROUND CRUSHABLE_OBSTACLE" 
+		TurnTimeSeconds="1.25s"
+		TurnTimeDamagedSeconds="1.25s"
+		MaxSpeedDamaged="75%"
+		AccelerationSeconds="0.6s"
+		BrakingSeconds="0.4s"
+		SlowTurnRadius="0.0" 
+		FastTurnRadius="20.0"
+		BehaviorZ="NO_MOTIVE_FORCE"	
+		Appearance="TREADS"
+		HasSuspension="true"
+		TurnThresholdHS="90d"
+		UseTerrainSmoothing="true"
+		CanReverseMove="true"
+		AccelPitchLimit="4d"
+		BounceKick="0.3r"
+		PitchStiffness="0.2"
+		RollStiffness="0.75"
+		PitchDamping="0.2"
+		RollDamping="0.75"
+		ForwardAccelerationPitchFactor="0.02"
+		LateralAccelerationRollFactor="0.0"
+		ClampOrientationToPathTangent="true"
+		WheelTurnAngle="0d"
+		ReorientIfTurnTooSharp="true">
+		<BounceKickTerrainMap>TankBounceKickTerrainMapping</BounceKickTerrainMap>
+	</LocomotorTemplate>
+</AssetDeclaration>

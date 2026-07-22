@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<!-- The default tank projectile -->
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xai="uri:ea.com:eala:asset:instance">
+	<Tags></Tags>
+	<Includes>
+		<Include
+			type="all"
+			source="ART:FXSovietShell.w3x" />
+		<Include
+			type="instance"
+			source="DATA:BaseObjects/BaseProjectile.xml"/>
+	</Includes>
+	<GameObject
+		id="FXSovietAntiVehicleVehicleTech3Projectile"
+		inheritFrom="BaseProjectile"
+		Side="SOVIET"
+		EditorName="FXSovietAntiVehicleVehicleTech3Projectile">
+		<Draws>
+			<ScriptedModelDraw
+				id="ModuleTag_ScriptedModelDraw">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="FXSovietShell_Muzzle01" />
+          <ParticleSysBone
+						BoneName="NONE"
+						FXParticleSystemTemplate="FX_TankShellTrail"
+						FollowBone="false" />
+          <ParticleSysBone
+						BoneName="NONE"
+						FXParticleSystemTemplate="FX_FireProjectileLight_Shell"
+						FollowBone="false" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+		</Draws>
+		<Behaviors>
+			<FXListBehavior
+				id="ModuleTag_FXLists">
+				<DieMuxData
+					DeathTypes="ALL" />
+					<Event
+						Index="onDeath"
+						FX=""/>
+			</FXListBehavior>
+			<DestroyDie
+				id="ModuleTag_Die">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</DestroyDie>
+			<BezierProjectile
+				id="ModuleTag_BezierProjectileBehavior"
+				Flags="ORIENT_TO_FLIGHT_PATH DETONATE_CALLS_KILL"
+				FirstHeightMin="0"
+				FirstHeightMax="0"
+				SecondHeightMin="0"
+				SecondHeightMax="0"
+				FirstPercentIndent="33"
+				SecondPercentIndent="66"
+				CurveFlattenMinDist="300"
+				FlightPathAdjustDistPerSecond="300"
+				GroundHitFX="FX_ApocalypseShellMiss"/>
+				
+		<!-- 抛射体命中后坐力 -->
+			<FireWeaponUpdate
+				id="ModuleTag_FireWeaponUpdate">
+				<FireWeaponNugget
+					WeaponName="RecoilAttachWeapon"
+					FireDelay="0.0s">
+				</FireWeaponNugget>
+			</FireWeaponUpdate>
+			
+			<AttachUpdate
+				id="ModuleTag_AttachUpdate"
+				Range="1"
+				Flags="STICK_TO_PARENT ADD_BOUNCE_TO_PARENT"
+				BounceTimeout="0.5s"
+				BounceAmount="0.2">
+				<ObjectFilter
+					Rule="ANY"
+					Include="VEHICLE"
+					Exclude="AIRCRAFT STRUCTURE"
+					Relationship="ENEMIES NEUTRAL"/>
+			</AttachUpdate>
+		</Behaviors>
+	</GameObject>
+
+	<GameObject
+		inheritFrom="FXSovietAntiVehicleVehicleTech3Projectile"
+		id="FXSovietAntiVehicleVehicleTech3Projectile_Veteran"
+		EditorName="FXSovietAntiVehicleVehicleTech3Projectile_Veteran">
+		<Draws>
+			<ScriptedModelDraw
+				id="ModuleTag_ScriptedModelDraw"
+				xai:joinAction="Replace">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="FXSovietShell_Muzzle01" />
+          <ParticleSysBone
+						BoneName="NONE"
+						FXParticleSystemTemplate="FX_TankShellTrail"
+						FollowBone="false" />
+          <ParticleSysBone
+						BoneName="NONE"
+						FXParticleSystemTemplate="FX_FireProjectileLight_Shell"
+						FollowBone="false" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+		</Draws>
+		<Behaviors>
+			<ProjectileUpdate
+				id="ModuleTag_ProjectileUpdate"
+				StateMachine="StraightLineProjectile"
+				MinTargetDistance="5">
+				<Movement>
+					<MoveInStraightLine
+						MuzzleVelocity="50.0" />
+				</Movement>
+			</ProjectileUpdate>
+			<FXListBehavior
+				id="ModuleTag_FXLists"
+				xai:joinAction="Replace">
+				<DieMuxData
+					DeathTypes="ALL" />
+				<Event
+					Index="onDeath"
+					FX="" />
+			</FXListBehavior>
+		</Behaviors>
+	</GameObject>
+
+</AssetDeclaration>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="SovietLargeScoutInfantryMaul"
+		AttackRange="15.0"
+		ChaseWeapon="true"
+		WeaponSpeed="999999.0"
+		ReAcquireDetailType="PRE_FIRE"
+		ClipSize="1"
+		AcceptableAimDelta="10d"
+		CanFireWhileMoving="false"
+		DamageDealtAtSelfPosition="true"
+		HitStoredTarget="true"
+		MeleeWeapon="true"
+		IgnoresContactPoints="true"
+		FinishAttackOnceStarted="true"
+		RadiusDamageAffects="ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		Flags="NOT_ATTRACTED_BY_MAGNETS">
+		<FiringDuration
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+		<ClipReloadTime
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+		<Nuggets>
+				<!-- SOVIET_BIGBEAR does not work under DamageFXType -->
+			<DamageNugget
+				Damage="300.0"
+				Radius="50.0"
+				DamageArc="75d"
+				DelayTimeSeconds="0.3s"
+				DamageType="EXPLOSIVE"
+				DamageFXType="NOD_MINE"
+				DeathType="NORMAL"
+				PartitionFilterTestType="SPHERE"
+				ForceFXPositionToVictim="true">
+				<SpecialObjectFilter
+					Rule="ALL">
+				</SpecialObjectFilter>
+			</DamageNugget>
+			<MetaImpactNugget
+				id="DefaultMetaImpactNugget" 
+				ShockWaveAmount="50"
+				ShockWaveRadius="50.0"
+				ShockWaveArc="75d"
+				ForbiddenTargetModelCondition="STUNNED STUNNED_STANDING_UP STUNNED_FLAILING"/>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

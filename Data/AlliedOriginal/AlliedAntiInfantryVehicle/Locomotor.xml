@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- 激流ACV 陆地移动 -->
+	<LocomotorTemplate
+		id="AlliedAntiInfantryVehicleLocomotor"
+		Surfaces="GROUND CRUSHABLE_OBSTACLE"
+		TurnTimeSeconds="1.0s"
+		TurnTimeDamagedSeconds="1.2s"
+		MaxSpeedDamaged="75%"
+		AccelerationSeconds="0.01s"
+		BrakingSeconds="0.01s"
+		SlowTurnRadius="0.0"
+		FastTurnRadius="20.0"
+		BehaviorZ="NO_MOTIVE_FORCE"
+		Appearance="FOUR_WHEELS"
+		UseTerrainSmoothing="true"
+		CanReverseMove="true"
+		AccelPitchLimit="4d"
+		BounceKick="7d"
+		PitchStiffness="0.2"
+		RollStiffness="0.75"
+		PitchDamping="0.15"
+		RollDamping="0.75"
+		ForwardAccelerationPitchFactor="0.01"
+		LateralAccelerationRollFactor="0.0"
+		HasSuspension="true"
+		ClampOrientationToPathTangent="true"
+		ReorientIfTurnTooSharp="true">
+		<BounceKickTerrainMap>TankBounceKickTerrainMapping</BounceKickTerrainMap>
+	</LocomotorTemplate>
+	
+	<!-- 激流ACV 水上移动 -->
+	<LocomotorTemplate
+		id="AlliedAntiInfantryWaterLocomotor"
+		Surfaces="DEEP_WATER WATER"
+		TurnTimeSeconds="1.0s"
+		TurnTimeDamagedSeconds="1.2s"
+		AccelerationSeconds="0.6s"
+		BrakingSeconds="0.5s"
+		SlowTurnRadius="10.0"
+		FastTurnRadius="20.0"
+		MinTurnSpeed="0%"
+		PreferredHeight="0"
+		BehaviorZ="SEA_LEVEL"
+		Appearance="FOUR_WHEELS"
+		HasSuspension="true"
+		UseTerrainSmoothing="true"
+		ActiveObjectStatus="WATER_LOCOMOTOR_ACTIVE OVER_WATER"
+		ActiveModelConditions="OVER_WATER"
+		ClampOrientationToPathTangent="true"
+		ReorientIfTurnTooSharp="true"
+		AccelPitchLimit="2d"
+		PitchStiffness="0.2"
+		RollStiffness="0.2"
+		PitchDamping="0.2"
+		RollDamping="0.2"
+		ForwardAccelerationPitchFactor="0.01"
+		LateralAccelerationRollFactor="-0.01"
+		ElevatorCorrectionDegree="0.06"
+		ElevatorCorrectionRate="0.06"
+		AeleronCorrectionDegree="0.1"
+		AeleronCorrectionRate="0.07"
+	/>
+	
+</AssetDeclaration>

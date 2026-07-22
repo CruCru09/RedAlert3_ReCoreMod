@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+	<!-- 苏联单位 -->
+		
+		<!-- V4导弹发射车 -->
+		<Include type="all" source="SovietAntiStructureVehicle/Includes.xml" />
+		
+		<!-- 天启坦克 -->
+		<Include type="all" source="SovietAntiVehicleVehicleTech3/Includes.xml" />
+		
+		<!-- 铁锤坦克 -->
+		<Include type="all" source="SovietAntiVehicleVehicleTech1/Includes.xml" />
+		
+		<!-- 采矿车 -->
+		<Include type="all" source="SovietMiner/Includes.xml" />
+		
+		<!-- 磁爆快艇 -->
+		<Include type="all" source="SovietAntiNavyShipTech1/Includes.xml" />
+		
+		<!-- 基洛夫 -->
+		<Include type="all" source="SovietBomberAircraft/Includes.xml" />
+		
+		<!-- 战熊 -->
+		<Include type="all" source="SovietScoutInfantry/Includes.xml" />
+		
+		<!-- 防空部队 -->
+		<Include type="all" source="SovietAntiVehicleInfantry/Includes.xml" />
+		
+		<!-- 征召兵 -->
+		<Include type="all" source="SovietAntiInfantryInfantry/Includes.xml" />
+		
+		<!-- 恐怖机械人 -->
+		<Include type="all" source="SovietScoutVehicle/Includes.xml" />
+		
+		<!-- 阿库拉潜艇 -->
+		<Include type="all" source="SovietAntiNavyShipTech2/Includes.xml" />
+		
+		<!-- 无畏战舰 -->
+		<Include type="all" source="SovietAntiStructureShip/Includes.xml" />
+		
+		<!-- 双刃直升机 -->
+		<Include type="all" source="SovietAntiGroundAircraft/Includes.xml" />
+		
+		<!-- 史普尼克勘查车 -->
+		<Include type="all" source="SovietSurveyor/Includes.xml" />
+		
+		<!-- 牛蛙载具 -->
+		<Include type="all" source="SovietAntiAirShip/Includes.xml" />
+		
+		<!-- 米格战斗机 -->
+		<Include type="all" source="SovietFighterAircraft/Includes.xml" />
+		
+		<!-- 娜塔莎 -->
+		<Include type="all" source="SovietCommandoTech1/Includes.xml" />
+		
+		<!-- 镰刀机甲 -->
+		<Include type="all" source="SovietAntiInfantryVehicle/Includes.xml" />
+		
+		
+	<!-- 苏联建筑 -->
+		
+		<!-- 船厂 -->
+		<Include type="all" source="SovietNavalYard/Includes.xml" />
+		
+		<!-- 战争工厂 -->
+		<Include type="all" source="SovietWarFactory/Includes.xml" />
+		
+		<!-- 机场 -->
+		<Include type="all" source="SovietAirfield/Includes.xml" />
+		
+		<!-- 前哨基地 -->
+		<Include type="all" source="SovietOutPost/Includes.xml" />
+		
+		<!-- 高射炮 -->
+		<Include type="all" source="SovietBaseDefenseAir/Includes.xml" />
+		
+		<!-- 围墙 -->
+		<Include type="all" source="SovietWallPiece/Includes.xml" />
+	</Includes>
+</AssetDeclaration>

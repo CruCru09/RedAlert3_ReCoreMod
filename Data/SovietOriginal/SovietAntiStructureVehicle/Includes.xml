@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- V4导弹发射车 GameObject -->
+		<Include type="all" source="SovietAntiStructureVehicle.xml" />
+		
+		<!-- V4导弹发射车 导弹抛射体 -->
+		<Include type="all" source="SovietAntiStructureVehicleV4RocketProjectile.xml" />
+		
+		<!-- V4导弹发射车 MIRV散弹抛射体 -->
+		<Include type="all" source="SovietAntiStructureVehicleMIRVMiniRocketProjectile.xml" />
+		
+		<!-- V4导弹发射车 Mirv导弹抛射体 -->
+		<Include type="all" source="SovietAntiStructureVehicleMIRVProjectile.xml" />
+		
+		<!-- V4导弹发射车 烟雾特效骨骼 -->
+		<Include type="all" source="Art/SovietAntiStructureVehicle_FXSmoke.w3x" />
+	</Includes>
+</AssetDeclaration>

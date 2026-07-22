@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+	<WeaponTemplate
+		id="JapanCommandoTech1PsyonicCrushEP1"
+		AttackRange="150.0"
+		AcceptableAimDelta="15d"
+		ClipSize="1"
+		FiringLoopSound="JAP_YurikoOmega_PsyonicLoopMS"
+		AutoReloadsClip="AUTO"
+		PreAttackType="PER_TARGET"
+		CanFireWhileMoving="false"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_LIFTED_GROUND_UNIT ANTI_WATER"
+		RadiusDamageAffects="ENEMIES"
+		Flags="NOT_ATTRACTED_BY_MAGNETS">
+		<PreAttackDelay
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<WeaponAiHintInfo
+			UseLongLockOnTimeCode="true" />
+		<Nuggets>
+			<StripMaxHealthPercentNugget
+				AmountToStrip="4%"
+				DamageType="KI" 
+				DamageFXType="JAPAN_PSIONIC"
+				DeathType="SLAUGHTERED">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="INFANTRY STRUCTURE VEHICLE VALID_TARGET_FOR_C4 TIME_BOMB"
+					StatusBitFlagsExclude="UNCONTROLLABLY_SCARED">
+					<ExcludeThing>AlliedWallPiece</ExcludeThing>
+					<ExcludeThing>SovietWallPiece</ExcludeThing>
+					<ExcludeThing>JapanWallPiece</ExcludeThing>
+				</SpecialObjectFilter>
+			</StripMaxHealthPercentNugget>
+			<ActivateLiftObjectNugget
+				Lifetime="0.2s">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="INFANTRY VEHICLE STRUCTURE VALID_TARGET_FOR_C4 TIME_BOMB"
+					StatusBitFlagsExclude="UNCONTROLLABLY_SCARED UNDER_IRON_CURTAIN">
+					<ExcludeThing>AlliedWallPiece</ExcludeThing>
+					<ExcludeThing>SovietWallPiece</ExcludeThing>
+					<ExcludeThing>JapanWallPiece</ExcludeThing>
+				</SpecialObjectFilter>
+			</ActivateLiftObjectNugget>
+			<AttributeModifierNugget
+				AttributeModifierName="AttributeMod_PsychicCrush">
+				<SpecialObjectFilter
+					Rule="NONE"
+					Include="INFANTRY"/>
+			</AttributeModifierNugget>
+			<DamageNugget
+				Damage="9999.0"
+				Radius="0.0"
+				DamageType="SNIPER"
+				DeathType="SLAUGHTERED" >
+				<SpecialObjectFilter
+					Rule="NONE"
+					Include="INFANTRY"
+					StatusBitFlags="UNCONTROLLABLY_SCARED"/>
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+
+	<WeaponTemplate
+		id="JapanCommandoTech1SniperRifleEP1"
+		AttackRange="300.0"
+		AcceptableAimDelta="15d"
+		WeaponSpeed="999999.0"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="1"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="false"
+		RequiredAntiMask="ANTI_LIFTED_GROUND_UNIT">
+		<PreAttackDelay
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<WeaponAiHintInfo
+			UseLongLockOnTimeCode="true" />
+		<Nuggets>
+			<DamageNugget
+				Damage="9999.0"
+				Radius="0.0"
+				DamageType="SNIPER"
+				DeathType="SLAUGHTERED" >
+				<SpecialObjectFilter
+					Rule="NONE"
+					Include="INFANTRY"
+					StatusBitFlags="UNCONTROLLABLY_SCARED"/>
+			</DamageNugget>
+			<AttributeModifierNugget
+				AttributeModifierName="AttributeMod_PsychicCrush">
+				<SpecialObjectFilter
+					Rule="NONE"
+					Include="INFANTRY"
+					StatusBitFlags="UNCONTROLLABLY_SCARED"/>
+			</AttributeModifierNugget>
+		</Nuggets>
+	</WeaponTemplate>
+
+	<WeaponTemplate
+		id="AAAVT1_JapanCommandoTech1PsyonicCrush"
+		inheritFrom="JapanCommandoTech1PsyonicCrushEP1">
+	</WeaponTemplate>
+
+	<WeaponTemplate
+		id="ABD_JapanCommandoTech1PsyonicCrush"
+		inheritFrom="JapanCommandoTech1PsyonicCrushEP1"
+		AttackRange="300.0">
+	</WeaponTemplate>
+
+
+ 	<WeaponTemplate
+		id="JapanCommandoTech1AirborneKiller"
+		AttackRange="150.0"
+		AcceptableAimDelta="15d"
+		ClipSize="1"
+		FiringLoopSound="JAP_YurikoOmega_PsyonicLoop"
+		AutoReloadsClip="AUTO"
+		PreAttackType="PER_TARGET"
+		CanFireWhileMoving="true"		
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY"
+		ForbiddenAntiMask="ANTI_LIFTED_GROUND_UNIT" 
+		RadiusDamageAffects="ENEMIES"
+		Flags="NOT_ATTRACTED_BY_MAGNETS RELOAD_WHEN_ATTACK_STOPS">
+		<PreAttackDelay
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="0.5s"
+			MaxSeconds="2s" />        
+		<Nuggets>
+			<ActivateLiftObjectNugget
+				Lifetime="5.0s">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="TRANSFORMER INFANTRY VEHICLE STRUCTURE VALID_TARGET_FOR_C4"
+					StatusBitFlagsExclude="UNCONTROLLABLY_SCARED UNDER_IRON_CURTAIN">
+					<ExcludeThing>AlliedWallPiece</ExcludeThing>
+					<ExcludeThing>SovietWallPiece</ExcludeThing>
+					<ExcludeThing>JapanWallPiece</ExcludeThing>
+					<ExcludeThing>AlliedGunshipAircraft</ExcludeThing>
+					<ExcludeThing>JapanFortressShip</ExcludeThing>
+				</SpecialObjectFilter>
+			</ActivateLiftObjectNugget>
+			<DamageNugget
+				Damage="250.0"
+				DamageType="EXPLOSIVE"
+				DamageFXType="JAPAN_PSIONIC"
+				  DeathType="SHATTERED">
+				<SpecialObjectFilter
+					Rule="NONE">
+					<IncludeThing>AlliedGunshipAircraft</IncludeThing>
+					<IncludeThing>JapanFortressShip</IncludeThing>
+				</SpecialObjectFilter>
+			</DamageNugget>
+			<AttributeModifierNugget
+				AttributeModifierName="AttributeModifier_50PercentSlower">
+				<SpecialObjectFilter
+					Rule="NONE">
+					<IncludeThing>AlliedGunshipAircraft</IncludeThing>
+					<IncludeThing>JapanFortressShip</IncludeThing>
+				</SpecialObjectFilter>
+			</AttributeModifierNugget>
+		</Nuggets>
+	</WeaponTemplate>
+
+	<AttributeModifier
+		id="AttributeModifier_50PercentSlower"
+		Category="NONE"
+		Duration="1s">
+		<Modifier Type="SPEED" Value="50%"/>
+	</AttributeModifier>
+
+
+	<WeaponTemplate
+		id="JapanCommandoTech1PsyonicBlast"
+		AttackRange="250.0"		
+		ClipSize="1"
+		AutoReloadsClip="AUTO"   
+		CanFireWhileMoving="false"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		RadiusDamageAffects="ENEMIES NEUTRALS"   
+        Flags="NOT_ATTRACTED_BY_MAGNETS"
+        >
+		<FiringDuration
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="500.0"
+				Radius="250.0"
+				DamageType="SNIPER"
+				DeathType="SLAUGHTERED"
+				DelayTimeSeconds="1.0s"
+				PartitionFilterTestType="CIRCLE" />
+			<MetaImpactNugget
+				ShockWaveAmount   = "89.0"
+				ShockWaveRadius   = "250.0"
+				ShockWaveZMult    = "8.5"
+				ShockwaveDelaySeconds="1.0s"
+				ShockWaveClearRadius="false">
+				<SpecialObjectFilter
+					Rule="NONE"
+					Include="INFANTRY" 
+					StatusBitFlagsExclude="NO_COLLISIONS" />
+			</MetaImpactNugget>
+			<ParalyzeNugget
+				ParalyzeType="EMP"
+				Radius="125.0"
+				DurationSeconds="4.0s">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="VEHICLE STRUCTURE"
+					Exclude="CIVILIAN_BUILDING" 
+					StatusBitFlagsExclude="AIRBORNE_TARGET"/>
+			</ParalyzeNugget>
+			<AttributeModifierNugget
+				AttributeModifierName="AttributeMod_PsychicCrush">
+				<SpecialObjectFilter
+					Rule="NONE"
+					Include="INFANTRY"/>
+			</AttributeModifierNugget>
+			<AttributeModifierNugget
+				AttributeModifierName="AttributeMod_PsychicSlam">
+				<SpecialObjectFilter
+					Rule="NONE"
+					Include="VEHICLE STRUCTURE"/>
+			</AttributeModifierNugget>
+		</Nuggets>
+	</WeaponTemplate>
+
+
+	<WeaponTemplate
+		id="JapanCommandoTech1PsyonicBlast2"
+		AttackRange="100"
+		Flags="NOT_ATTRACTED_BY_MAGNETS"
+		ClipSize="1"
+		AutoReloadsClip="AUTO"   
+		CanFireWhileMoving="false"
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER"
+		RadiusDamageAffects="SELF">
+		<FiringDuration
+			MinSeconds="0.13s"
+			MaxSeconds="0.13s" />
+		<Nuggets>
+			<WeaponOCLNugget
+				WeaponOCL="OCL_PsyonicBlastImpact2"/>
+		</Nuggets>
+	</WeaponTemplate>
+
+	<WeaponTemplate
+		id="JapanCommandoTech1PsyonicBlast3"
+		AttackRange="250.0"
+                	FireFX="FX_JapanCommandoSecondaryFire"
+		ClipSize="1"
+		AutoReloadsClip="AUTO"   
+		CanFireWhileMoving="false"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		RadiusDamageAffects="ENEMIES NEUTRALS"   
+		Flags="NOT_ATTRACTED_BY_MAGNETS">
+		<FiringDuration
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="500.0"
+				Radius="250.0"
+				DamageType="SNIPER"
+				DeathType="SLAUGHTERED"
+				DelayTimeSeconds="0.2s"
+				PartitionFilterTestType="CIRCLE" />
+			<MetaImpactNugget
+				ShockWaveAmount   = "89.0"
+				ShockWaveRadius   = "250.0"
+				ShockWaveZMult    = "8.5"
+				ShockwaveDelaySeconds="0.2s"
+				ShockWaveClearRadius="false">
+				<SpecialObjectFilter
+					Rule="NONE"
+					Include="INFANTRY" 
+					StatusBitFlagsExclude="NO_COLLISIONS" />
+			</MetaImpactNugget>
+			<ParalyzeNugget
+				ParalyzeType="EMP"
+				Radius="125.0"
+				DurationSeconds="4.0s">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="VEHICLE STRUCTURE"
+					Exclude="CIVILIAN_BUILDING" 
+					StatusBitFlagsExclude="AIRBORNE_TARGET"/>
+			</ParalyzeNugget>
+			<AttributeModifierNugget
+				AttributeModifierName="AttributeMod_PsychicCrush">
+				<SpecialObjectFilter
+					Rule="NONE"
+					Include="INFANTRY"/>
+			</AttributeModifierNugget>
+			<AttributeModifierNugget
+				AttributeModifierName="AttributeMod_PsychicSlam">
+				<SpecialObjectFilter
+					Rule="NONE"
+					Include="VEHICLE STRUCTURE"/>
+			</AttributeModifierNugget>
+		</Nuggets>
+	</WeaponTemplate>
+
+
+	<AttributeModifier
+		id="AttributeMod_PsychicCrush"
+		Category="NONE"
+		Shader="ShaderOverride_PsychicCrush"
+		Duration="1.0s">
+	</AttributeModifier>
+
+	<AttributeModifier
+		id="AttributeMod_PsychicSlam"
+		Category="NONE"
+		Shader="ShaderOverride_PsychicSlam"
+		Duration="1.0s">
+	</AttributeModifier>
+
+</AssetDeclaration>

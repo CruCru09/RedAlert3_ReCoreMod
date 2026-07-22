@@ -1,0 +1,67 @@
+-- Desc: 记录文档
+
+在不改变原版模型SKL和wwwSKIN情况下，可以直接导出动画。
+
+贴图如果不显示可以试试 Shader="ALPHA" 不用透明代码也可以使用
+
+部分主要代码：
+
+ForwardAccelerationPitchFactor="0.05" 单位前向加速度俯仰数 - CNC3 坦克参考："0.1"
+
+LinearDrag 物体从水上到水底下沉速度 数值参考："0.35"
+
+OrientToObject = "true">这个代码是特效定位，是根据单位的转向来发射特效....
+
+https://bbs.ra2diy.com/forum.php?mod=viewthread&tid=17597 - 残骸模型制作教程
+
+SortLevel="1" 模型代码xml
+
+特效模型出现边框，把uv放大到适合大小即可解决 #
+
+<Int Name="NumTextures">
+   <Value>1</Value>
+</Int>
+
+SkirmishAIInformation里面的代码确实可以对ai建造单位有影响
+
+ 通过提高ConquerMetricsOverrideDPS ai对于这个单位出的概率大
+
+HealthBarTemplates.XML 单位血条长短
+
+DamageFXSettings
+id="Settings_DamegeFX"
+GroundDamageFX="VehicleDamegeFX"/>
+
+------------------------------------------------------------------------------------
+
+MAX：命名简称 ---
+
+TBD - 待优化 [ 模型基本完成，但部分想法未实现 ] --- 基本通用此命名
+
+FYI - 仅供参考 [ 模型\骨骼，并未完成 ]
+
+PBR - PBR模型
+
+Done - 完成的模型 包括绑定
+
+Fix - 原版模型Bug修复
+
+------------------------------------------------------------------------------------
+
+代码注释：
+
+FXParticleSystems <!-- ParticleSysBone --> 为单特效，应用抛射体或单位，没则为组合特效 [ FXList ]
+
+------------------------------------------------------------------------------------
+
+Reconnection Mods文件：
+
+AlliedOriginal - 盟军原版单位
+
+JapanOriginal - 帝国原版单位
+
+SovietOriginal - 苏联原版单位
+
+Sky Mod - 天空盒
+
+Test File - 测试新功能/fix BUG/新特效 文件夹

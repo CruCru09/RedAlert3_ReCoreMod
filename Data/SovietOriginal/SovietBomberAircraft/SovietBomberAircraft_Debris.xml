@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Tags></Tags>
+	<Includes>
+    <Include
+		type="all"
+		source="ART:SUBomberAircraft_Debris_SKN.w3x" />
+    <Include
+		type="instance"
+		source="DATA:BaseObjects/BaseCollapsingObject.xml" />
+	</Includes>
+	<GameObject
+		id="SovietBomberAircraft_Debris"
+		inheritFrom="BaseCollapsingObject" 
+		EditorName="SovietBomberAircraft_Debris"
+		Scale="1.5">
+		<Draws>
+			<DynamicsDraw 
+			id="ModuleTag_Draw" 
+			Collision="NONINTERCOLLIDING"
+			FlingPerturbation="5.0"
+			Explodiness="5.0" >
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="SovietBomberAircraft_Debris_SKN" />
+					<Texture
+						Original="SUBomberAircraft"
+						New="SUBomberAircraft_D" />
+          
+          <ParticleSysBone
+						BoneName="BONE_D_01"
+						FXParticleSystemTemplate="KirovDamageFire01"
+						FollowBone="true" />
+          <ParticleSysBone
+						BoneName="BONE_D_01"
+						FXParticleSystemTemplate="KirovDamageFireLight"
+						FollowBone="true" />
+          <ParticleSysBone
+						BoneName="BONE_D_01"
+						FXParticleSystemTemplate="KirovDamageSmoke01"
+						FollowBone="true" />
+
+          <ParticleSysBone
+						BoneName="BONE_D_02"
+						FXParticleSystemTemplate="KirovDamageFire01"
+						FollowBone="true" />
+          <ParticleSysBone
+						BoneName="BONE_D_02"
+						FXParticleSystemTemplate="KirovDamageFireLight"
+						FollowBone="true" />
+          <ParticleSysBone
+						BoneName="BONE_D_02"
+						FXParticleSystemTemplate="KirovDamageSmoke01"
+						FollowBone="true" />
+
+          <ParticleSysBone
+						BoneName="BONE_D_03"
+						FXParticleSystemTemplate="KirovDamageFire01"
+						FollowBone="true" />
+          <ParticleSysBone
+						BoneName="BONE_D_03"
+						FXParticleSystemTemplate="KirovDamageFireLight"
+						FollowBone="true" />
+          <ParticleSysBone
+						BoneName="BONE_D_03"
+						FXParticleSystemTemplate="KirovDamageSmoke01"
+						FollowBone="true" />
+
+          <ParticleSysBone
+						BoneName="BONE_D_04"
+						FXParticleSystemTemplate="KirovDamageFire01"
+						FollowBone="true" />
+          <ParticleSysBone
+						BoneName="BONE_D_04"
+						FXParticleSystemTemplate="KirovDamageFireLight"
+						FollowBone="true" />          
+          <ParticleSysBone
+						BoneName="BONE_D_04"
+						FXParticleSystemTemplate="KirovDamageSmoke01"
+						FollowBone="true" />
+						
+          <ParticleSysBone
+						BoneName="BONE_D_05"
+						FXParticleSystemTemplate="KirovDamageFire01"
+						FollowBone="true" />
+          <ParticleSysBone
+						BoneName="BONE_D_05"
+						FXParticleSystemTemplate="KirovDamageFireLight"
+						FollowBone="true" />          
+          <ParticleSysBone
+						BoneName="BONE_D_05"
+						FXParticleSystemTemplate="KirovDamageSmoke01"
+						FollowBone="true" />
+						
+          <ParticleSysBone
+						BoneName="BONE_D_06"
+						FXParticleSystemTemplate="KirovDamageFire01"
+						FollowBone="true" />
+          <ParticleSysBone
+						BoneName="BONE_D_06"
+						FXParticleSystemTemplate="KirovDamageFireLight"
+						FollowBone="true" />          
+          <ParticleSysBone
+						BoneName="BONE_D_06"
+						FXParticleSystemTemplate="KirovDamageSmoke01"
+						FollowBone="true" />
+						
+          <ParticleSysBone
+						BoneName="BONE_D_07"
+						FXParticleSystemTemplate="KirovDamageFire01"
+						FollowBone="true" />
+          <ParticleSysBone
+						BoneName="BONE_D_07"
+						FXParticleSystemTemplate="KirovDamageFireLight"
+						FollowBone="true" />          
+          <ParticleSysBone
+						BoneName="BONE_D_07"
+						FXParticleSystemTemplate="KirovDamageSmoke01"
+						FollowBone="true" />
+        </ModelConditionState>
+
+				<BoneVolumes>
+				
+<BoneVolume BoneName="BONE_D_01" Mass="457" Spinniness="30.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="6.93741" HalfSizeY="6.77732" HalfSizeZ="0.960565" >
+		<Translation x="-1.8686" y="-24.6939" z="12.8372" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_02" Mass="304" Spinniness="30.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="2.9072" HalfSizeY="2.73303" HalfSizeZ="3.78889" >
+		<Translation x="-1.63477" y="-24.6634" z="5.7116" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_03" Mass="584" Spinniness="30.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="5.5" HalfSizeY="7.0" HalfSizeZ="1.5" >
+		<Translation x="-55.3739" y="-10.5679" z="10.382" />
+		<Rotation x="0.707107" y="0.0" z="0.0" w="0.707107" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_04" Mass="457" Spinniness="30.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="6.93741" HalfSizeY="6.77732" HalfSizeZ="0.960565" >
+		<Translation x="-18.8114" y="0.148915" z="31.2314" />
+		<Rotation x="0.0" y="0.707107" z="0.0" w="0.707107" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_05" Mass="457" Spinniness="10.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="6.93741" HalfSizeY="6.77732" HalfSizeZ="0.960565" >
+		<Translation x="-18.8114" y="22.3578" z="9.77197" />
+		<Rotation x="0.0" y="0.707107" z="0.0" w="0.707107" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_06" Mass="304" Spinniness="10.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="2.9072" HalfSizeY="2.73303" HalfSizeZ="3.78889" >
+		<Translation x="-26.1799" y="21.7843" z="9.7847" />
+		<Rotation x="0.0" y="0.707107" z="0.0" w="0.707107" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_07" Mass="457" Spinniness="10.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="6.93741" HalfSizeY="6.77732" HalfSizeZ="0.960565" >
+		<Translation x="-1.8686" y="24.6623" z="12.8372" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+
+			</BoneVolumes>
+			<Lifetime
+				Delay="5s"
+				FadeTime="4s" />
+		</DynamicsDraw>
+	</Draws>
+	
+	<Behaviors>
+		<LifetimeUpdate
+			id="ModuleTag_LifeTime"
+			MinLifetime="10s"
+			MaxLifetime="14s" />	
+		<SlowDeath
+			id="ModuleTag_Death"
+			SinkDelay="1s"
+			SinkRate="1.5"
+			DestructionDelay="8s">
+			<DieMuxData
+				DeathTypes="ALL" />
+		</SlowDeath>
+	</Behaviors>
+	
+</GameObject>
+</AssetDeclaration>

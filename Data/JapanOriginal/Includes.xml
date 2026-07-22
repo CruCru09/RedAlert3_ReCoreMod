@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+			<!-- 帝国单位 -->
+		
+		<!-- 海啸坦克 -->
+		<Include type="all" source="JapanAntiVehicleVehicleTech1/Includes.xml" />
+		
+		<!-- 迅雷运输载具 -->
+		<Include type="all" source="JapanLightTransportVehicle/Includes.xml" />
+		
+		<!-- 打击者-VX/直升机-VX -->
+		<Include type="all" source="JapanAntiAirVehicleTech1/Includes.xml" />
+		
+		<!-- 采矿车 -->
+		<Include type="all" source="JapanMiner/Includes.xml" />
+		
+		<!-- 薙刀巡洋舰 -->
+		<Include type="all" source="JapanAntiVehicleShip/Includes.xml" />
+		
+		<!-- 帝国武士 -->
+		<Include type="all" source="JapanAntiInfantryInfantry/Includes.xml" />
+		
+		<!-- 将军战舰 -->
+		<Include type="all" source="JapanAntiStructureShip/Includes.xml" />
+		
+		<!-- 火箭天使 -->
+		<Include type="all" source="JapanAntiVehicleInfantryTech3/Includes.xml" />
+		
+		<!-- 爆裂机械人 -->
+		<Include type="all" source="JapanScoutInfantry/Includes.xml" />
+		
+		<!-- 机甲天狗/喷气天狗 -->
+		<Include type="all" source="JapanAntiInfantryVehicle/Includes.xml" />
+		
+		<!-- 防卫者-VX -->
+		<Include type="all" source="JapanBaseDefense/Includes.xml" />
+		
+		
+			<!-- 帝国建筑 -->
+		
+		<!-- 围墙 -->
+		<Include type="all" source="JapanWallPiece/Includes.xml" />
+		
+		<!-- 工厂 -->
+		<Include type="all" source="JapanWarFactory/Includes.xml" />
+	</Includes>
+</AssetDeclaration>

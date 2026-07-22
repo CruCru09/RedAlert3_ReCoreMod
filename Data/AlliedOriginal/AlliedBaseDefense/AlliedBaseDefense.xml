@@ -1,0 +1,1752 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
+	<Includes>
+		<Include type="instance" source="DATA:SageXml/BaseObjects/BaseStructure.xml" />
+	</Includes>
+	
+	<GameObject
+		id="AlliedBaseDefense"
+		inheritFrom="BaseStructure"
+		SelectPortrait="Portrait_AlliedBaseDefense"
+		ButtonImage="Button_AlliedBaseDefense_on"
+		Side="Allies"
+		HealthBoxHeightOffset="20"
+		EditorSorting="STRUCTURE"		
+		BuildTime="20"
+		EnergyProduction="-25"
+		CommandSet="AlliedBaseDefenseCommandSet"
+		KindOf="-NOT_AUTOACQUIRABLE +CAN_ATTACK +FS_BASE_DEFENSE +GARRISONABLE_UNTIL_DESTROYED +POWERED"
+		RadarPriority="STRUCTURE"
+		PlacementViewAngle="225d"
+		CampnessValue="2000"
+		ProductionQueueType="OTHER_STRUCTURE"
+		BuildPlacementTypeFlag="OTHER_STRUCTURE"
+		EditorName="AlliedBaseDefense"
+		WeaponCategory="GUN"
+		TypeDescription="Type:AlliedBaseDefense"
+		Description="Desc:AlliedBaseDefense">
+		<DisplayName
+			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:AlliedBaseDefense</DisplayName>
+		<GameDependency>
+			<RequiredObject>AlliedPowerPlant</RequiredObject>
+		</GameDependency>
+		<ObjectResourceInfo>
+			<BuildCost Account="0" Amount="800"/>
+		</ObjectResourceInfo>
+		<ArmorSet
+			Armor="AlliedPrimaryBaseDefenseArmor"
+			DamageFX="FactionStructureDamageFX" />
+		<SkirmishAIInformation
+			BaseBuildingLocation="DEFENSE" >
+			<ConstructionBaseSelectionCriteria
+				ExcludedBaseTypes="NO_BUILD_RADIUS"
+				PreferredBaseTypes="ENEMIES_IN_BASE UNDER_ATTACK"
+				SortOrder="PREFER_MOST_RECENTLY_ATTACKED" />
+		</SkirmishAIInformation>
+		<Draws>
+				<!-- DRAW GUN -->
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Gun"
+				OkToChangeModelColor="true"
+				ExtraPublicBone="Bone_upgrade_default_missile_01 Bone_upgrade_default_missile_02 Bone_upgrade_default_missile_03 BONE_CONTACT_POINT_01 BONE_CONTACT_POINT_02 BONE_CONTACT_POINT_03 BONE_CONTACT_POINT_04 
+				FX_UPGRADE_FLAK_01 FX_UPGRADE_FLAK_02 Bone_upgrade_Launcher_missile_01 Bone_upgrade_Launcher_missile_02 Bone_upgrade_Launcher_missile_03 FX_UPGRADE_TANYA_PISTOLS_01 FX_UPGRADE_TANYA_PISTOLS_02 
+				FX_UPGRADE_SHOTGUN_01 FX_UPGRADE_SHOTGUN_02">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="AlliedBaseDefense_SKN" />
+					<WeaponFireFXBone
+						WeaponSlotID="1"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="Bone_upgrade_default_missile_" />
+					<WeaponLaunchBone
+						WeaponSlotID="1"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="Bone_upgrade_default_missile_" />
+					<WeaponFireFXBone
+						WeaponSlotID="1"
+						WeaponSlotType="SECONDARY_WEAPON"
+						BoneName="Bone_upgrade_default_missile_" />
+					<WeaponLaunchBone
+						WeaponSlotID="1"
+						WeaponSlotType="SECONDARY_WEAPON"
+						BoneName="Bone_upgrade_default_missile_" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="2"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_FLAK_" />
+					<WeaponLaunchBone
+						WeaponSlotID="2"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_FLAK_" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="3"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_GOLDENGUN" />
+					<WeaponLaunchBone
+						WeaponSlotID="3"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_GOLDENGUN" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="4"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_MACHINEGUN" />
+					<WeaponLaunchBone
+						WeaponSlotID="4"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_MACHINEGUN" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="5"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_MACHINEGUN_JP" />
+					<WeaponLaunchBone
+						WeaponSlotID="5"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_MACHINEGUN_JP" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="6"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="Bone_upgrade_Launcher_missile_" />
+					<WeaponLaunchBone
+						WeaponSlotID="6"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="Bone_upgrade_Launcher_missile_" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="7"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_TANYA_PISTOLS_" />
+					<WeaponLaunchBone
+						WeaponSlotID="7"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_TANYA_PISTOLS_" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="8"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_PLASMA" />
+					<WeaponLaunchBone
+						WeaponSlotID="8"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_PLASMA" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="9"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_PSYONIC" />
+					<WeaponLaunchBone
+						WeaponSlotID="9"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_PSYONIC" />
+					<WeaponFireFXBone
+						WeaponSlotID="9"
+						WeaponSlotType="SECONDARY_WEAPON"
+						BoneName="FX_UPGRADE_PSYONIC" />
+					<WeaponLaunchBone
+						WeaponSlotID="9"
+						WeaponSlotType="SECONDARY_WEAPON"
+						BoneName="FX_UPGRADE_PSYONIC" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="10"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_ENGINEER" />
+					<WeaponLaunchBone
+						WeaponSlotID="10"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_ENGINEER" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="11"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_SPEAKERS" />
+					<WeaponLaunchBone
+						WeaponSlotID="11"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_SPEAKERS" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="12"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_SHOTGUN_" />
+					<WeaponLaunchBone
+						WeaponSlotID="12"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_SHOTGUN_" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="13"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_NINJA_STAR" />
+					<WeaponLaunchBone
+						WeaponSlotID="13"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_NINJA_STAR" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="14"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_NATASHA_SNIPER" />
+					<WeaponLaunchBone
+						WeaponSlotID="14"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_NATASHA_SNIPER" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="15"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_TESLA" />
+					<WeaponLaunchBone
+						WeaponSlotID="15"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_TESLA" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="16"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_CRYO" />
+					<WeaponLaunchBone
+						WeaponSlotID="16"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_CRYO" />
+					<WeaponFireFXBone
+						WeaponSlotID="16"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_CRYO" />
+					<WeaponLaunchBone
+						WeaponSlotID="16"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_CRYO" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="17"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_DESOLATOR" />
+					<WeaponLaunchBone
+						WeaponSlotID="17"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_DESOLATOR" />
+					<WeaponFireFXBone
+						WeaponSlotID="18"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_ARCHERMAIDEN" />
+					<WeaponLaunchBone
+						WeaponSlotID="18"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_ARCHERMAIDEN" />
+						
+					<WeaponFireFXBone
+						WeaponSlotID="19"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_PSYONIC" />
+					<WeaponLaunchBone
+						WeaponSlotID="19"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_PSYONIC" />
+					<WeaponFireFXBone
+						WeaponSlotID="20"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_PSYONIC" />
+					<WeaponLaunchBone
+						WeaponSlotID="20"
+						WeaponSlotType="PRIMARY_WEAPON"
+						BoneName="FX_UPGRADE_PSYONIC" />
+					<Turret
+						TurretNameKey="Turret01"
+						TurretPitch="Turret_Pitch01"
+						TurretID="1" />
+					<Turret
+						TurretNameKey="Turret02"
+						TurretPitch="Turret_Pitch02"
+						TurretID="2" />
+					<Turret
+						TurretNameKey="Turret03"
+						TurretID="3" />
+					<Turret
+						TurretNameKey="Turret04"
+						TurretID="4" />
+					<Turret
+						TurretNameKey="Turret05"
+						TurretID="5" />
+					<Turret
+						TurretNameKey="Turret06"
+						TurretPitch="Turret_Pitch06"
+						TurretID="6" />
+					<Turret
+						TurretNameKey="Turret07"
+						TurretID="7" />
+					<Turret
+						TurretNameKey="Turret08"
+						TurretID="8" />
+
+					<Turret
+						TurretNameKey="Turret10"
+						TurretID="10" />
+					<Turret
+						TurretNameKey="Turret11"
+						TurretID="11" />
+					<Turret
+						TurretNameKey="Turret12"
+						TurretID="12" />
+					<Turret
+						TurretNameKey="Turret13"
+						TurretID="13" />
+					<Turret
+						TurretNameKey="Turret14"
+						TurretID="14" />
+					<Turret
+						TurretNameKey="Turret15"
+						TurretID="15" />
+					<Turret
+						TurretNameKey="Turret16"
+						TurretID="16" />
+					<Turret
+						TurretNameKey="Turret17"
+						TurretID="17" />
+					<Turret
+						TurretNameKey="Turret18"
+						TurretPitch="Turret_Pitch18"
+						TurretID="18" />
+				</ModelConditionState>
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="BUILD_PLACEMENT_CURSOR">
+					<Model
+						Name="AlliedBaseDefense_SKN" />
+				</ModelConditionState>
+				
+			<!-- 建筑展开模型 -->
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING">
+					<Model
+						Name="ABBaseDefense_BLD_SKN" />
+				</ModelConditionState>
+				
+			<!-- 建筑出售模型 -->
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD">
+					<Model
+						Name="ABBaseDefense_BLD_SKN" />
+				</ModelConditionState>					
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Script>
+						CurDrawableHideSubObjectPermanently( "Upgrade_Blaster_Rifles" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Engineer" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Flak" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_GoldenGun" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_MachineGun" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_MachineGun_JP" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_MissileLauncher" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Natasha_Sniper" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Ninja_Star" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Ninja_Turret" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Plasma" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Psyonic" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Psyonic_Turret" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Shotgun" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Speakers" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Tanya_Pistols" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Tesla_Turret" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Tesla" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_TURRET_01" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_TURRET_02" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_TURRET_03" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_TURRET_04" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_TURRET_05" )
+						CurDrawableHideSubObjectPermanently( "Tanya" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_FLAK_Turret" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_MissileLauncher_Turret" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_ARCHERMAIDEN_Turret" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_ARCHERMAIDEN" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_ARCHERMAIDENSTRING" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_DESOLATOR" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_CRYO" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_TESLA_CRYO" )
+					</Script>
+				</AnimationState>
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"  
+					ConditionsYes="BUILD_PLACEMENT_CURSOR">
+					<Script>
+						CurDrawableHideSubObjectPermanently( "Upgrade_Blaster_Rifles" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Engineer" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Flak" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_GoldenGun" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_MachineGun" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_MachineGun_JP" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_MissileLauncher" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Natasha_Sniper" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Ninja_Star" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Ninja_Turret" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Plasma" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Psyonic" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Psyonic_Turret" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Shotgun" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Speakers" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Tanya_Pistols" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Tesla_Turret" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Tesla" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_TURRET_01" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_TURRET_02" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_TURRET_03" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_TURRET_04" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_TURRET_05" )
+						CurDrawableHideSubObjectPermanently( "Tanya" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_FLAK_Turret" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_MissileLauncher_Turret" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_ARCHERMAIDEN_Turret" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_ARCHERMAIDEN" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_ARCHERMAIDENSTRING" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_DESOLATOR" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_CRYO" )
+						CurDrawableHideSubObjectPermanently( "UPGRADE_TESLA_CRYO" )
+					</Script>
+				</AnimationState>									
+
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"  
+					ConditionsYes="OVER_WATER STRUCTURE_UNPACKING ">
+					<Animation
+						AnimationName="ABBaseDefense_BLD_BLDW"
+						AnimationBlendTime="0"
+						AnimationMode="ONCE"
+						AnimationAbsoluteTime="2s"/>
+				</AnimationState>									
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="STRUCTURE_UNPACKING">
+					<Animation
+						AnimationName="ABBaseDefense_BLD_BLD"
+						AnimationBlendTime="0"
+						AnimationMode="ONCE"
+						AnimationAbsoluteTime="2s" />
+				</AnimationState>
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD"
+					Flags="START_FRAME_LAST">
+					<Animation
+						AnimationName="ABBaseDefense_BLD_BLD"
+						AnimationMode="ONCE_BACKWARDS"
+						AnimationAbsoluteTime="2s"/>
+				</AnimationState>								
+			</ScriptedModelDraw>
+
+<!--
+			<ScriptedModelDraw
+				id="ModuleTag_DrawUpheaval"
+				OkToChangeModelColor="true"
+				AttachToBoneInAnotherModule="Turret_Pitch">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT"
+					RetainSubObjects="true">
+					<Model
+						Name="ABBaseDefense_Upheaval" />
+				</ModelConditionState>
+				
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="BUILD_PLACEMENT_CURSOR" />
+				
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Script>
+						CurDrawableHideSubObjectPermanently( "Upgrade_ArcherMaidenString" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Cryo" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_Desolator" )
+						CurDrawableHideSubObjectPermanently( "Upgrade_ArcherMaiden" )
+					</Script>
+				</AnimationState>
+			</ScriptedModelDraw>
+-->
+			
+	<!-- DRAW PLATFORM 平台 -->
+
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_Platform"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="ABBaseDefense_Platform" />
+				</ModelConditionState>
+
+		<!-- 建筑放置时的预览模型 -->
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="BUILD_PLACEMENT_CURSOR">
+					<Model
+						Name="ABBaseDefense_Platform" />
+				</ModelConditionState>
+        
+        
+        
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="OVER_WATER STRUCTURE_UNPACKING">
+					<Model
+						Name="ABBaseDefense_Platform_BLD" />
+						 <ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="ABPowerPlantWakeSplash"
+						FollowBone="true" />          
+				</ModelConditionState>
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="OVER_WATER SOLD">
+					<Model
+						Name="ABBaseDefense_Platform_BLD" />
+					<ParticleSysBone
+						 BoneName="None"
+						 FXParticleSystemTemplate="ABPowerPlantWakeSplash"
+						 FollowBone="true" />
+				</ModelConditionState>					
+				<AnimationState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Script>
+						CurDrawableShowSubObjectPermanently("Bib")
+						CurDrawableHideSubObjectPermanently("Platform")
+						CurDrawableHideSubObjectPermanently("Platform_FX")
+					</Script>
+				</AnimationState>	
+				
+					<!-- BUILDUP ANIMATION -->
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"  
+					ConditionsYes="STRUCTURE_UNPACKING OVER_WATER">
+					<Animation
+						AnimationName="ABBaseDefense_Platform_BLD"
+						AnimationMode="ONCE" />
+					<Script>
+						CurDrawableHideSubObjectPermanently("Bib")
+						CurDrawableShowSubObjectPermanently("Platform")
+						CurDrawableShowSubObjectPermanently("Platform_FX")
+					</Script>						
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="AlliedPowerPlantWaterBuildupFroth"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="AlliedPowerPlantWaterBuildupMist"
+						FollowBone="true" />
+				</AnimationState>	
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="SOLD OVER_WATER"
+					Flags="START_FRAME_LAST">
+					<Animation
+						AnimationName="ABBaseDefense_Platform_BLD"
+						AnimationMode="ONCE_BACKWARDS"
+						AnimationAbsoluteTime="2s"/>
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="AlliedPowerPlantWaterBuildupFroth"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="None"
+						FXParticleSystemTemplate="AlliedPowerPlantWaterBuildupMist"
+						FollowBone="true" />
+				</AnimationState>				
+				<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="OVER_WATER">
+					<Script>
+						CurDrawableShowSubObjectPermanently("Platform")
+						CurDrawableShowSubObjectPermanently("Platform_FX")
+						CurDrawableHideSubObjectPermanently("Bib")
+					</Script>
+				</AnimationState>		
+			</ScriptedModelDraw>
+
+<!-- DRAW PARTICLES -->
+
+      <ScriptedModelDraw
+				id="ModuleTag_Draw_FX"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="ABRefinery_FX" />
+				</ModelConditionState>
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DAMAGED">
+					<Model
+						Name="ABBaseDefense_FX" />
+					<ParticleSysBone 
+						BoneName="FX_BONE01" 
+						FXParticleSystemTemplate="GenericDStateSmoke"
+						FollowBone="true"/>
+				</ModelConditionState>
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="REALLYDAMAGED">
+					<Model
+						Name="ABBaseDefense_FX" />
+					<ParticleSysBone 
+						BoneName="FX_BONE01" 
+						FXParticleSystemTemplate="GenericDStateSmoke"
+						FollowBone="true"/>
+					<ParticleSysBone 
+						BoneName="FX_BONE01"
+ 						FXParticleSystemTemplate="GenericDStateFire"
+						FollowBone="true"/>
+
+				</ModelConditionState>
+			</ScriptedModelDraw>
+			
+			<LaserDraw
+				id="ModuleTag_LaserDraw"
+				Texture1_UTile="1"
+				Texture1_VTile="1"
+				Texture1_UScrollRate="0"
+				Texture1_VScrollRate=".2"
+				Texture1_NumFrames="1"
+				Texture1_FrameRate="30"
+				Texture2_UTile="1"
+				Texture2_VTile=".3"
+				Texture2_UScrollRate="0"
+				Texture2_VScrollRate="1.4"
+				Texture2_NumFrames="1"
+				Texture2_FrameRate="30"
+				LaserWidth="8"
+				LaserStateID="1">
+				<FXShader
+					ShaderName="Laser.fx"
+					TechniqueIndex="0">
+					<Constants>
+						<Texture
+							Name="Texture1">
+							<Value>FXObeliskLaser</Value>
+						</Texture>
+						<Texture
+							Name="Texture2">
+							<Value>FXLaserOverlay</Value>
+						</Texture>
+						<Float Name="ColorEmissive">
+							<Value>5.000000</Value>
+							<Value>5.000000</Value>
+							<Value>2.000000</Value>
+						</Float>
+					</Constants>
+				</FXShader>
+			</LaserDraw>
+
+			<LaserDraw
+				id="ModuleTag_LaserDraw_CryoBeam"
+				Texture1_UTile="1"
+				Texture1_VTile=".5"
+				Texture1_UScrollRate="0"
+				Texture1_VScrollRate=".2"
+				Texture1_NumFrames="1"
+				Texture1_FrameRate="30"
+				Texture2_UTile="1"
+				Texture2_VTile=".03"
+				Texture2_UScrollRate="0"
+				Texture2_VScrollRate="1"
+				Texture2_NumFrames="1"
+				Texture2_FrameRate="30"
+				FadeInTime="0.1s"
+				FadeOutTime="0.1s"
+				LaserWidth="15"
+				WeaponSlotID="1"
+				LaserStateID="0">
+				<FXShader
+					ShaderName="Laser.fx"
+					TechniqueIndex="0">
+					<Constants>
+						<Texture
+							Name="Texture1">
+							<Value>FXCryoBeamLaser</Value>
+						</Texture>
+						<Texture
+							Name="Texture2">
+							<Value>FXLaserOverlay</Value>
+						</Texture>
+					</Constants>
+				</FXShader>
+			</LaserDraw>
+
+			<StreamDraw
+				id="ModuleTag_DesolatorStreamDraw"
+				UseDistortionShader="false"
+				Velocity="300.0"				
+				ArcHeightFactor="0.0625"
+				UVWorldSize="100.0"
+				NumTubeSides="4"
+				TubeRadius="1.5"
+				WeaponSlotID="17"
+				StreamStateID="0">
+				<FXShader
+					ShaderName="Stream.fx"
+					TechniqueIndex="0">
+					<Constants>
+						<Texture
+							Name="Texture1">
+							<Value>FXCorrupterStream</Value>
+						</Texture>
+						<Texture
+							Name="Texture2">
+							<Value>FXCorrupterStream</Value>
+						</Texture> 
+					</Constants>
+				</FXShader>
+				<ParticleSystems>
+					<ParticleSys>SovietToxicStreamDrip</ParticleSys>
+					<ParticleSys>SovietToxicStreamCloud</ParticleSys>
+					<ParticleSys>SovietToxicStreamDistortion</ParticleSys>
+				</ParticleSystems>
+			</StreamDraw>
+		</Draws>
+		
+		<Behaviors>
+			<WeaponSetUpdate
+				id="ModuleTag_WeaponSetUpdate">
+				<WeaponSlotTurret
+					ID="1"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					
+					<!-- Default unoccupied weapon 默认的未占用武器 -->
+					<Weapon
+						Ordering="PRIMARY_WEAPON"
+						Template="AlliedBaseDefenseRockets"
+						ForbiddenObjectStatus="CONTAINER_OCCUPIED"/>
+					<Weapon
+						Ordering="SECONDARY_WEAPON"
+						Template="AlliedBaseDefenseRockets_Aircraft"
+						ForbiddenObjectStatus="CONTAINER_OCCUPIED"/>
+					
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="-20d"
+						AllowsPitch="true" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="2"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- SovietAntiVehicleInfantry 防空部队 -->
+					<Weapon
+						Template="ABD_SovietAntiVehicleFlakLauncher"
+						Upgrade="Uprade_IFV_FlakTrooper"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="-20d"
+						AllowsPitch="true" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="3"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- AlliedInfiltrationInfantry 间谍 -->
+					<Weapon
+						Template="ABD_PistolWeapon"
+						Upgrade="Uprade_IFV_GoldenGun"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="0d"
+						AllowsPitch="false" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="4"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- SovietAntiInfantryInfantry 征召兵 -->
+					<Weapon
+						Template="ABD_MachineGun"
+						Upgrade="Uprade_IFV_MachineGun"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="0d"
+						AllowsPitch="false" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="5"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- JapanAntiInfantryInfantry 帝国武士 -->
+					<Weapon
+						Template="ABD_JapanMachineGun"
+						Upgrade="Uprade_IFV_JapanMachineGun"
+						Ordering="PRIMARY_WEAPON"/>		
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="0d"
+						AllowsPitch="false" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="6"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- AlliedAntiVehicleInfantry 标枪兵 -->
+					<Weapon
+						Template="ABD_AlliedAntiVehicleInfantryMissileLauncher"
+						Upgrade="Uprade_IFV_MissleTrooper"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="-20d"
+						AllowsPitch="true" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="7"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- AlliedCommandoTech1 谭雅 -->
+					<Weapon
+						Template="ABD_CommandoPistolWeapon"
+						Upgrade="Uprade_IFV_Pistol"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="0d"
+						AllowsPitch="false" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="8"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- JapanAntiVehicleInfantry 坦克杀手 -->
+					<Weapon
+						Template="ABD_JapanAntiVehicleInfantryPlasmaBazooka"
+						Upgrade="Uprade_IFV_PlasmaBazooka"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="0d"
+						AllowsPitch="false" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="9"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- JapanCommandoTech1 欧米伽百合子 -->
+					<Weapon
+						Template="ABD_JapanCommandoTech1PsyonicCrush"
+						Upgrade="Uprade_IFV_PsyonicCrush"
+						Ordering="PRIMARY_WEAPON"/>
+                    <Weapon
+                       Template="ABD_JapanCommandoTech1PsyonicAntiAirCrush"
+                       Upgrade="Uprade_IFV_PsyonicCrush"
+                       Ordering="SECONDARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="0d"
+						AllowsPitch="false" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="10"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- AlliedEngineer, SovietEngineer & JapanEngineer 工程师 -->
+					<Weapon
+						Template="ABD_RepairWeapon"
+						Upgrade="Uprade_IFV_Repair"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="0d"
+						AllowsPitch="false" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="11"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- SovietScoutInfantry 熊和狗 AlliedScoutInfantry-->
+					<Weapon
+						Template="ABD_RoarWeapon"
+						Upgrade="Uprade_IFV_Roar"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="0d"
+						AllowsPitch="false" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="12"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- AlliedAntiInfantryInfantry 维和步兵 -->
+					<Weapon
+						Template="ABD_ShotgunWeapon"
+						Upgrade="Uprade_IFV_Shotgun"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="0d"
+						AllowsPitch="false" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="13"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- JapanInfiltrationInfantry 忍者 -->
+					<Weapon
+						Template="ABD_JapanInfiltrationShiruken"
+						Upgrade="Uprade_IFV_Shuriken"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="-30d"
+						AllowsPitch="true" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="14"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- SovietCommando 娜塔莎 -->
+					<Weapon
+						Template="ABD_SovietCommandoSniperRifle"
+						Upgrade="Uprade_IFV_SovietCommando"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="0d"
+						AllowsPitch="false" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="15"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- SovietHeavyAntiVehicleInfantry 磁爆部队 -->
+					<Weapon
+						Template="ABD_SovietHeavyAntiVehicleInfantryTeslaGun"
+						Upgrade="Uprade_IFV_TeslaTrooper"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="0d"
+						AllowsPitch="false" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="16"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- AlliedLegionnairInfantry 冰冻兵团 -->
+					<Weapon
+						Template="ABD_CryoLegionnaire"
+						Upgrade="Upgrade_ABD_CryoLegionnaire"
+						Ordering="PRIMARY_WEAPON"/>
+					<Weapon
+						Template="ABD_CryoLegionnaire_Air"
+						Upgrade="Upgrade_ABD_CryoLegionnaire"
+						Ordering="SECONDARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="-15d"
+						AllowsPitch="true" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="17"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- SovietDesolatorInfantry 化学部队 -->
+					<Weapon
+						Template="ABD_Desolator"
+						Upgrade="Upgrade_ABD_Desolator"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="0d"
+						AllowsPitch="false" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotTurret
+					ID="18"
+					AllowInterleavedFiring="false"
+					InterleavedStyle="INTERLEAVE_FIRST_AVAILABLE"
+					WeaponChoiceCriteria="PREFER_MOST_DAMAGE"
+					AutoChooseWeapon="true">
+					<!-- JapanArcherInfantry 弓箭少女 -->
+					<Weapon
+						Template="ABD_ArcherMaiden"
+						Upgrade="Upgrade_ABD_ArcherMaiden"
+						Ordering="PRIMARY_WEAPON"/>
+					<TurretSettings
+						TurretTurnRate="360"
+						MinimumPitch="-20d"
+						AllowsPitch="true" 
+						TurretPitchRate="180" 
+						MinIdleScanTime="1.0s"
+						MaxIdleScanTime="4.0s"
+						MinIdleScanAngle="30.0"
+						MaxIdleScanAngle="50.0"
+						ComeToHaltJiggle="3d">
+						<TurretAITargetChooserData
+							CanAcquireDynamicIfAssignedOutOfRange="true">
+						</TurretAITargetChooserData>
+					</TurretSettings>
+				</WeaponSlotTurret>
+				
+				<WeaponSlotHardpoint
+					ID="19"
+					AutoChooseWeapon="false">
+					<!-- JapanCommandoTech1 心灵反空中打击 -->
+					<Weapon
+						Template="ABD_JapanCommandoTech1PsyonicAntiAirCrush"
+						Upgrade="Uprade_IFV_PsyonicCrush"
+						Ordering="PRIMARY_WEAPON"/>
+				</WeaponSlotHardpoint>
+				<WeaponSlotHardpoint
+					ID="20"
+					AutoChooseWeapon="false">
+					<!-- JapanCommandoTech1  -->
+					<Weapon
+						Template="JapanCommandoTech1SniperRifleEP1"
+						Upgrade="Uprade_IFV_PsyonicCrush"
+						Ordering="PRIMARY_WEAPON"/>
+				</WeaponSlotHardpoint>
+			</WeaponSetUpdate>
+      
+			<Physics
+				id="ModuleTag_Physics"/>
+	  
+			<LaserState
+				id="ModuleTag_LaserStateCryobeam"
+				LaserId="0">
+				<LaserEndParticleSystem>AlliedCryoBeamHitRichochet</LaserEndParticleSystem>
+				<LaserEndParticleSystem>AlliedCryoBeamHitMist</LaserEndParticleSystem>
+				<LaserEndParticleSystem>AlliedCryoBeamHitGlow</LaserEndParticleSystem>
+				<LaserStartParticleSystem>AlliedCryoBeamFireGlow</LaserStartParticleSystem>
+			</LaserState>
+			
+			<LaserState
+				id="ModuleTag_LaserState"
+				LaserId="1" />
+
+			<StreamState
+				id="ModuleTag_StreamState"
+				StreamId="0" />
+			
+			<StancesBehavior
+				id="ModuleTag_Stance"
+				StanceTemplate="OffensiveStructures" />
+			
+			<!-- For the machine gun -->			
+			<StatusBitsUpgrade
+				id="ModuleTag_VeterancyUpgrade"
+				StatusToSet="ENABLE_TRACER_DRAW">
+				<TriggeredBy>Uprade_IFV_MachineGun</TriggeredBy>
+				<TriggeredBy>Uprade_IFV_JapanMachineGun</TriggeredBy>
+			</StatusBitsUpgrade>
+
+      <!-- For the Allied IFV Auto Repair Allies -->
+      <StatusBitsUpgrade
+				id="ModuleTag_UpgradeWeapon"
+				StatusToSet="REPAIR_ALLIES_WHEN_IDLE">
+        <TriggeredBy>Uprade_IFV_Repair</TriggeredBy>
+      </StatusBitsUpgrade>
+      
+<SecondaryObjectListenerModule
+	id="ModuleTag_SecondaryObjectListener"
+	Flags="NOTIFY_WEAPON_SET_UPDATE">
+
+	<!-- SovietAntiVehicleInfantry -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>SovietAntiVehicleInfantry</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_FlakTrooper</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- AlliedInfiltrationInfantry -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>AlliedInfiltrationInfantry</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_GoldenGun</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- SovietAntiInfantryInfantry -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>SovietAntiInfantryInfantry</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_MachineGun</UpgradeSelf>
+	</ObjectEffectTuple>
+	
+
+	<!--  JapanAntiInfantryInfantry -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>JapanAntiInfantryInfantry</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_JapanMachineGun</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- AlliedAntiVehicleInfantry -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>AlliedAntiVehicleInfantry</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_MissleTrooper</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- AlliedCommandoTech1 -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>AlliedCommandoTech1</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_Pistol</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- JapanAntiVehicleInfantry -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>JapanAntiVehicleInfantry</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_PlasmaBazooka</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- JapanCommandoTech1 -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>JapanCommandoTech1</IncludeThing>
+			</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_PsyonicCrush</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- AlliedEngineer, SovietEngineer & JapanEngineer -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>AlliedEngineer</IncludeThing>
+			<IncludeThing>SovietEngineer</IncludeThing>
+			<IncludeThing>JapanEngineer</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_Repair</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- SovietScoutInfantry & AlliedScoutInfantry-->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>SovietScoutInfantry</IncludeThing>
+			<IncludeThing>AlliedScoutInfantry</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_Roar</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- AlliedAntiInfantryInfantry -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>AlliedAntiInfantryInfantry</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_Shotgun</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- JapanInfiltrationInfantry -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>JapanInfiltrationInfantry</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_Shuriken</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- SovietCommando -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>SovietCommandoTech1</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_SovietCommando</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- SovietHeavyAntiVehicleInfantry -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>SovietHeavyAntiVehicleInfantry</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Uprade_IFV_TeslaTrooper</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- AlliedLegionnaireInfantry -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>AlliedLegionnaireInfantry</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Upgrade_ABD_CryoLegionnaire</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- SovietDesolatorInfantry -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>SovietDesolatorInfantry</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Upgrade_ABD_Desolator</UpgradeSelf>
+	</ObjectEffectTuple>
+
+	<!-- JapanArcherInfantry -->
+	<ObjectEffectTuple>
+		<ObjectFilter Rule="NONE">
+			<IncludeThing>JapanArcherInfantry</IncludeThing>
+		</ObjectFilter>
+		<UpgradeSelf>Upgrade_ABD_ArcherMaiden</UpgradeSelf>
+	</ObjectEffectTuple>	
+</SecondaryObjectListenerModule>
+				
+				
+<SubObjectsUpgrade
+	id="ModuleTag_SubObjectsUpgrade">
+	<TriggeredBy>Uprade_IFV_FlakTrooper</TriggeredBy>
+	<TriggeredBy>Uprade_IFV_GoldenGun</TriggeredBy>
+	<TriggeredBy>Uprade_IFV_MachineGun</TriggeredBy>
+	<TriggeredBy>Uprade_IFV_MissleTrooper</TriggeredBy>
+	<TriggeredBy>Uprade_IFV_Pistol</TriggeredBy>
+	<TriggeredBy>Uprade_IFV_PlasmaBazooka</TriggeredBy>
+	<TriggeredBy>Uprade_IFV_PsyonicCrush</TriggeredBy>
+	<TriggeredBy>Uprade_IFV_Repair</TriggeredBy>
+	<TriggeredBy>Uprade_IFV_Roar</TriggeredBy>
+	<TriggeredBy>Uprade_IFV_Shotgun</TriggeredBy>
+	<TriggeredBy>Uprade_IFV_Shuriken</TriggeredBy>
+	<TriggeredBy>Uprade_IFV_SovietCommando</TriggeredBy>
+	<TriggeredBy>Uprade_IFV_TeslaTrooper</TriggeredBy>
+	<TriggeredBy>Uprade_IFV_JapanMachineGun</TriggeredBy>
+	<TriggeredBy>Upgrade_ABD_CryoLegionnaire</TriggeredBy>
+	<TriggeredBy>Upgrade_ABD_Desolator</TriggeredBy>
+	<TriggeredBy>Upgrade_ABD_ArcherMaiden</TriggeredBy>
+
+	<Nugget
+		Upgrade="Uprade_IFV_FlakTrooper"
+		ShowSubObjects="Upgrade_Flak UPGRADE_FLAK_Turret"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Uprade_IFV_GoldenGun"
+		ShowSubObjects="Upgrade_GoldenGun UPGRADE_TURRET_01"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Uprade_IFV_MachineGun"
+		ShowSubObjects="Upgrade_MachineGun"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Uprade_IFV_JapanMachineGun"
+		ShowSubObjects="UPGRADE_MACHINEGUN_JP"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>	
+	<Nugget
+		Upgrade="Uprade_IFV_MissleTrooper"
+		ShowSubObjects="Upgrade_MissileLauncher Upgrade_MissileLauncher_Turret"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Uprade_IFV_Pistol"
+		ShowSubObjects="Upgrade_Tanya_Pistols UPGRADE_TURRET_02"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Uprade_IFV_PlasmaBazooka"
+		ShowSubObjects="Upgrade_Plasma UPGRADE_TURRET_03"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Uprade_IFV_PsyonicCrush"
+		ShowSubObjects="Upgrade_Psyonic UPGRADE_TURRET_05"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Uprade_IFV_Repair"
+		ShowSubObjects="Upgrade_Engineer"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Uprade_IFV_Roar"
+		ShowSubObjects="Upgrade_Speakers"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Uprade_IFV_Shotgun"
+		ShowSubObjects="Upgrade_Shotgun"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Uprade_IFV_Shuriken"
+		ShowSubObjects="Upgrade_Ninja_Star Upgrade_Ninja_Turret UPGRADE_TURRET_04"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Uprade_IFV_SovietCommando"
+		ShowSubObjects="Upgrade_Natasha_Sniper "
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Uprade_IFV_TeslaTrooper"
+		ShowSubObjects="Upgrade_Tesla Upgrade_Tesla_Turret"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Upgrade_ABD_CryoLegionnaire"
+		ShowSubObjects="Upgrade_Cryo UPGRADE_TESLA_CRYO"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Upgrade_ABD_Desolator"
+		ShowSubObjects="Upgrade_Desolator"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+	<Nugget
+		Upgrade="Upgrade_ABD_ArcherMaiden"
+		ShowSubObjects="Upgrade_ArcherMaiden Upgrade_ArcherMaidenString UPGRADE_ARCHERMAIDEN_Turret"
+		HideSubObjects="Upgrade_Default_Missile Upgrade_Default_Missile_Turret"
+		HideSubObjectsOnRemove="true"
+		UnHideSubObjectsOnRemove="true"/>
+</SubObjectsUpgrade>
+	  
+			<!-- For the Psyonic Chrush -->
+			<LiftObjectUpdate
+				id="ModuleTag_PsyonicCrushLiftUpdate"
+				CrusherModifiesVelocity="false"
+				LiftVelocity="4.0"
+				MaxElevationFromGround="200.0"
+				TimeIncrement="0.5s"
+				MaxTimeLifted="8.0s"
+				MaxStructureShakeVelocity="0.25"
+				AirplaneCrashWeapon="JapanCommandoTech1AirplaneCrashWeapon" />
+			
+			<BuildingDestructionBehavior
+				id="ModuleTag_BuildingDestruction">
+				<DieMuxData
+					DeathTypes="ALL" />
+				<Item
+					BonePrefix="BONE_CONTACT_POINT_"
+					FX="SovietRefineryHit"
+					FlingVelocity="100.0"/>
+			</BuildingDestructionBehavior>
+			<FXListBehavior
+				xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance" id="ModuleTag_FXList">
+				<DieMuxData
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED" />
+				<Event
+					Index="onDeath"
+					FX="FX_None" />
+			</FXListBehavior>
+			<FXListBehavior xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance" id="ModuleTag_DieSound">
+				<DieMuxData 
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED" />
+				<Event Index="onDeath" FX="FX_SmallBuildingDieExplosion" />
+			</FXListBehavior>
+			<CreateObjectDie
+				id="ModuleTag_CreateObjectDie"
+				CreationList="ABBaseDefense_Die_OCL">
+				<DieMuxData
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED" />
+			</CreateObjectDie>
+			<DestroyDie
+				id="ModuleTag_Die">
+				<DieMuxData
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED" />
+			</DestroyDie>	
+			
+			<StructureUnpackUpdate
+				id="ModuleTag_StructureUnpack"
+				UnpackTime="2.0s" />
+			<!-- Temp -->
+			
+			<GarrisonContain
+				id="ModuleTag_Garrison"
+				ObjectStatusOfContained="ENCLOSED UNSELECTABLE NO_ATTACK"
+				ContainMax="1"
+				EnterSound="GenericBuilding_Garrison"
+				ExitSound="GenericBuilding_Ungarrison"
+				AllowEnemiesInside="false"
+				AllowAlliesInside="true"
+				AllowNeutralInside="false"
+				AllowOwnPlayerInsideOverride="true"
+				PassDisabilityToRiders="true"
+				ShowPips="true"
+				ImmuneToClearBuildingAttacks="true"
+				KillPassengersOnDeath="true">
+				<PassengerFilter
+					Rule="NONE"
+					Include="INFANTRY" />
+				<DieMuxData
+					DeathTypes="ALL"
+					DeathTypesForbidden="SUICIDED" />
+			</GarrisonContain>
+			
+			<xi:include
+				href="DATA:SageXml/Includes/GenericBuildingRepair.xml" />
+			<xi:include
+				href="DATA:SageXml/Includes/GenericAlliedBuildingSuicideNoSpawn.xml" />			
+
+			<LUAEventList
+				id="ModuleTag_LUAEventList"
+				EventListName="AlliedBaseDefenseFunctions"
+			/>
+						
+		</Behaviors>
+		<AI>
+			<AIUpdate
+				id="ModuleTag_AI"
+				AutoAcquireEnemiesWhenIdle="YES"
+				StateMachine="OffensiveStructureAIStateMachine">
+				<UnitAITargetChooserData
+					CanPickDynamicTargets="false"
+					IdleScanDelay="0.0s">	
+				</UnitAITargetChooserData>	
+			</AIUpdate>
+		</AI>
+		<Body>
+			<ActiveBody
+				id="ModuleTag_Body"
+				MaxHealth="1000" />
+		</Body>
+		<Geometry
+			IsSmall="false">
+			<PlacementShape
+				Type= "BOX"
+				MajorRadius = "15.0"
+				MinorRadius = "15.0"
+				Height = "3.0" >
+				<Offset
+					x = "0.0"
+					y = "0.0"
+					z = "0.0" />
+			</PlacementShape>
+			<Shape 
+				Type= "BOX"
+				MajorRadius = "4.02"
+				MinorRadius = "5.25141"
+				Height = "19.227"
+				ContactPointGeneration = "STRUCTURE" >
+				<Offset
+					x = "0.0"
+					y = "0.0"
+					z = "0.0" />
+			</Shape>
+			<Shape 
+				Type= "BOX"
+				MajorRadius = "8.93276"
+				MinorRadius = "8.02577"
+				Height = "7.9023"
+				ContactPointGeneration = "STRUCTURE" >
+				<Offset
+					x = "0.0"
+					y = "0.0"
+					z = "12.9889" />
+			</Shape>
+			<Shape
+				Type= "BOX"
+				MajorRadius = "7.5"
+				MinorRadius = "10.0"
+				Height = "6.09" >
+				<Offset
+					x = "0.0"
+					y = "0.0"
+					z = "0.0" />
+			</Shape>
+		</Geometry>
+		<AudioArrayVoice>
+			<AudioEntry
+				Sound="AudioEvent:ALL_TurretSelect"
+				AudioType="voiceSelect" />
+		</AudioArrayVoice>
+		<AudioArraySound>
+<!--
+			<AudioEntry Sound="HumanFaction_SmallBuilding_LightDamageMS" AudioType="soundOnDamaged" />
+			<AudioEntry Sound="HumanFaction_SmallBuilding_HeavyDamageMS" AudioType="soundOnReallyDamaged" />
+-->
+		</AudioArraySound>
+		<VisionInfo
+			VisionRange="310"
+			ShroudClearingRange="500" />
+	</GameObject>
+	
+	
+	<WeaponTemplate
+		id="AlliedBaseDefenseMissilePodProjectileWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		Flags="NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY" >
+		<Nuggets>
+			<DamageNugget
+				id="DefaultDamageNugget"
+				Damage="50.0"
+				Radius="10.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="ROCKET"
+				DamageFXType="ALLIED_MISSILE"
+				DeathType="EXPLODED">	
+				<DamageScalarDetails Scalar= "50%">
+					<Filter
+					Rule="NONE">
+						<IncludeThing>SovietAntiVehicleVehicleTech1</IncludeThing>
+						<IncludeThing>SovietAntiVehicleVehicleTech3</IncludeThing>
+						<IncludeThing>AlliedAntiVehicleVehicleTech1</IncludeThing>
+						<IncludeThing>AlliedAntiVehicleVehicleTech3</IncludeThing>
+						<IncludeThing>AlliedAntiNavyShipTech1</IncludeThing>
+						<IncludeThing>JapanAntiVehicleVehicleTech1</IncludeThing>
+						<IncludeThing>JapanAntiVehicleVehicleTech3</IncludeThing>
+					</Filter>		
+					</DamageScalarDetails>
+
+        <DamageScalarDetails
+          Scalar= "250%">
+					<Filter 
+						Rule="NONE"
+						Include="INFANTRY" />
+				</DamageScalarDetails>
+					
+				</DamageNugget>
+			<SuppressionNugget
+				Radius="10.0"
+				Suppression="25"
+				DurationSeconds="5s" />
+		</Nuggets>
+	</WeaponTemplate>	
+	
+</AssetDeclaration>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- 航空母舰 无人机 -->
+	<WeaponTemplate
+		id="AlliedAntiStructureAttackDrones"
+		MinimumAttackRange="200"
+		AttackRange="1200.0"
+		FireFX="FX_None"
+		FireVeteranFX="FX_None"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="10"
+		Flags="RELOAD_WHEN_ATTACK_STOPS NOT_ATTRACTED_BY_MAGNETS"
+		PreAttackType="PER_CLIP"
+		CanFireWhileMoving="false"
+		AcceptableAimDelta="10d"
+		RevealShroudOnFire="true"
+		>
+		<PreAttackDelay
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+		<FiringDuration
+			MinSeconds="0.5s"
+			MaxSeconds="0.5s" />
+		<ClipReloadTime
+			MinSeconds="10.0s"
+			MaxSeconds="10.0s" />
+		<Nuggets>
+			<WeaponOCLNugget
+				WeaponOCL="OCL_AlliedAttackDrones"/>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 盟军无人机导弹 -->
+	<WeaponTemplate
+		id="AlliedAttackDroneMissle"
+		ClipSize="1"
+		AutoReloadsClip="NONE"
+		AttackRange="100.0"
+		WeaponSpeed="200"
+		RadiusDamageAffects="ENEMIES NEUTRALS"
+		AcceptableAimDelta="180d"
+		CanFireWhileMoving="true"
+		Flags="RELOAD_WHEN_ATTACK_STOPS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
+		<FiringDuration
+				MinSeconds=".25s"
+				MaxSeconds=".25s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="AlliedAttackDroneProjectile"
+				WarheadTemplate="AlliedAttackDroneMissileProjectileWarhead">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="AlliedAttackDroneProjectile_Veteran"/>
+			</ProjectileNugget>
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="1.0s" />
+		</Nuggets>
+		
+	</WeaponTemplate>
+	
+	<!-- 盟军无人机 星级导弹 -->
+  <WeaponTemplate
+		id="AlliedAttackDroneMissle_Veteran"
+		ClipSize="1"
+		AutoReloadsClip="NONE"
+		AttackRange="100.0"
+		WeaponSpeed="200"
+		RadiusDamageAffects="ENEMIES NEUTRALS"
+		AcceptableAimDelta="180d"
+		CanFireWhileMoving="true"
+		Flags="RELOAD_WHEN_ATTACK_STOPS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
+    <FiringDuration
+				MinSeconds=".25s"
+				MaxSeconds=".25s" />
+    <Nuggets>
+      <ProjectileNugget
+				ProjectileTemplate="AlliedAttackDroneProjectile_Veteran"
+				WarheadTemplate="AlliedAttackDroneMissileProjectileWarhead">        
+      </ProjectileNugget>
+      <SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="1.0s" />
+    </Nuggets>
+  </WeaponTemplate>
+  
+	<WeaponTemplate
+		id="AlliedAttackDrone_Leeched_Missle"
+		inheritFrom="AlliedAttackDroneMissle"
+		AcceptableAimDelta="20d"
+		AutoReloadsClip="AUTO">
+		<FiringDuration
+			MinSeconds="2s"
+			MaxSeconds="2s" />
+		<ClipReloadTime
+			MinSeconds="2s"
+			MaxSeconds="2s" />
+	</WeaponTemplate>
+	
+	<!-- 盟军无人机 导弹抛射体 -->
+	<WeaponTemplate
+		id="AlliedAttackDroneMissileProjectileWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+        Flags="NOT_ATTRACTED_BY_MAGNETS" 
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER" >
+		<Nuggets>
+			<DamageNugget
+				Damage="60.0"
+				Radius="15.0"
+				DamageTaperOff="0"
+				DamageType="EXPLOSIVE"
+				DamageFXType="ALLIED_MISSILE"
+				DeathType="EXPLODED">
+				<SpecialObjectFilter
+					Rule="ALL">
+					<ExcludeThing>AlliedAttackDrone</ExcludeThing>
+				</SpecialObjectFilter>
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 特殊能力对象过滤器 -->
+		<Include type="all" source="Includes/SpecialPowerObjectFilters.xml" />
+	</Includes>
+</AssetDeclaration>

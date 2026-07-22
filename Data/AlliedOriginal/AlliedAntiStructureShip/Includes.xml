@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 航空母舰 GameObject -->
+		<Include type="all" source="AlliedAntiStructureShip.xml" />
+		
+		<!-- 航空母舰 COL残骸 -->
+		<Include type="all" source="AlliedAntiStructureShip_Collapse.xml" />
+		
+		<!-- 航空母舰 EMP 抛射体 -->
+		<Include type="all" source="AlliedAntiStructureShipEMPProjectile.xml" />
+		
+		<!-- 航空母舰 移动 -->
+		<Include type="all" source="Locomotor.xml" />
+		
+		<!-- 航空母舰 SKL -->
+		<Include type="all" source="Art/AlliedAntiStructureShip_SKL.w3x" />
+		
+		<!-- 航空母舰 SKN -->
+		<Include type="all" source="Art/AlliedAntiStructureShip_SKN.w3x" />
+		
+		<!-- 航空母舰 OPN -->
+		<Include type="all" source="Art/AlliedAntiStructureShip_OPN.w3x" />
+		
+		<!-- 航空母舰 DOOR -->
+		<Include type="all" source="Art/AlliedAntiStructureShip_DOOR.w3x" />
+		
+		<!-- 航空母舰 DOOR SKL -->
+		<Include type="all" source="Art/AlliedAntiStructureShip_DOOR_SKL.w3x" />
+		
+		<!-- 航空母舰 DOOR SKN -->
+		<Include type="all" source="Art/AlliedAntiStructureShip_DOOR_SKN.w3x" />
+		
+		<!-- 航空母舰 全部武器 包括无人机 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- 航空母舰 AlliedAttackDrone -->
+		<Include type="all" source="AlliedAttackDrone.xml" />
+		
+		<!-- 航空母舰 AlliedAttackDrone_Leeched -->
+		<Include type="all" source="AlliedAttackDrone_Leeched.xml" />
+		
+		<!-- 航空母舰 无人机抛射体 -->
+		<Include type="all" source="AlliedAttackDroneProjectile.xml" />
+		
+		<!-- ObjectCreationList -->
+		<Include type="all" source="ObjectCreationList.xml" />
+		
+		<!-- 航空母舰 COL残骸模型 -->
+		<Include type="all" source="Art/AlliedAntiStructureShip_COL.w3x" />
+	</Includes>
+</AssetDeclaration>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="SovietGrinderVehicleGrindWeapon"
+		AttackRange="7.0"
+		FireFX="FX_Sov_Grinder_Grind"
+		FireVeteranFX="FX_Sov_Grinder_Grind"
+		FiringLoopSound="SOV_Grinder_WeaponLoop"
+		AcceptableAimDelta="30d"
+		CanFireWhileMoving="false"
+		Flags="NOT_ATTRACTED_BY_MAGNETS IGNORE_TARGET_AS_OBSTACLE CRUSH_VEHICLE"
+		RequiredAntiMask="ANTI_VEHICLE ANTI_STRUCTURE ANTI_WATER"
+		ForbiddenAntiMask="ANTI_INFANTRY ANTI_AIRBORNE_INFANTRY ANTI_AIRBORNE_VEHICLE ANTI_LIFTED_GROUND_UNIT ANTI_SUBMERGED"
+		FinishAttackOnceStarted="true"
+		IgnoresContactPoints="true">
+		<FiringDuration
+			MinSeconds="0.26s"
+			MaxSeconds="0.26s" />
+		<Nuggets>
+		<!--  
+			<AttributeModifierNugget
+				AttributeModifierOwnerName="AttributeModifier_SovietGrinderSelf">
+			</AttributeModifierNugget>
+		 -->
+			<ParalyzeNugget
+				ParalyzeType="USER_PARALYZE"
+				DurationSeconds="0.53s">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="VEHICLE"
+					Exclude="ORE_NODE BRIDGE_GATEHOUSE NO_COLLIDE DEBRIS"
+					StatusBitFlagsExclude="SUBMERGED AIRBORNE_TARGET PARACHUTING UNDER_IRON_CURTAIN">
+					<ExcludeThing>JapanMechaKing</ExcludeThing>
+<ExcludeThing>SovietAntiVehicleVehicleTech3</ExcludeThing>
+					<ExcludeThing>SovietGrinderVehicle</ExcludeThing>
+				</SpecialObjectFilter>
+			</ParalyzeNugget>
+
+			<DamageNugget
+				id="defaultDamageNugget" 
+				Damage="30.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="EXPLOSIVE"
+				DeathType="CRUSHED"
+				DamageFXType="NOD_GRENADE" 
+				PartitionFilterTestType="SPHERE">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="VEHICLE STRUCTURE"
+					Exclude="ORE_NODE BRIDGE_GATEHOUSE NO_COLLIDE DEBRIS"
+					StatusBitFlagsExclude="SUBMERGED AIRBORNE_TARGET PARACHUTING" />
+				<ForbiddenUpgrade>Upgrade_SovietCrushPuppiesPower</ForbiddenUpgrade>
+			</DamageNugget>
+
+			<DamageNugget
+				id="upgradedDamageNugget"
+				Damage="30.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="EXPLOSIVE"
+				DeathType="CRUSHED"
+				DamageFXType="NOD_GRENADE"
+				PartitionFilterTestType="SPHERE" >
+				<SpecialObjectFilter
+					Rule="NONE"
+					Include="STRUCTURE"
+					Exclude="ORE_NODE BRIDGE_GATEHOUSE NO_COLLIDE DEBRIS" />
+				<RequiredUpgrade>Upgrade_SovietCrushPuppiesPower</RequiredUpgrade>
+			</DamageNugget>
+			
+			<LeechPercentMaxHealthDamageNugget
+				id="leechDamageNugget"
+				Damage="30.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="EXPLOSIVE"
+				DeathType="CRUSHED"
+				DamageFXType="NOD_GRENADE"
+				PartitionFilterTestType="SPHERE"
+				PercentMaxHealthToTake="1%">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="VEHICLE"
+					Exclude="ORE_NODE BRIDGE_GATEHOUSE STRUCTURE NO_COLLIDE DEBRIS"
+					StatusBitFlagsExclude="SUBMERGED AIRBORNE_TARGET PARACHUTING"/>
+				<RequiredUpgrade>Upgrade_SovietCrushPuppiesPower</RequiredUpgrade>
+			</LeechPercentMaxHealthDamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+
+	<WeaponTemplate
+		id="SovietGrinderVehicleGrindWeapon_Infantry"
+		AcceptableAimDelta="30d"
+		AttackRange="7"
+		CanFireWhileMoving="true"
+		Flags="NOT_ATTRACTED_BY_MAGNETS IGNORE_TARGET_AS_OBSTACLE CRUSH_VEHICLE"
+		RequiredAntiMask="ANTI_INFANTRY"
+		ForbiddenAntiMask="ANTI_VEHICLE ANTI_STRUCTURE ANTI_WATER ANTI_AIRBORNE_INFANTRY ANTI_AIRBORNE_VEHICLE ANTI_LIFTED_GROUND_UNIT ANTI_SUBMERGED">
+		<Nuggets>
+			<DamageNugget
+				Damage="9999.0"
+				DamageType="CRUSH"
+				DeathType="CRUSHED" />
+
+			<LeechPercentMaxHealthDamageNugget
+				id="leechDamageNugget"
+				Damage="9999.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="EXPLOSIVE"
+				DeathType="CRUSHED"
+				DamageFXType="NOD_GRENADE"
+				PartitionFilterTestType="SPHERE"
+				PercentMaxHealthToTake="50%">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="INFANTRY"
+					Exclude="ORE_NODE BRIDGE_GATEHOUSE NO_COLLIDE DEBRIS"
+					StatusBitFlagsExclude="SUBMERGED AIRBORNE_TARGET PARACHUTING TIBERIUM_VIBRATING"/>
+				<RequiredUpgrade>Upgrade_SovietCrushPuppiesPower</RequiredUpgrade>
+			</LeechPercentMaxHealthDamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- A crushing weapon for units that are affected by the Soviet Crush Upgrade power -->
+	<WeaponTemplate
+		id="SovietGrinderVehicleCrushWeapon"
+		RadiusDamageAffects="ENEMIES NEUTRALS"
+        Flags="NOT_ATTRACTED_BY_MAGNETS CRUSH_VEHICLE IGNORE_WALL_RELATIONSHIP">
+		<Nuggets>
+				<!-- Without the upgrade, still need to destroy the target, but no benefit -->
+			<DamageNugget
+				Damage="9999.0"
+				DamageType="CRUSH"
+				DeathType="CRUSHED">
+				<ForbiddenUpgrade>Upgrade_SovietCrushPuppiesPower</ForbiddenUpgrade>
+			</DamageNugget>
+
+			<!-- Player power grants the attacker a percentage of the victims health -->
+			<LeechPercentMaxHealthDamageNugget
+				Damage="9999.0"
+				DamageType="CRUSH"
+				DeathType="CRUSHED"
+				PercentMaxHealthToTake="50%">
+				<RequiredUpgrade>Upgrade_SovietCrushPuppiesPower</RequiredUpgrade>
+			</LeechPercentMaxHealthDamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

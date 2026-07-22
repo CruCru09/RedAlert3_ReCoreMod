@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="Leech_GaussCannon"
+		inheritFrom="AlliedAntiNavyShipTech1Cannon" 
+		ForbiddenFiringObjectStatus=""/>
+		
+	<WeaponTemplate
+		id="ScatterableWeapon">
+		<ScatterRadiusVsType
+			Radius="70.0"
+			RequiredModelConditions="SHRINK_EFFECT">
+			<Filter
+				Rule="ANY"
+				Include="INFANTRY AIRCRAFT VEHICLE HUGE_VEHICLE" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+	
+	<!-- 突袭驱逐舰 主炮 -->
+    <WeaponTemplate
+		id="AlliedAntiNavyShipTech1Cannon"
+		inheritFrom="ScatterableWeapon"
+		AttackRange="220.0"
+		WeaponSpeed="1000"
+		AcceptableAimDelta="20d"
+		ClipSize="1"
+		WeaponRecoil="1d"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="true"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		FireSound="ALL_AssaultDestroyer_WeaponFire"
+		FireFX="FX_AlliedTankGun"
+		FireVeteranFX="FX_AlliedTankGun"
+ 		>
+        <PreAttackDelay
+			MinSeconds="0.4s"
+			MaxSeconds="0.4s" />
+        <ClipReloadTime
+			MinSeconds="0.8s"
+			MaxSeconds="0.8s" />
+      <Nuggets>
+        <ProjectileNugget
+				WarheadTemplate="AlliedAntiNavyShipTech1CannonWarhead"
+				ProjectileTemplate="AlliedAntiNavyShipTech1CannonProjectile">
+        <VeterancyProjectiles
+          VeterancyLevel="HEROIC"
+          ProjectileTemplate="AlliedAntiNavyShipTech1CannonProjectile"/>
+      </ProjectileNugget>
+            <!--DamageNugget
+				Damage="120.0"
+				DamageType="CANNON"
+				DamageFXType="ALLIED_CANNON"
+				DeathType="EXPLODED" />
+            <SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="3s" /-->
+            <InformTargetNugget />
+        </Nuggets>
+        <ScatterRadiusVsType
+			Radius="10.0">
+            <Filter
+				Rule="NONE"
+				Include="INFANTRY" />
+        </ScatterRadiusVsType>
+    </WeaponTemplate>
+
+	<!-- 突袭驱逐舰 主炮弹头 -->
+    <WeaponTemplate
+		id="AlliedAntiNavyShipTech1CannonWarhead"
+		inheritFrom="ScatterableWeapon"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+ 		>
+		<Nuggets>
+			<DamageNugget
+				Radius="20.0"
+				Damage="65.0"
+				DamageType="CANNON"
+				DamageFXType="ALLIED_CANNON"
+				DeathType="EXPLODED" />
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 突袭驱逐舰 深水炸弹 -->
+	<WeaponTemplate
+		id="AlliedAntiNavyShipTech1DepthCharge"
+		inheritFrom="ScatterableWeapon"
+		AttackRange="150.0"
+		WeaponSpeed="250"
+		RadiusDamageAffects="ENEMIES"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="true"
+		ClipSize="2"
+		AcceptableAimDelta="180d"
+		RequiredAntiMask="ANTI_SUBMERGED"		
+		FireSound=""
+		FireFX=""
+		FireVeteranFX=""
+ 		>
+		<ClipReloadTime
+			MinSeconds="2.8s"
+			MaxSeconds="2.8s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="AlliedAntiNavyShipTech1DepthChargeProjectile"
+				WarheadTemplate="AlliedAntiNavyShipTech1DepthChargeWarhead">
+        <VeterancyProjectiles
+          VeterancyLevel="HEROIC"
+          ProjectileTemplate="AlliedAntiNavyShipTech1DepthChargeProjectile"/>
+      </ProjectileNugget>
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- 突袭驱逐舰 深水炸弹弹头 -->
+	<WeaponTemplate
+		id="AlliedAntiNavyShipTech1DepthChargeWarhead"
+		inheritFrom="ScatterableWeapon"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES NEUTRALS ENEMIES"
+		HitStoredTarget="true"
+		RequiredAntiMask="ANTI_SUBMERGED"
+        Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+ 		>
+		<Nuggets>
+			<DamageNugget
+				Damage="155.0"
+				DamageTaperOff="100"
+				Radius="30.0"
+				DamageType="CONCUSSIVE"
+				DeathType="EXPLODED" />
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

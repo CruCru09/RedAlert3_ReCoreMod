@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="Leech_AlliedTankCannon"
+		inheritFrom="AlliedAntiVehicleVehicleTech1Cannon"
+		ForbiddenFiringObjectStatus=""/>
+	
+	<!-- 守护者坦克 主炮 -->
+	<WeaponTemplate
+		id="AlliedAntiVehicleVehicleTech1Cannon"
+		AttackRange="150.0"
+		WeaponSpeed="1000"
+		MinWeaponSpeed="1000"
+		MaxWeaponSpeed="1000"
+		AcceptableAimDelta="20d"
+		ClipSize="1"
+		WeaponRecoil="5d"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="true"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		FireSound="ALL_Guardian_WeaponFire"		
+		FireFX="FX_ConnonFire"
+		FireVeteranFX="FX_ConnonFire"		
+ 		>
+		<FiringDuration
+			MinSeconds="0.2s"
+			MaxSeconds="0.2s" />
+		<ClipReloadTime
+			MinSeconds="1.8s"
+			MaxSeconds="1.8s" />
+		<Nuggets>
+			<ProjectileNugget
+				WarheadTemplate="AlliedAntiVehicleVehicleTech1Warhead"			
+                ProjectileTemplate="AlliedAntiVehicleVehicleTech1Projectile">
+                <VeterancyProjectiles
+                    VeterancyLevel="HEROIC"
+                    ProjectileTemplate="AlliedAntiVehicleVehicleTech1Projectile"/>
+            </ProjectileNugget>
+            <!--DamageNugget
+                Damage="60.0"
+                DamageType="CANNON"
+                DamageFXType="ALLIED_CANNON"
+                DeathType="EXPLODED" />
+            <SuppressionNugget
+                Radius="20.0"
+                Suppression="10"
+                DurationSeconds="3s" /-->
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 守护者坦克 弹头 -->
+	<WeaponTemplate
+		id="AlliedAntiVehicleVehicleTech1Warhead"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+        Flags="NOT_ATTRACTED_BY_MAGNETS">
+        <Nuggets>
+            <DamageNugget
+				Damage="60.0"
+				DamageType="CANNON"
+				DamageFXType="ALLIED_CANNON"
+				DeathType="EXPLODED" />
+            <SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="3s" />
+        </Nuggets>
+    </WeaponTemplate>
+	
+	<!-- 守护者坦克 激光 -->
+    <WeaponTemplate
+		id="AlliedAntiVehicleVehicleTech1TargetPainter"
+		AttackRange="300.0"
+		CanFireWhileMoving="true"
+		WeaponSpeed="999999.0"
+		RadiusDamageAffects="ENEMIES"
+		AcceptableAimDelta="20d"
+		ReAcquireDetailType="PER_CLIP"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		RequiredFiringObjectStatus="GENERIC_TOGGLE_STATE"
+		>
+		<FiringDuration
+			MinSeconds="1s"
+			MaxSeconds="1s" />
+		<Nuggets>
+			<!-- for visual display only -->
+			<ActivateLaserNugget
+				Lifetime="1.1s"
+				LaserId="1"/>
+
+      <!-- Normal Attribute Modifier -->
+      <AttributeModifierNugget
+				DamageFXType="ALLIED_PAINTER"
+				AttributeModifierName="AttributeMod_TargetPainted">
+        <ForbiddenUpgrade>Upgrade_AlliedHighTechnology</ForbiddenUpgrade>
+      </AttributeModifierNugget>
+			
+			<!-- Normal Weapon -->
+			<SpecialPowerNugget
+				SpecialPowerTemplate="SpecialPower_PaintTargetTrigger">
+				<ForbiddenUpgrade>Upgrade_AlliedHighTechnology</ForbiddenUpgrade>
+			</SpecialPowerNugget>
+
+      <!-- High Technology Attribute Modifier -->
+      <AttributeModifierNugget
+				DamageFXType="ALLIED_PAINTER"
+				AttributeModifierName="AttributeMod_TargetPainted_HighTechnology">
+        <RequiredUpgrade>Upgrade_AlliedHighTechnology</RequiredUpgrade>      
+    </AttributeModifierNugget>
+			<!-- High Technology Special power weapon -->
+			<SpecialPowerNugget
+				SpecialPowerTemplate="SpecialPower_PaintTargetTrigger_HighTechnology">
+				<RequiredUpgrade>Upgrade_AlliedHighTechnology</RequiredUpgrade>
+			</SpecialPowerNugget>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

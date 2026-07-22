@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+	<Multisound id="SOV_LargeBear_FootstepMS">
+		<Subsound>SOV_LargeBear_footstep</Subsound>
+		<Subsound>SOV_LargeBear_Footstep2</Subsound>
+	</Multisound>
+
+	<Multisound id="SOV_LargeBear_VoiceSelectWaterMS">
+		<Subsound>SOV_LargeBear_VoiceSelect</Subsound>
+		<Subsound>SOV_LargeBear_SelectWater</Subsound>
+	</Multisound>
+</AssetDeclaration>

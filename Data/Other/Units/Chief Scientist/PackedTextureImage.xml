@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<PackedTextureImage id="Button_SovietChiefScientist" Texture="PackedImages_065_EP1" Rotated="false">
+		<Dimensions x="106" y="106"/>
+		<Coords x="1" y="1"/>
+		<TextureDimensions x="256" y="256"/>
+	</PackedTextureImage>
+	<PackedTextureImage id="Portrait_SovietChiefScientist" Texture="PackedImagesPortraits_032_EP1" Rotated="false">
+		<Dimensions x="101" y="76"/>
+		<Coords x="104" y="1"/>
+		<TextureDimensions x="256" y="256"/>
+	</PackedTextureImage>
+</AssetDeclaration>

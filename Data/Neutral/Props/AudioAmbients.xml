@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Tags></Tags>
+	<Includes />
+	<Defines>
+		<Define
+			name="AMBIENTSOUND_KINDOF"
+			value="IMMOBILE INERT OPTIMIZED_SOUND" />
+	</Defines>
+
+	<GameObject
+		id="AGenericSound"
+		Side="Neutral"
+		EditorSorting="AUDIO"
+		KindOf="IMMOBILE WB_DISPLAY_SCRIPT_NAME OPTIMIZED_SOUND INERT"
+		EditorName="AGenericSound">
+		<ArmorSet
+			Armor="NoArmor" />
+		<Body>
+			<ImmortalBody
+				id="ModuleTag_DummyBody"
+				MaxHealth="1.0" />
+		</Body>
+	</GameObject>
+
+	<GameObject
+		id="Amb_MusicLoop01"
+		Side="Neutral"
+		EditorSorting="AUDIO"
+		KindOf="=$AMBIENTSOUND_KINDOF"
+		EditorName="Amb_MusicSkylineLoop">
+		<ArmorSet
+			Armor="NoArmor" />
+		<Body>
+			<ImmortalBody
+				id="ModuleTag_DummyBody"
+				MaxHealth="1.0" />
+		</Body>
+		<AudioArraySound>
+			<AudioEntry Sound="Amb_MusicSkylineLoop" AudioType="soundAmbient" />
+		</AudioArraySound>
+	</GameObject>
+	
+	<GameObject
+		id="Amb_MusicLoop02"
+		Side="Neutral"
+		EditorSorting="AUDIO"
+		KindOf="=$AMBIENTSOUND_KINDOF"
+		EditorName="Amb_MusicShadowsLoop">
+		<ArmorSet
+			Armor="NoArmor" />
+		<Body>
+			<ImmortalBody
+				id="ModuleTag_DummyBody"
+				MaxHealth="1.0" />
+		</Body>
+		<AudioArraySound>
+			<AudioEntry Sound="Amb_MusicShadowsLoop" AudioType="soundAmbient" />
+		</AudioArraySound>
+	</GameObject>
+	
+	<GameObject
+		id="Amb_MusicLoop03"
+		Side="Neutral"
+		EditorSorting="AUDIO"
+		KindOf="=$AMBIENTSOUND_KINDOF"
+		EditorName="Amb_MusicTranquilityLoop">
+		<ArmorSet
+			Armor="NoArmor" />
+		<Body>
+			<ImmortalBody
+				id="ModuleTag_DummyBody"
+				MaxHealth="1.0" />
+		</Body>
+		<AudioArraySound>
+			<AudioEntry Sound="Amb_MusicTranquilityLoop" AudioType="soundAmbient" />
+		</AudioArraySound>
+	</GameObject>
+	
+	<GameObject
+		id="Amb_MusicLoop04"
+		Side="Neutral"
+		EditorSorting="AUDIO"
+		KindOf="=$AMBIENTSOUND_KINDOF"
+		EditorName="Amb_MusicHoloLoop">
+		<ArmorSet
+			Armor="NoArmor" />
+		<Body>
+			<ImmortalBody
+				id="ModuleTag_DummyBody"
+				MaxHealth="1.0" />
+		</Body>
+		<AudioArraySound>
+			<AudioEntry Sound="Amb_MusicHoloLoop" AudioType="soundAmbient" />
+		</AudioArraySound>
+	</GameObject>
+	
+	<GameObject
+		id="Amb_MusicLoop05"
+		Side="Neutral"
+		EditorSorting="AUDIO"
+		KindOf="=$AMBIENTSOUND_KINDOF"
+		EditorName="Amb_MusicChampionsLoop">
+		<ArmorSet
+			Armor="NoArmor" />
+		<Body>
+			<ImmortalBody
+				id="ModuleTag_DummyBody"
+				MaxHealth="1.0" />
+		</Body>
+		<AudioArraySound>
+			<AudioEntry Sound="Amb_MusicChampionsLoop" AudioType="soundAmbient" />
+		</AudioArraySound>
+	</GameObject>
+</AssetDeclaration>

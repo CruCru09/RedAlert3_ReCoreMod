@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 天穹阵线 System -->
+	<Include type="all" source="System/CommandData.xml"/>	<!-- 生产栏数据  -->
+	<Include type="all" source="System/PlayerTemplates.xml"/>	<!-- 阵营数据  -->
+	<Include type="all" source="System/PlayerTechUpgradeBindings.xml"/>	<!-- 机密协议中全阵营用的升级类卡片 -->
+	<Include type="all" source="System/PlayerTechs.xml"/>	<!-- 机密协议科技等级设置 -->
+	<Include type="all" source="System/SpecialPowerTemplates.xml"/>	<!-- 特殊能力  -->
+	<Include type="all" source="System/PlayerSpellBook.xml"/>	<!-- 机密协议注册 -->
+	<Include type="all" source="System/PlayerTechStoreTemplates.xml"/>	<!-- 机密协议科技树的排版顺序 -->
+	
+		<!-- 天穹阵线 Units -->
+	<Include type="all" source="Units/index.xml"/>
+	
+		<!-- 天穹阵线 Structures -->
+	<Include type="all" source="Structures/index.xml" />
+	</Includes>
+</AssetDeclaration>

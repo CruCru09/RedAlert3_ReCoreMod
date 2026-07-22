@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+			<!-- Art -->
+		<Include type="all" source="Texture.xml" />
+		<Include type="all" source="Locomotor.xml" />
+		<Include type="all" source="Art/Bus01_SKN.w3x" />
+		<Include type="all" source="Art/Bus01_CoL.w3x" />
+		
+		<!-- GameObj -->
+		<Include type="all" source="ReCore_Bus01.xml" />
+		<Include type="all" source="ReCore_Bus01_Collapse.xml" />
+		
+	</Includes>
+</AssetDeclaration>

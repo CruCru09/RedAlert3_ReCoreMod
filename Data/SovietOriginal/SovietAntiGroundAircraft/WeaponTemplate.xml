@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="ScatterableWeapon">
+		<ScatterRadiusVsType
+			Radius="70.0"
+			RequiredModelConditions="SHRINK_EFFECT">
+			<Filter
+				Rule="ANY"
+				Include="INFANTRY AIRCRAFT VEHICLE HUGE_VEHICLE" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+	
+	<!-- 火箭弹 -->
+	<!-- a single 20-round weapon instead of 4 5-round ones  一把20发的武器，而不是4把5发的 -->
+	<WeaponTemplate
+		id="SovietAntiGroundAircraftWeapon" 
+		inheritFrom="ScatterableWeapon"
+		AttackRange="150.0"
+		WeaponSpeed="500"
+		MinWeaponSpeed="500"
+		MaxWeaponSpeed="500"
+		FireFX="FX_SOV_Hind_MissleFire"
+		FireVeteranFX="FX_SOV_Hind_MissleFire"
+		AcceptableAimDelta="10d"
+		ClipSize="8"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="true"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
+		<FiringDuration
+				MinSeconds=".1s"
+				MaxSeconds=".1s" />
+		<ClipReloadTime
+				MinSeconds="8s"
+				MaxSeconds="8s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="SovietAntiGroundAircraftWeaponProjectile"
+				WarheadTemplate="SovietAntiGroundAircraftWeaponWarhead">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="SovietAntiGroundAircraftWeaponProjectile_Vet"/>
+			</ProjectileNugget>
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="1.0s" />
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- 火箭弹 弹头 -->
+	<WeaponTemplate
+		id="SovietAntiGroundAircraftWeaponWarhead"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		ProjectileCollidesWith  = "ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER" >
+		<Nuggets>
+			<DamageNugget
+				Damage="25.0"
+				Radius="20.0"
+				DamageTaperOff="0"
+				DamageType="ROCKET"
+				DeathType="EXPLODED">
+				<DamageScalarDetails Scalar= "25%">
+					<Filter
+					Rule="NONE">
+						<IncludeThing>AlliedMiner</IncludeThing>
+						<IncludeThing>SovietMiner</IncludeThing>
+						<IncludeThing>JapanMiner</IncludeThing>
+						<IncludeThing>AlliedRefinery</IncludeThing>
+						<IncludeThing>SovietRefinery</IncludeThing>
+						<IncludeThing>JapanRefinery</IncludeThing>
+					</Filter>		
+					</DamageScalarDetails>
+				</DamageNugget>
+     	<SuppressionNugget
+				Radius="20.0"
+				Suppression="8"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- 攻击潜艇火箭弹 -->
+	<!-- a single 20-round weapon instead of 4 5-round ones  一把20发的武器，而不是4把5发的 -->
+	<WeaponTemplate
+		id="SovietAntiGroundAircraftSubmarineWeapon" 
+		inheritFrom="ScatterableWeapon"
+		AttackRange="130.0"
+		WeaponSpeed="350"
+		MinWeaponSpeed="100"
+		MaxWeaponSpeed="300"
+		FireFX="FX_SOV_Hind_MissleFire"
+		FireVeteranFX="FX_SOV_Hind_MissleFire"
+		AcceptableAimDelta="10d"
+		ClipSize="8"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="true"
+		RequiredAntiMask="ANTI_SUBMERGED">
+		<FiringDuration
+				MinSeconds=".1s"
+				MaxSeconds=".1s" />
+		<ClipReloadTime
+				MinSeconds="8s"
+				MaxSeconds="8s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="SovietAntiGroundAircraftWeaponProjectile"
+				WarheadTemplate="SovietAntiGroundAircraftWeaponSubmarineWarhead">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="SovietAntiGroundAircraftWeaponProjectile_Vet"/>
+			</ProjectileNugget>
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="1.0s" />
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- 攻击潜艇火箭弹 弹头 -->
+	<WeaponTemplate
+		id="SovietAntiGroundAircraftWeaponSubmarineWarhead"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		ProjectileCollidesWith  = "ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RequiredAntiMask="ANTI_SUBMERGED" >
+		<Nuggets>
+			<DamageNugget
+				Damage="25.0"
+				Radius="20.0"
+				DamageTaperOff="0"
+				DamageType="ROCKET"
+				DeathType="EXPLODED">
+				<DamageScalarDetails Scalar= "25%">
+					<Filter
+					Rule="NONE">
+						<IncludeThing>AlliedMiner</IncludeThing>
+						<IncludeThing>SovietMiner</IncludeThing>
+						<IncludeThing>JapanMiner</IncludeThing>
+						<IncludeThing>AlliedRefinery</IncludeThing>
+						<IncludeThing>SovietRefinery</IncludeThing>
+						<IncludeThing>JapanRefinery</IncludeThing>
+					</Filter>		
+				</DamageScalarDetails>
+				</DamageNugget>
+     	<SuppressionNugget
+				Radius="20.0"
+				Suppression="8"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 机枪 -->
+	<WeaponTemplate
+		id="SovietAntiGroundAircraftAutoCannon"
+		FireFX="FX_MuzzleSovietAir"
+		FireVeteranFX="FX_MuzzleSovietAir_Vet"
+		FireSoundPerClip="SOV_Twinblade_MachineGunFire"
+		AttackRange="150.0"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		CanFireWhileMoving="true"
+		ClipSize="6"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		ReAcquireDetailType="PER_CLIP">
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="0.5s"
+			MaxSeconds="0.5s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="5.0"
+				Radius="0.0"
+				DamageType="AUTO_CANNON"
+				DelayTimeSeconds="0.5s"
+				DamageFXType="SOVIET_MACHINEGUN"
+				DeathType="NORMAL"/>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

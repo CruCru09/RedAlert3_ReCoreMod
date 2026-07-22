@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <ObjectCreationList
+		id="InfantryShatterLarge_OCL">
+    <CreateObject
+			Options="IGNORE_ALL_OBJECTS"
+			Disposition="LIKE_EXISTING RANDOM_FORCE"
+			Count="1"
+			MinForceMagnitude="4.0"
+			MaxForceMagnitude="10.0"
+			MinForcePitch="90d"
+			MaxForcePitch="75d">
+      <Offset x="15" y="0" z="20"/>
+      <CreateObject>InfantryShatterLarge_Collapse</CreateObject>
+    </CreateObject>
+    <CreateObject
+			Options="IGNORE_ALL_OBJECTS"
+			Disposition="LIKE_EXISTING RANDOM_FORCE"
+			Count="1"
+			MinForceMagnitude="10.0"
+			MaxForceMagnitude="20.0"
+			MinForcePitch="90d"
+			MaxForcePitch="75d">
+      <Offset x="0" y="0" z="20"/>
+      <CreateObject>InfantryShatterLarge_Collapse</CreateObject>
+    </CreateObject>
+    <CreateObject
+			Options="IGNORE_ALL_OBJECTS"
+			Disposition="LIKE_EXISTING RANDOM_FORCE"
+			Count="1"
+			MinForceMagnitude="20.0"
+			MaxForceMagnitude="30.0"
+			MinForcePitch="90d"
+			MaxForcePitch="75d">
+      <Offset x="-15" y="0" z="20"/>
+      <CreateObject>InfantryShatterLarge_Collapse</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+</AssetDeclaration>

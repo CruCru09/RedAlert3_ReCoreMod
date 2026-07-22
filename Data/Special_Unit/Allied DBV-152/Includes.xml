@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- DBV 152 GameObject -->
+		<Include type="all" source="AlliedDBV152.xml" />
+		
+		<!-- DBV 152 炮弹抛射体 -->
+		<Include type="all" source="AlliedDBV152Projectile.xml" />
+		
+		<!-- DBV 152 移动 -->
+		<Include type="all" source="Locomotor.xml" />
+		
+		<!-- DBV 152 SKL -->
+		<Include type="all" source="Art/AlliedDBV152_SKL.w3x" />
+		
+		<!-- DBV 152 SKN -->
+		<Include type="all" source="Art/AlliedDBV152_SKN.w3x" />
+		
+		<!-- 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+	</Includes>
+</AssetDeclaration>

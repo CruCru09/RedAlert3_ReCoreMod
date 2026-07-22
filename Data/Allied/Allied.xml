@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<Include type="all" source="Aircraft/Harbinger Gunship.xml" />
+
+		<Include type="all" source="Infantry/Attack Dog.xml" />
+		<Include type="all" source="Infantry/Allied Engineer.xml" />
+		<Include type="all" source="Infantry/Cryo Legionnaire.xml" />
+		<Include type="all" source="Infantry/Tanya.xml" />
+
+		<Include type="all" source="Structures/Multigunner Turret.xml" />
+
+		<Include type="all" source="Vehicle/Pacifier FAV.xml" />
+		<Include type="all" source="Vehicle/Future Tank X-1.xml" />
+		<Include type="all" source="Vehicle/Multigunner IFV.xml" />
+	</Includes>
+</AssetDeclaration>

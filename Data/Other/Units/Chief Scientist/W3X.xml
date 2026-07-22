@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_SKN.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_SKL.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_ABTA.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_AIDA.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_BATA.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_BIDA.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_DTBA.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_HITA.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_RUNA.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_FLYA.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_LNDA.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_GTPA.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_SKN.OBBOX01.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/SUScientist_SKN.SUSCIENTIST.w3x" />
+
+		<Include type="all"	source="ART:Units/Chief Scientist/FXHealingAura.w3x" />	
+		<Include type="all"	source="ART:Units/Chief Scientist/FXHealingAura_DIE.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/FXHealingAura_CTR.w3x" />	
+		<Include type="all"	source="ART:Units/Chief Scientist/FXHealingAura_HRC.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/FXHEALINGAURA.RADIUSEFFECT.w3x" />
+	
+		<Include type="all"	source="ART:Units/Chief Scientist/FXEngineer_FP.PLANE01.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/FXEngineer_FP.PLANE02.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/FXENGINEER_FP_CTR.w3x" />
+		<Include type="all"	source="ART:Units/Chief Scientist/FXENGINEER_FP_HRC.w3x" />
+	</Includes>
+</AssetDeclaration>

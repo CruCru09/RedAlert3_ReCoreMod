@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+			<!-- 盟军抛射体 -->
+		
+		<Include type="all" source="Props/Includes.xml" />
+		
+			<!-- 盟军单位 -->
+		
+		<!-- 激流ACV -->
+		<Include type="all" source="AlliedAntiInfantryVehicle/Includes.xml" />
+		
+		<!-- 突袭驱逐舰 -->
+		<Include type="all" source="AlliedAntiNavyShipTech1/Includes.xml" />
+		
+		<!-- 海豚 -->
+		<Include type="all" source="AlliedAntiNavalScout/Includes.xml" />
+		
+		<!-- 水翼船 -->
+		<Include type="all" source="AlliedAntiAirShip/Includes.xml" />
+		
+		<!-- 航空母舰 -->
+		<Include type="all" source="AlliedAntiStructureShip/Includes.xml" />
+		
+		<!-- 守护者坦克 -->
+		<Include type="all" source="AlliedAntiVehicleVehicleTech1/Includes.xml" />
+		
+		<!-- IFV多功能战车 -->
+		<Include type="all" source="AlliedAntiAirVehicleTech1/Includes.xml" />
+		
+		<!-- 阿波罗战斗机 -->
+		<Include type="all" source="AlliedFighterAircraft/Includes.xml" />
+		
+		<!-- 世纪轰炸机 -->
+		<Include type="all" source="AlliedBomberAircraft/Includes.xml" />
+		
+		<!-- 冰冻直升机 -->
+		<Include type="all" source="AlliedSupportAircraft/Includes.xml" />
+		
+		<!-- 维和轰炸机 -->
+		<Include type="all" source="AlliedAntiGroundAircraft/Includes.xml" />
+		
+		<!-- 幻影坦克 -->
+		<Include type="all" source="AlliedAntiVehicleVehicleTech3/Includes.xml" />
+		
+		<!-- 标枪兵 -->
+		<Include type="all" source="AlliedAntiVehicleInfantry/Includes.xml" />
+		
+		<!-- 探矿车 -->
+		<Include type="all" source="AlliedMiner/Includes.xml" />
+		
+		<!-- 谭雅 -->
+		<Include type="all" source="AlliedCommandoTech1/Includes.xml" />
+		
+			<!-- 盟军建筑 -->
+		
+		<!-- 多功能步兵炮塔 -->
+		<Include type="all" source="AlliedBaseDefense/Includes.xml" />
+		
+		<!-- 海港 -->
+		<Include type="all" source="AlliedNavalYard/Includes.xml" />
+		
+		<!-- 基地 -->
+		<Include type="all" source="AlliedConstructionYard/Includes.xml" />
+		
+		<!-- 超时空传送仪 -->
+		<Include type="all" source="AlliedSuperWeapon/Includes.xml" />
+		
+		<!-- 围墙 -->
+		<Include type="all" source="AlliedWallPiece/Includes.xml" />
+	</Includes>
+</AssetDeclaration>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include type="instance" source="DATA:GlobalData/Locomotor.xml" /> 
+	</Includes>
+
+	<LocomotorTemplate
+		id="SovietLargeScoutInfantryLocomotor"
+		inheritFrom="HumanLocomotor"
+		TurnTimeSeconds="0.5s"
+		TurnTimeDamagedSeconds="0.5s" />
+</AssetDeclaration>

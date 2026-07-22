@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="ScatterableWeapon">
+		<ScatterRadiusVsType
+			Radius="70.0"
+			RequiredModelConditions="SHRINK_EFFECT">
+			<Filter
+				Rule="ANY"
+				Include="INFANTRY AIRCRAFT VEHICLE HUGE_VEHICLE" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+	
+		<!-- 剃刀巡洋舰 鱼雷武器 -->
+	<WeaponTemplate
+	id="JapanAntiVehicleShipTorpedo"
+	AttackRange="150.0"
+	WeaponSpeed="250"
+	FireSound="JAP_NaginataCruiser_TorpedoFire"
+	CanFireWhileMoving="true"
+	ClipSize="2"
+    Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+	AcceptableAimDelta="20d"
+	RequiredAntiMask="ANTI_WATER ANTI_STRUCTURE ANTI_SUBMERGED"
+	ForbiddenAntiMask="ANTI_GROUND" >
+		<FiringDuration
+			MinSeconds="0.5s"
+			MaxSeconds="0.5s" />
+		<ClipReloadTime
+			MinSeconds="0.5s"
+			MaxSeconds="0.5s" />
+		<Nuggets>
+			<ProjectileNugget
+				id="JapanAntiVehicleShipTorpedoProjectileNugget"
+				ProjectileTemplate="JapanAntiVehicleShipTorpedoProjectile"
+				WarheadTemplate="JapanAntiVehicleShipTorpedoWarhead">
+        <VeterancyProjectiles
+          VeterancyLevel="HEROIC"
+          ProjectileTemplate="JapanAntiVehicleShipTorpedoProjectile_Veteran"/>
+      </ProjectileNugget>
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- This weapon is used specifically to target bridges 他的武器是专门针对桥梁的 -->
+	<WeaponTemplate
+	id="JapanAntiVehicleShipTorpedoForBridges"
+	inheritFrom="JapanAntiVehicleShipTorpedo"
+	RequiredAntiMask="ANTI_STRUCTURE"
+	ForbiddenAntiMask="ANTI_SUBMERGED">
+		<Nuggets>
+			<ProjectileNugget
+				id="JapanAntiVehicleShipTorpedoProjectileNugget">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="BRIDGE_SEGMENT BRIDGE" />
+      		</ProjectileNugget>
+		</Nuggets>
+	</WeaponTemplate>	
+
+		<!-- 剃刀巡洋舰 鱼雷武器 弹头 -->
+	<WeaponTemplate
+		id="JapanAntiVehicleShipTorpedoWarhead"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_WATER ANTI_STRUCTURE ANTI_SUBMERGED"
+        Flags="NOT_ATTRACTED_BY_MAGNETS">
+        <Nuggets>
+            <DamageNugget
+				Damage="60.0"
+				Radius="10.0"
+				DamageType="CONCUSSIVE"
+				DamageFXType="JAPAN_TORPEDO"
+				DeathType="EXPLODED" />
+        </Nuggets>
+    </WeaponTemplate>
+
+    <WeaponTemplate
+		id="JapanAntiVehicleShipTorpedoSpread"
+		WeaponSpeed="150.0"
+		AttackRange="100000.0"
+		CanFireWhileMoving="true"
+        Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_WATER ANTI_STRUCTURE ANTI_SUBMERGED"
+		ForbiddenAntiMask="ANTI_GROUND" >
+        <FiringDuration
+			MinSeconds="1s"
+			MaxSeconds="1s" />
+        <Nuggets>
+            <!-- The right most torpedo 最右边的鱼雷 -->
+             <ProjectileNugget
+				ProjectileTemplate="JapanAntiVehicleShipTorpedoSpreadProjectile"
+                WarheadTemplate="JapanAntiVehicleShipTorpedoSpreadWarhead">
+                <AttackOffset x="2298.1" y="-1928.3"/>
+			<VeterancyProjectiles
+                  VeterancyLevel="HEROIC"
+                  ProjectileTemplate="JapanAntiVehicleShipTorpedoSpreadProjectile"/>
+            </ProjectileNugget>
+            <!-- The middle right torpedo-->
+            <ProjectileNugget
+				ProjectileTemplate="JapanAntiVehicleShipTorpedoSpreadProjectile"
+				WarheadTemplate="JapanAntiVehicleShipTorpedoSpreadWarhead">
+                <AttackOffset x="2819.0" y="-1026.0"/>
+			<VeterancyProjectiles
+                  VeterancyLevel="HEROIC"
+                  ProjectileTemplate="JapanAntiVehicleShipTorpedoSpreadProjectile"/>
+            </ProjectileNugget>
+            <!-- The center torpedo-->
+            <ProjectileNugget
+				ProjectileTemplate="JapanAntiVehicleShipTorpedoSpreadProjectile"
+				WarheadTemplate="JapanAntiVehicleShipTorpedoSpreadWarhead">
+                <AttackOffset x="3000.0" y="0.0"/>
+			<VeterancyProjectiles
+                  VeterancyLevel="HEROIC"
+                  ProjectileTemplate="JapanAntiVehicleShipTorpedoSpreadProjectile"/>
+            </ProjectileNugget>
+            <!-- The middle left torpedo-->
+            <ProjectileNugget
+				ProjectileTemplate="JapanAntiVehicleShipTorpedoSpreadProjectile"
+				WarheadTemplate="JapanAntiVehicleShipTorpedoSpreadWarhead">
+                <AttackOffset x="2819.0" y="1026.0"/>
+			<VeterancyProjectiles
+                  VeterancyLevel="HEROIC"
+                  ProjectileTemplate="JapanAntiVehicleShipTorpedoSpreadProjectile"/>
+            </ProjectileNugget>
+            <!-- The left most torpedo-->
+            <ProjectileNugget
+				ProjectileTemplate="JapanAntiVehicleShipTorpedoSpreadProjectile"
+				WarheadTemplate="JapanAntiVehicleShipTorpedoSpreadWarhead">
+                <AttackOffset x="2298.1" y="1928.3"/>
+			<VeterancyProjectiles
+                  VeterancyLevel="HEROIC"
+                  ProjectileTemplate="JapanAntiVehicleShipTorpedoSpreadProjectile"/>
+            </ProjectileNugget>
+            <InformTargetNugget />
+        </Nuggets>
+    </WeaponTemplate>
+
+    <WeaponTemplate
+		id="JapanAntiVehicleShipTorpedoSpreadWarhead"
+		AttackRange="100000.0"
+        Flags="NOT_ATTRACTED_BY_MAGNETS" 
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_WATER ANTI_STRUCTURE ANTI_SUBMERGED"
+		ForbiddenAntiMask="ANTI_GROUND" >
+		<Nuggets>
+			<DamageNugget
+				Damage="150.0"
+				Radius="15.0"
+				DamageType="CONCUSSIVE"
+				DamageFXType="JAPAN_TORPEDO"
+				DeathType="EXPLODED"/>
+		</Nuggets>
+	</WeaponTemplate>
+	
+		<!-- 剃刀巡洋舰 主炮武器 -->
+	<WeaponTemplate
+		id="JapanAntiVehicleShipCannon"
+		inheritFrom="ScatterableWeapon"
+		AttackRange="150.0"
+		WeaponSpeed="5000"
+		MinWeaponSpeed="5000"
+		MaxWeaponSpeed="5000"
+		AcceptableAimDelta="20d"
+		WeaponRecoil="2d"
+		ClipSize="2"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="true"
+		ReAcquireDetailType="PRE_FIRE"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		FireSound="JAP_Tsunami_CannonFire"
+		FireFX="FX_JapanTankGun"
+		FireVeteranFX="FX_JapanTankGunHeroic"		
+ 		>
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="2.25s"
+			MaxSeconds="2.25s" />
+		<Nuggets>
+			<ProjectileNugget
+				WarheadTemplate="JapanAntiVehicleShipWarhead"
+				ProjectileTemplate="JapanAntiVehicleVehicleTech1Projectile">
+                <VeterancyProjectiles
+                    VeterancyLevel="HEROIC"
+                    ProjectileTemplate="JapanAntiVehicleVehicleTech1Projectile_Veteran"/>
+            </ProjectileNugget>
+            <!--DamageNugget
+				Damage="20.0"
+				DamageType="CANNON"
+				DamageFXType="JAPAN_CANNON"
+				DeathType="EXPLODED" />
+            <SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="3s" /-->
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+
+		<!-- 剃刀巡洋舰 主炮武器 弹头 -->
+	<WeaponTemplate
+		id="JapanAntiVehicleShipWarhead"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+        Flags="NOT_ATTRACTED_BY_MAGNETS" 
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
+		<Nuggets>
+			<DamageNugget
+				Damage="15.0"
+				DamageType="CANNON"
+				DamageFXType="JAPAN_CANNON"
+				DeathType="EXPLODED" />
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

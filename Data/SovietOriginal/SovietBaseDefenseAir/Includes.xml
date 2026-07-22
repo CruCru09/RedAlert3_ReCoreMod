@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 高射炮 GameObject -->
+		<Include type="all" source="SovietBaseDefenseAir.xml" />
+		
+		<!-- 高射炮 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+	</Includes>
+</AssetDeclaration>

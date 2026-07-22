@@ -1,0 +1,956 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<!-- 苏联V4 技能武器 散弹爆炸 -->
+	<FXList id="FX_RocketHit">
+		<NuggetList>
+				<Sound Value="SOV_V4MissileLauncher_MIRVwarheadExplosion" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Blast"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Debris"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Fire"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Flash"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Light"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Sparks"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Soviet_V4_Hit_WaterBits"
+				OnlyIfOnWater ="true"/>
+				
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "5" >
+        <RandomRange Low="SCORCH_3"
+					High="SCORCH_3" />
+      </TerrainScorch>
+	  
+			<ViewShake 
+				Type = "SUBTLE" />
+		</NuggetList>
+	</FXList>
+	
+	<!-- 天启坦克 炮弹爆炸 -->
+	<FXList id="FX_ApocalypseShellMiss">
+		<NuggetList>
+				<Sound Value="Event_ShellsHitGround_MS" />
+			<ParticleSystem
+				Particle="GermanImpactLrgBeams"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GermanImpactLrgBeams02"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GermanImpactLrgBeamsAir"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Sparks"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Light"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Flash"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Debris"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_ExplAOE"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "8" >
+        <RandomRange Low="SCORCH_3"
+					High="SCORCH_3" />
+      </TerrainScorch>
+	  
+      <!-- Water FX -->
+      <ParticleSystem
+				Particle="FX_WaterHit_Flash"
+				OnlyIfOnWater ="true" />
+      <ParticleSystem
+				Particle="FX_Hit_water"
+				OnlyIfOnWater ="true" />
+      <ParticleSystem
+        Particle="FX_Water_Ripple"
+		OnlyIfOnWater ="true" />
+      <ParticleSystem
+        Particle="FDX_Hit_Froth"
+		OnlyIfOnWater ="true" />
+      <ParticleSystem
+        Particle="FX_WATER_Hit_Spark"
+		OnlyIfOnWater ="true" />
+		</NuggetList>
+	</FXList>
+	
+		<!-- 天启坦克残骸爆炸特效 -->
+	<FXList id="FX_SU_ApocalypseDie">
+		<NuggetList>
+		<Sound Value="RA3VehicleExplosionLarge" />
+			<ParticleSystem
+				Particle="VehicleL_DeathDebrisSlave">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="VehicleL_DeathDirt">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+
+			<ParticleSystem
+				Particle="VehicleL_DeathExp">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="VehicleL_DeathFire">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="VehicleL_DeathLight">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="VehicleL_DeathShockwave">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="VehicleL_DeathSphereShock">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="VehicleL_DeathSmoke">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+			<ParticleSystem Particle="FX_BuildingScatterSmoke_DustSlave">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+      <TerrainScorch
+              Type		= "TERRAIN_MAPPED"
+              Radius		= "25" >
+      </TerrainScorch>
+	  
+			<ViewShake 
+				Type = "SUBTLE" />
+		</NuggetList>
+	</FXList>
+	
+		<!-- 基洛夫残骸爆炸特效 -->
+  <FXList id="FX_SOV_KirovCrash">
+    <NuggetList>
+		<Sound Value="SOV_Kirov_Crash" />
+		<Sound Value="SOV_OrbitalDrop_SatteliteImpactExplosion1" />
+		<Sound Value="SOV_OrbitalDrop_SatteliteImpactExplosion2" />
+      <ParticleSystem	Particle="SovietOrbitalDebrisExplosionSFB"/>
+      <ParticleSystem	Particle="SovietOrbitalDebrisExplosionShockwaveSFB"/>
+      <ParticleSystem	Particle="SovietOrbitalDebrisExplosionFlashSFB"/>
+      <ParticleSystem	Particle="SovietOrbitalDebrisExplosionFireMushroomSFB" />
+      <ParticleSystem	Particle="SovietOrbitalDebrisExplosionFireSFB" />
+      <ParticleSystem	Particle="SovietOrbitalDebrisExplosionSmokeSFB" />
+      <ParticleSystem	Particle="SovietOrbitalDebrisExplosionSmokeMushroomSFB" />
+      <ParticleSystem	Particle="SovietOrbitalDebrisExplosionSmokeGroundSFB" />
+      <ParticleSystem	Particle="SovietOrbitalDebrisExplosionLightSFB" />
+
+      <!-- Water FX -->
+
+      <ParticleSystem	
+        Particle="SovietOrbitalDebrisExplosionWake" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWaterMist" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <TerrainScorch
+              Type		= "TERRAIN_MAPPED"
+              Radius		= "25" >
+      </TerrainScorch>
+    </NuggetList>
+  </FXList>
+  
+		<!-- 基洛夫v4爆炸特效 -->
+	<FXList id="FX_SOV_KirovV4Explosion">
+		<NuggetList>
+		<Sound Value="SOV_Kirov_BombExplosion" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSFB"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionShockwaveSFB"/>      
+      <ParticleSystem	Particle="SovietV4RocketExplosionFlashSFB"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireMushroomSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireSFB" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeSFB" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeMushroomSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeGroundSFB" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionLightSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosion_Fire02SFB" />
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "35" >
+      </TerrainScorch>
+
+      <!-- Water FX -->
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWake" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWaterMist" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>      
+			<ForceFeedback Event="V4MissleExplosionRumble" />
+		</NuggetList> 
+  </FXList>
+
+		<!-- 基洛夫v4爆炸 地形碰撞特效 -->
+	<FXList id="FX_SOV_KirovV4ExplosionTerrain">
+		<NuggetList>
+		<Sound Value="SOV_Kirov_BombExplosion" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSFB"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionShockwaveSFB"/>      
+      <ParticleSystem	Particle="SovietV4RocketExplosionFlashSFB"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireMushroomSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireSFB" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeSFB" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeMushroomSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeGroundSFB" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionLightSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosion_Fire02SFB" />
+	  
+			<ParticleSystem
+				Particle="GermanImpactLrgBeamsAirBig"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "35" >
+      </TerrainScorch>
+
+      <!-- Water FX -->
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWake" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWaterMist" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>      
+			<ForceFeedback Event="V4MissleExplosionRumble" />
+		</NuggetList> 
+  </FXList>
+  
+		<!-- 基洛夫v4爆炸特效_Vet -->
+  <FXList id="FX_SOV_KirovV4Explosion_Vet">
+    <NuggetList>
+      <ParticleSystem	Particle="SovietV4RocketExplosion_VetSFB"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionShockwave_VetSFB"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFlash_Vet"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireMushroom_VetSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionFire_VetSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeMushroomSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeGroundSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionLight_VetSFB" />
+      <ParticleSystem	Particle="AlliedBombExplosionBits_VetSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosion_Fire02SFB" />
+      <TerrainScorch
+              Type		= "TERRAIN_MAPPED"
+              Radius		= "35" >
+      </TerrainScorch>
+      <!-- Water FX -->
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWake"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWaterMist"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+
+      <Sound Value="SOV_Dreadnought_MissileExplosion" />
+
+      <ForceFeedback Event="V4MissleExplosionRumble" />
+
+    </NuggetList>
+  </FXList>
+  
+		<!-- 基洛夫v4爆炸特效_Vet 地形碰撞特效 -->
+  <FXList id="FX_SOV_KirovV4Explosion_VetTerrain">
+    <NuggetList>
+      <ParticleSystem	Particle="SovietV4RocketExplosion_VetSFB"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionShockwave_VetSFB"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFlash_Vet"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireMushroom_VetSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionFire_VetSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeMushroomSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeGroundSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionLight_VetSFB" />
+      <ParticleSystem	Particle="AlliedBombExplosionBits_VetSFB" />
+      <ParticleSystem	Particle="SovietV4RocketExplosion_Fire02SFB" />
+	  
+			<ParticleSystem
+				Particle="GermanImpactLrgBeamsAirBig"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+      <TerrainScorch
+              Type		= "TERRAIN_MAPPED"
+              Radius		= "35" >
+      </TerrainScorch>
+      <!-- Water FX -->
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWake"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWaterMist"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+
+      <Sound Value="SOV_Dreadnought_MissileExplosion" />
+
+      <ForceFeedback Event="V4MissleExplosionRumble" />
+
+    </NuggetList>
+  </FXList>
+  
+	<!-- 苏联v4发射车 地形碰撞特效 -->
+	<FXList id="FX_SOV_V4ExplosionTerrain">
+		<NuggetList>
+      <ParticleSystem	Particle="SovietV4RocketExplosionSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionShockwaveSSV"/>      
+      <ParticleSystem	Particle="SovietV4RocketExplosionFlashSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireMushroomSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireSSV" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeSSV" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeMushroomSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeGroundSSV" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionLightSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosion_Fire02SSV" />
+	  
+			<ParticleSystem
+				Particle="GermanImpactLrgBeamsAirBig"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "25" >
+      </TerrainScorch>
+
+      <!-- Water FX -->
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWake" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWaterMist" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>      
+
+      <Sound Value="SOV_V4MissileLauncher_MissileExplosion" />
+
+			<ForceFeedback Event="V4MissleExplosionRumble" />
+			
+		</NuggetList> 
+  </FXList>
+
+	<!-- 苏联v4发射车 -->
+	<FXList id="FX_SOV_V4Explosion">
+		<NuggetList>
+      <ParticleSystem	Particle="SovietV4RocketExplosionSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionShockwaveSSV"/>      
+      <ParticleSystem	Particle="SovietV4RocketExplosionFlashSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireMushroomSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireSSV" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeSSV" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeMushroomSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeGroundSSV" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionLightSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosion_Fire02SSV" />
+	  
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "25" >
+      </TerrainScorch>
+
+      <!-- Water FX -->
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWake" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWaterMist" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>      
+
+      <Sound Value="SOV_V4MissileLauncher_MissileExplosion" />
+
+			<ForceFeedback Event="V4MissleExplosionRumble" />
+			
+		</NuggetList> 
+  </FXList>
+
+	<!-- 苏联v4发射车_Vet -->
+  <FXList id="FX_SOV_V4Explosion_Vet">
+    <NuggetList>
+      <ParticleSystem	Particle="SovietV4RocketExplosion_VetSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionShockwave_VetSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFlash_VetSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireMushroom_VetSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionFire_VetSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeMushroomSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeGroundSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionLight_VetSSV" />
+      <ParticleSystem	Particle="AlliedBombExplosionBits_VetSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosion_Fire02SSV" />
+	  
+      <TerrainScorch
+              Type		= "TERRAIN_MAPPED"
+              Radius		= "35" >
+      </TerrainScorch>
+	  
+      <!-- Water FX -->
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWake"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWaterMist"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+
+      <Sound Value="SOV_Dreadnought_MissileExplosion" />
+
+      <ForceFeedback Event="V4MissleExplosionRumble" />
+
+    </NuggetList>
+  </FXList>
+  
+	<!-- 苏联v4发射车_Vet 地形碰撞特效 -->
+  <FXList id="FX_SOV_V4Explosion_VetTerrain">
+    <NuggetList>
+      <ParticleSystem	Particle="SovietV4RocketExplosion_VetSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionShockwave_VetSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFlash_VetSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireMushroom_VetSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionFire_VetSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeMushroomSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeGroundSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionLight_VetSSV" />
+      <ParticleSystem	Particle="AlliedBombExplosionBits_VetSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosion_Fire02SSV" />
+	  
+			<ParticleSystem
+				Particle="GermanImpactLrgBeamsAirBig"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+      <TerrainScorch
+              Type		= "TERRAIN_MAPPED"
+              Radius		= "35" >
+      </TerrainScorch>
+	  
+      <!-- Water FX -->
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWake"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWaterMist"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+
+      <Sound Value="SOV_Dreadnought_MissileExplosion" />
+
+      <ForceFeedback Event="V4MissleExplosionRumble" />
+
+    </NuggetList>
+  </FXList>
+  
+	<!-- 苏联通用载具死亡烟雾 -->
+  <FXList id="FX_SOV_VehicleSmokeDie">
+    <NuggetList>
+		<Sound Value="RA3VehicleExplosionSmall" />
+      <ParticleSystem Particle="SovietDieRays">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="SovietDieFlash">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="SovietDieGlow">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="DieSmoke">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="DieSmoke02">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+		<ParticleSystem Particle="FX_BuildingScatterSmoke_DustSlave">
+			<Offset x="0.0" y="0.0" z="0.0"/>
+		</ParticleSystem>
+      <TerrainScorch
+              Type		= "TERRAIN_MAPPED"
+              Radius		= "25" >
+      </TerrainScorch>
+	  
+			<ViewShake 
+				Type = "SUBTLE" />
+    </NuggetList>
+  </FXList>
+  
+	<!-- 苏联通用海军死亡烟雾 -->
+  <FXList id="FX_SovietShipVehicleDieNew">
+    <NuggetList>
+		<Sound Value="RA3VehicleExplosionSmall" />
+      <ParticleSystem Particle="SovietDieRays">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="SovietDieFlash">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="SovietDieGlow">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="DieSmoke">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="DieSmoke02">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <TerrainScorch
+              Type		= "TERRAIN_MAPPED"
+              Radius		= "25" >
+      </TerrainScorch>
+    </NuggetList>
+  </FXList>
+  
+	<!-- 无畏舰死亡 -->
+  <FXList id="FX_SOV_DreadnoughtDieNew">
+    <NuggetList>
+		<Sound Value="RA3VehicleExplosionLargeWater" />
+      <ParticleSystem Particle="SovietDieRays">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="SovietDieFlash">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="SovietDieGlow">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="DieSmoke">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="DieSmoke02">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <TerrainScorch
+              Type		= "TERRAIN_MAPPED"
+              Radius		= "25" >
+      </TerrainScorch>
+    </NuggetList>
+  </FXList>
+  
+	  <!-- 阿库拉死亡 -->
+  <FXList id="FX_SOV_AkulaDieNew">
+    <NuggetList>
+		<Sound Value="RA3ExplosionMediumWater" />
+      <ParticleSystem Particle="SovietDieRays">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="SovietDieFlash">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="SovietDieGlow">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="DieSmoke">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="DieSmoke02">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <TerrainScorch
+              Type		= "TERRAIN_MAPPED"
+              Radius		= "25" >
+      </TerrainScorch>
+    </NuggetList>
+  </FXList>
+  
+	  <!-- 苏联中型车辆模具 -->
+  <FXList id="FX_SOV_MediumVehicleDieNew">
+    <NuggetList>
+		<Sound Value="RA3ExplosionMediumWater" />
+		<Sound Value="Event_TankExplosion_MS" />
+      <ParticleSystem Particle="SovietDieRays">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="SovietDieFlash">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="SovietDieGlow">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="DieSmoke">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="DieSmoke02">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="FX_ChieftanDie_Fire">
+        <Offset x="0.0" y="0.0" z="10.0"/>
+      </ParticleSystem>
+      <ParticleSystem Particle="FXFire05_Small">
+        <Offset x="0.0" y="0.0" z="20.0"/>
+      </ParticleSystem>
+		<ParticleSystem Particle="FX_BuildingScatterSmoke_DustSlave">
+			<Offset x="0.0" y="0.0" z="0.0"/>
+		</ParticleSystem>
+      <TerrainScorch
+              Type		= "TERRAIN_MAPPED"
+              Radius		= "25" >
+      </TerrainScorch>
+	  
+			<ViewShake 
+				Type = "SUBTLE" />
+    </NuggetList>
+  </FXList>
+  
+		<!-- 双刃直升机抛射体地面爆炸 -->
+	<FXList id="FX_SOV_Hind_MissleExplosionGroundNew">
+		<NuggetList>
+			<Sound Value="SOV_Hind_MissileExplosion" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Blast"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Debris"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_ExplAOE"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_FireAOE"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Flash"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Light"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_ShockwaveAOE"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Sparks"
+				OrientToObject="true"
+				Ricochet="true" />
+		<TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "8" >
+			<RandomRange Low="SCORCH_9"
+						 High="SCORCH_16" />
+		</TerrainScorch>
+    </NuggetList>
+  </FXList>
+  
+		<!-- 双刃直升机抛射体爆炸 -->
+	<FXList id="FX_SOV_Hind_MissleExplosionNew">
+		<NuggetList>
+			<Sound Value="SOV_Hind_MissileExplosion" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Blast"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Debris"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_ExplAOE"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_FireAOE"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Flash"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Light"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_ShockwaveAOE"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Sparks"
+				OrientToObject="true"
+				Ricochet="true" />
+				
+			<ParticleSystem
+				Particle="Soviet_V4_Hit_WaterBits"
+				OnlyIfOnWater ="true"/>
+    </NuggetList>
+  </FXList>
+  
+		<!-- 无畏战舰v4 -->
+	<FXList id="FX_DreadnoughtV4ExplosionNEW">
+		<NuggetList>
+      <ParticleSystem	Particle="SovietV4RocketExplosionSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionShockwaveSSV"/>      
+      <ParticleSystem	Particle="SovietV4RocketExplosionFlashSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireMushroomSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireSSV" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeSSV" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeMushroomSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeGroundSSV" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionLightSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosion_Fire02SSV" />
+	  
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "25" >
+      </TerrainScorch>
+
+      <!-- Water FX -->
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWake" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWaterMist" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>      
+
+      <Sound Value="SOV_Dreadnought_MissileExplosion" />
+
+			<ForceFeedback Event="V4MissleExplosionRumble" />
+			
+		</NuggetList> 
+  </FXList>
+
+		<!-- 无畏战舰v4 地形碰撞特效 -->
+	<FXList id="FX_DreadnoughtV4Explosion_Terrain">
+		<NuggetList>
+      <ParticleSystem	Particle="SovietV4RocketExplosionSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionShockwaveSSV"/>      
+      <ParticleSystem	Particle="SovietV4RocketExplosionFlashSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireMushroomSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireSSV" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeSSV" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeMushroomSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeGroundSSV" />      
+      <ParticleSystem	Particle="SovietV4RocketExplosionLightSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosion_Fire02SSV" />
+	  
+			<ParticleSystem
+				Particle="GermanImpactLrgBeamsAirBig"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "25" >
+      </TerrainScorch>
+
+      <!-- Water FX -->
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWake" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem	
+        Particle="SovietV4RocketExplosionWaterMist" 
+        OnlyIfOnWater ="true">
+      </ParticleSystem>      
+
+      <Sound Value="SOV_Dreadnought_MissileExplosion" />
+
+			<ForceFeedback Event="V4MissleExplosionRumble" />
+			
+		</NuggetList> 
+  </FXList>
+
+		<!-- 无畏战舰v4_Vet -->
+  <FXList id="FX_DreadnoughtV4Explosion_VetNEW">
+    <NuggetList>
+      <ParticleSystem	Particle="SovietV4RocketExplosion_VetSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionShockwave_VetSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFlash_VetSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireMushroom_VetSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionFire_VetSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeMushroomSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeGroundSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionLight_VetSSV" />
+      <ParticleSystem	Particle="AlliedBombExplosionBits_VetSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosion_Fire02SSV" />
+	  
+      <TerrainScorch
+              Type		= "TERRAIN_MAPPED"
+              Radius		= "35" >
+      </TerrainScorch>
+	  
+      <!-- Water FX -->
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWake"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWaterMist"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+
+      <Sound Value="SOV_Dreadnought_MissileExplosion" />
+
+      <ForceFeedback Event="V4MissleExplosionRumble" />
+
+    </NuggetList>
+  </FXList>
+  
+		<!-- 无畏战舰v4_Vet 地形碰撞特效 -->
+  <FXList id="FX_DreadnoughtV4Explosion_VetTerrain">
+    <NuggetList>
+      <ParticleSystem	Particle="SovietV4RocketExplosion_VetSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionShockwave_VetSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFlash_VetSSV"/>
+      <ParticleSystem	Particle="SovietV4RocketExplosionFireMushroom_VetSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionFire_VetSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeMushroomSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionSmokeGroundSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosionLight_VetSSV" />
+      <ParticleSystem	Particle="AlliedBombExplosionBits_VetSSV" />
+      <ParticleSystem	Particle="SovietV4RocketExplosion_Fire02SSV" />
+	  
+			<ParticleSystem
+				Particle="GermanImpactLrgBeamsAirBig"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+      <TerrainScorch
+              Type		= "TERRAIN_MAPPED"
+              Radius		= "35" >
+      </TerrainScorch>
+	  
+      <!-- Water FX -->
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWake"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWaterMist"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+
+      <Sound Value="SOV_Dreadnought_MissileExplosion" />
+
+      <ForceFeedback Event="V4MissleExplosionRumble" />
+
+    </NuggetList>
+  </FXList>
+  
+  <!-- 苏联导弹命中特效 -->
+  <FXList id="FXSovietMissileProjectileHit">
+    <NuggetList>
+      <ParticleSystem
+				Particle="FXSovietMissileProjectileHit_Fire05" />
+      <ParticleSystem
+				Particle="FXSovietMissileProjectileHit_Ring01" />
+      <ParticleSystem
+				Particle="FXSovietMissileProjectileHit_Fire02" />
+      <ParticleSystem
+				Particle="FXSovietMissileProjectileHit_Embers" />
+      <ParticleSystem
+				Particle="FXSovietMissileProjectileHit_Debris"
+				OnlyIfOnLand ="true" />
+				
+      <!-- Water FX -->
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWake"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWaterMist"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <Sound Value="SOV_Dreadnought_MissileExplosion" />
+
+      <ForceFeedback Event="V4MissleExplosionRumble" />
+	  
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "15" >
+        <RandomRange Low="SCORCH_9"
+					High="SCORCH_16" />
+      </TerrainScorch>
+	  
+    </NuggetList>
+  </FXList>
+</AssetDeclaration>

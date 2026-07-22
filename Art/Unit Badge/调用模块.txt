@@ -1,0 +1,18 @@
+将一下代码放到Draws代码段，Texture的值对应的是图片的ID
+			<ScriptedModelDraw
+				id="ModuleTag_RepairDecal"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model Name="FXInvisBone" />
+					<ShadowInfo
+						Type="ADDITIVE_DECAL"
+						SizeX="30"
+						SizeY="30"
+						OverrideLODVisibility="true"
+						MaxHeight="1200"
+						UseHouseColor="true"
+						IsRotatingWithObject="false"
+						Texture="JapanKenjiMecha"/>
+				</ModelConditionState>
+			</ScriptedModelDraw>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Tags></Tags>
+	<Includes>
+    <Include
+		type="all"
+		source="ART:SUBomberAircraft_COL.w3x" />
+    <Include
+		type="instance"
+		source="DATA:BaseObjects/BaseCollapsingObject.xml" />
+	</Includes>
+	<GameObject
+		id="SovietBomberAircraft_Collapse"
+		inheritFrom="BaseCollapsingObject" 
+		EditorName="SovietBomberAircraft_Collapse">
+		<Draws>
+			<DynamicsDraw 
+			id="ModuleTag_Draw" 
+			Collision="NONINTERCOLLIDING"
+			FlingPerturbation=".1"
+			Explodiness="1" >
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="SovietBomberAircraft_COL" />
+					<Texture
+						Original="SUBomberAircraft"
+						New="SUBomberAircraft_D" />
+					<ParticleSysBone
+						BoneName="BONE_D_08"
+						FXParticleSystemTemplate="KirovDestructionMainExplosion"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="BONE_D_08"
+						FXParticleSystemTemplate="KirovDestructionMainExplosionLight"
+						FollowBone="true" />
+				</ModelConditionState>
+
+				<BoneVolumes>
+				
+<BoneVolume BoneName="BONE_D_08" Mass="96390" Spinniness="0.1" ContactTag="DEBRIS" Bounciness="2" >
+	<Box HalfSizeX="53.2046" HalfSizeY="14.0883" HalfSizeZ="12.7008" >
+		<Translation x="0.670933" y="-0.169209" z="0.0" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+
+
+			</BoneVolumes>
+			<Lifetime
+				Delay="5s"
+				FadeTime="4s" />
+		</DynamicsDraw>
+	</Draws>
+	
+	<Behaviors>
+		<LifetimeUpdate
+			id="ModuleTag_LifeTime"
+			MinLifetime="10s"
+			MaxLifetime="14s" />	
+		<SlowDeath
+			id="ModuleTag_Death"
+			SinkDelay="1s"
+			SinkRate="1.5"
+			DestructionDelay="8s">
+			<DieMuxData
+				DeathTypes="ALL" />
+		</SlowDeath>
+	</Behaviors>
+	
+</GameObject>
+</AssetDeclaration>

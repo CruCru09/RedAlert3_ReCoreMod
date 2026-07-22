@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!-- 无畏战列舰：航行 -->
+	<LocomotorTemplate
+		id="SovietAntiStructureShipWaterLocomotor"
+		Surfaces="DEEP_WATER"
+		TurnTimeSeconds="4.0s"
+		TurnTimeDamagedSeconds="4.0s"
+		AccelerationSeconds="2.2s"
+		BrakingSeconds="0.01s"
+		MaxSpeedDamaged="75%"
+		SlowTurnRadius="0.0"
+		FastTurnRadius="20.0"
+		MinTurnSpeed="0%"
+		TurnPivotOffset="0.0"
+		PreferredHeight="+5"
+		BehaviorZ="SEA_LEVEL"
+		Appearance="SHIP"
+		ActiveModelConditions="OVER_WATER"
+		ActiveObjectStatus="WATER_LOCOMOTOR_ACTIVE OVER_WATER"
+		ClampOrientationToPathTangent="true"
+		ReorientIfTurnTooSharp="true"
+		TurnThresholdHS="90d"
+		ForwardAccelerationPitchFactor="0.0"
+		LateralAccelerationRollFactor="0.0"
+		ElevatorCorrectionDegree="0.04"
+		ElevatorCorrectionRate="0.01"
+		AeleronCorrectionDegree="0.04"
+		AeleronCorrectionRate="0.04"
+	/>
+		
+		<!-- 无畏战列舰：离厂入海 -->
+	<LocomotorTemplate
+		id="SovietAntiStructureShipWaterLocomotor_LeavingFactory"
+		inheritFrom="SovietAntiStructureShipWaterLocomotor"
+		Surfaces="WATER DEEP_WATER"
+	/>
+</AssetDeclaration>

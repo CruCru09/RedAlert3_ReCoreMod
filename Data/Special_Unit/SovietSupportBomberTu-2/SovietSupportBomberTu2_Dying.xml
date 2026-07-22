@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xai="uri:ea.com:eala:asset:instance">
+	<Tags></Tags>
+	<Includes>
+		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" /> 
+		
+		<Include
+			type="all"
+			source="ART:SUSupportBomber.w3x" />
+<!--
+		<Include
+			type="all"
+			source="ART:SUSupportBomber_D.xml" />
+-->							
+	</Includes>
+	<GameObject
+		id="SovietSupportBomberTu2_Dying"
+		EditorName="SovietSupportBomberTu2_Dying"
+		Description="Desc:SovietSupportBomberTu2_Dying"
+		KindOf="PROJECTILE INERT NO_COLLIDE HIDE_IF_FOGGED">
+		<Draws>
+			<ScriptedModelDraw
+				id="ModuleTag_ScriptedModelDraw"
+				OkToChangeModelColor="true" >
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="SUSupportBomberTu2_SKN" />
+<!--						
+					<Texture
+						Original="SUSupportBomber"
+						New="SUSupportBomber_D" />
+-->							
+					<ParticleSysBone
+						BoneName="FX_Damage01"
+						FXParticleSystemTemplate="KirovDestructionMainExplosion"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="FX_Damage01"
+						FXParticleSystemTemplate="KirovDestructionMainFire01"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="FX_Damage01"
+						FXParticleSystemTemplate="KirovDestructionMainFireLight"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="FX_Damage01"
+						FXParticleSystemTemplate="KirovDestructionMainSmoke01"
+						FollowBone="true" />
+						
+					<ParticleSysBone
+						BoneName="FX_Damage02"
+						FXParticleSystemTemplate="KirovDestructionMainExplosion"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="FX_Damage02"
+						FXParticleSystemTemplate="KirovDestructionMainFire01"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="FX_Damage02"
+						FXParticleSystemTemplate="KirovDestructionMainFireLight"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="FX_Damage02"
+						FXParticleSystemTemplate="KirovDestructionMainSmoke01"
+						FollowBone="true" />
+						
+					<ParticleSysBone
+						BoneName="FX_Damage03"
+						FXParticleSystemTemplate="KirovDestructionMainExplosion"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="FX_Damage03"
+						FXParticleSystemTemplate="KirovDestructionMainFire01"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="FX_Damage03"
+						FXParticleSystemTemplate="KirovDestructionMainFireLight"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="FX_Damage03"
+						FXParticleSystemTemplate="KirovDestructionMainSmoke01"
+						FollowBone="true" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+		</Draws>
+		<Behaviors>
+			<Physics
+				id="ModuleTag_Physics"
+				TumbleRandomly="true"
+				MaxXRotationVelocity="50"
+				MaxYRotationVelocity="50"
+				MaxZRotationVelocity="0"
+				KillWhenRestingOnGround="true"/>
+				
+			<FXListBehavior
+				id="ModuleTag_FXList">
+				<DieMuxData
+					DeathTypes="ALL" />
+				<Event
+					Index="onDeath"
+					FX="FX_SOV_KirovCrash" />
+			</FXListBehavior>
+			
+			<CreateObjectDie
+				id="ModuleTag_CreateObjectDie"
+				CreationList="SovietSupportBomberTu2_Collapse_OCL">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</CreateObjectDie>
+			
+			<FireWeaponWhenDead
+				id="ModuleTag_SovietSupportBomberTu2DeathWeapon"
+				DeathWeapon="SovietSupportBomberTu2DeathWeapon"
+				InitiallyActive="true">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</FireWeaponWhenDead>
+			
+			<DestroyDie
+				id="ModuleTag_Die">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</DestroyDie>		
+		</Behaviors>
+		<Body>
+			<ActiveBody
+				id="ModuleTag_ActiveBody"
+				MaxHealth="100" />
+		</Body>
+		<VisionInfo
+			VisionRange="1000"
+			ShroudClearingRange="300" />		
+	</GameObject>
+</AssetDeclaration>

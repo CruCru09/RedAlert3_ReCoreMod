@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="ScatterableWeapon">
+		<ScatterRadiusVsType
+			Radius="70.0"
+			RequiredModelConditions="SHRINK_EFFECT">
+			<Filter
+				Rule="ANY"
+				Include="INFANTRY AIRCRAFT VEHICLE HUGE_VEHICLE" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+	
+		<!-- 直升机-VX 反潜光子导弹 -->
+	<WeaponTemplate
+		id="JapanAntiAirVehicleTech1_AirMissileSubmarineLauncher"
+		inheritFrom="ScatterableWeapon"
+		AttackRange="130.0"
+		WeaponSpeed="200"
+		FireSound="JAP_ChopperVX_MissileFire"
+		FireFX="FX_Japan_ChopperVX_Fire"
+		FireVeteranFX="FX_Japan_ChopperVX_FireVet"
+		AcceptableAimDelta="20d"
+		PreAttackType="PER_SHOT"
+		ReAcquireDetailType="PRE_FIRE"
+		ClipSize="5"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_SUBMERGED"
+		FinishAttackOnceStarted="true"
+		CanFireWhileMoving="true">
+		<FiringDuration
+			MinSeconds="0.2s"
+			MaxSeconds="0.2s" />
+		<ClipReloadTime
+			MinSeconds=".5s"
+			MaxSeconds=".5s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="JapanAntiAirVehicleTech1AirMissileSubmarineProjectile"
+				WarheadTemplate="JapanAntiAirVehicleTech1_AirMissileSubmarineLauncherWarhead">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="JapanAntiAirVehicleTech1AirMissileSubmarineProjectile_Veteran"/>
+			</ProjectileNugget>
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="1.0s"/>
+			<InformTargetNugget
+					 MaxTimeToImpactFudgeFactor="1.6" />
+		</Nuggets>
+		<ScatterRadiusVsType
+			Radius="25.0">
+			<Filter
+				Rule="NONE"
+				Include="INFANTRY" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+
+		<!-- 直升机-VX 反潜光子导弹 弹头 -->
+	<WeaponTemplate
+		id="JapanAntiAirVehicleTech1_AirMissileSubmarineLauncherWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_SUBMERGED" >
+		<Nuggets>
+			<DamageNugget
+				Damage="25.0"
+				Radius="20.0"
+				DamageType="ROCKET"
+				DamageFXType="JAPAN_MISSILE"
+				DeathType="EXPLODED">
+				<DamageScalarDetails Scalar= "25%">
+					<Filter
+					Rule="NONE">
+						<IncludeThing>AlliedMiner</IncludeThing>
+						<IncludeThing>SovietMiner</IncludeThing>
+						<IncludeThing>JapanMiner</IncludeThing>
+						<IncludeThing>AlliedRefinery</IncludeThing>
+						<IncludeThing>SovietRefinery</IncludeThing>
+						<IncludeThing>JapanRefinery</IncludeThing>
+					</Filter>		
+					</DamageScalarDetails>
+			</DamageNugget>
+     	<SuppressionNugget
+				Radius="20.0"
+				Suppression="2"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 直升机-VX 反潜光子导弹 Advanced Missile Packs Upgraded Weapon 协议升级 -->
+	<WeaponTemplate
+		id="JapanAntiAirVehicleTech1_AirMissileSubmarineLauncher_JapanAdvancedMissilePacks"
+		inheritFrom="JapanAntiAirVehicleTech1_AirMissileSubmarineLauncher"
+		ClipSize="6">
+		<ClipReloadTime
+			MinSeconds=".25s"
+			MaxSeconds=".25s" />
+	</WeaponTemplate>
+	
+		<!-- 直升机-VX 防空光子导弹 -->
+	<WeaponTemplate
+		id="JapanAntiAirVehicleTech1_LandMissileLauncher"
+		inheritFrom="ScatterableWeapon"
+		AttackRange="300.0"
+		WeaponSpeed="300"
+		FireSound="JAP_ChopperVX_MissileFire"
+		FireFX="FX_Japan_ChopperVX_Fire2"
+		FireVeteranFX="FX_Japan_ChopperVX_Fire2Vet"
+		AcceptableAimDelta="20d"
+		PreAttackType="PER_SHOT"
+		ReAcquireDetailType="PRE_FIRE"
+		ClipSize="3"
+		VirtualDamage="SHARE"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY"
+		CanFireWhileMoving="true">
+		<FiringDuration
+			MinSeconds="0.2s"
+			MaxSeconds="0.2s" />
+		<ClipReloadTime
+			MinSeconds=".5s"
+			MaxSeconds=".5s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="JapanAntiAirVehicleTech1AirMissileProjectile"
+				WarheadTemplate="JapanAntiAirVehicleTech1_LandMissileLauncherWarhead">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="JapanAntiAirVehicleTech1AirMissileProjectile_Veteran"/>
+			</ProjectileNugget>
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="1.0s"/>
+			<InformTargetNugget
+					 MaxTimeToImpactFudgeFactor="1.6" />
+		</Nuggets>
+	</WeaponTemplate>
+
+		<!-- 直升机-VX 防空光子导弹 弹头 -->
+	<WeaponTemplate
+		id="JapanAntiAirVehicleTech1_LandMissileLauncherWarhead"
+		ProjectileCollidesWith="ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ENEMIES NEUTRALS"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY" >
+		<Nuggets>
+			<DamageNugget
+				Damage="25"
+				Radius="20.0"
+				DamageType="ROCKET"
+				DamageFXType="JAPAN_MISSILE"
+				DeathType="EXPLODED"/>
+     	<SuppressionNugget
+				Radius="20.0"
+				Suppression="2"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- JapanAntiAirShipWeapon Advanced Missile Packs Upgraded Weapon -->
+	<WeaponTemplate
+		id="JapanAntiAirVehicleTech1_LandMissileLauncher_JapanAdvancedMissilePacks"
+		inheritFrom="JapanAntiAirVehicleTech1_LandMissileLauncher"
+		ClipSize="6">
+		<ClipReloadTime
+			MinSeconds=".5s"
+			MaxSeconds=".5s" />
+	</WeaponTemplate>
+</AssetDeclaration>

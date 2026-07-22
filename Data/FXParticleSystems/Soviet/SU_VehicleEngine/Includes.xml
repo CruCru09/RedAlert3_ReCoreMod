@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+			<!-- 主要模仿坦克世界烟雾特效 -->
+	
+		<Include type="all" source="SU_EngineTurbine.xml" />
+		
+		<Include type="all" source="SU_VehicleSmoke01.xml" />
+		<Include type="all" source="SU_VehicleSmoke01_Move.xml" />
+	</Includes>
+</AssetDeclaration>

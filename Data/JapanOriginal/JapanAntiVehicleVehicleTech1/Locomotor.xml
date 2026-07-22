@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!-- 海啸：水中 -->
+	<LocomotorTemplate
+		id="JapanAntiVehicleVehicleTech1_WaterLocomotor"
+		Surfaces="WATER DEEP_WATER"
+		TurnTimeSeconds="2.0s"
+		TurnTimeDamagedSeconds="4.0s"
+		MaxSpeedDamaged="75%"
+		AccelerationSeconds="0.5s"
+		BrakingSeconds="0.5s"
+		SlowTurnRadius="10.0"
+		FastTurnRadius="20.0"
+		PreferredHeight="-4"
+		BehaviorZ="SEA_LEVEL"
+		Appearance="FOUR_WHEELS"
+		HasSuspension="true"
+		UseTerrainSmoothing="true"
+		ActiveModelConditions="OVER_WATER"
+		ActiveObjectStatus="WATER_LOCOMOTOR_ACTIVE OVER_WATER"
+		AccelPitchLimit="2d"
+		PitchStiffness="0.2"
+		RollStiffness="0.2"
+		PitchDamping="0.2"
+		RollDamping="0.2"
+		ForwardAccelerationPitchFactor="0.01"
+		LateralAccelerationRollFactor="-0.01"
+		ElevatorCorrectionDegree="0.06"
+		ElevatorCorrectionRate="0.06"
+		AeleronCorrectionDegree="0.1"
+		AeleronCorrectionRate="0.07"
+		ClampOrientationToPathTangent="true"
+		ReorientIfTurnTooSharp="false"
+	/>
+</AssetDeclaration>

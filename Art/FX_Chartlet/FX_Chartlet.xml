@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<Include type="all" source="FX_Debris01.xml" />
+		<Include type="all" source="FXDirtClumps.xml" />
+		<Include type="all" source="FXSparkGDI.xml" />
+		<Include type="all" source="FXFire05.xml" />
+		<Include type="all" source="FXFire06.xml" />
+		<Include type="all" source="FXFire07.xml" />
+		<Include type="all" source="FXFractal01NRM.xml" />
+		<Include type="all" source="FXBulletHole.xml" />
+		<Include type="all" source="FXNRMStreaksA.xml" />
+		<Include type="all" source="EXHellMis_NRM.xml" />
+		<Include type="all" source="EXHellMis_SPM.xml" />
+		<Include type="all" source="FXJapanMIRVTracer.xml" />
+		<Include type="all" source="FX_BuleObeliskFlare.xml" />
+		<Include type="all" source="FX_RedObeliskFlare.xml" />
+		
+		<!-- CNC4 -->
+		<Include type="all" source="FXArtilleryBlast_4x4.xml" />
+		<Include type="all" source="FXArtilleryBlast02_6x6.xml" />
+		<Include type="all" source="FXBlast02.xml" />
+		<Include type="all" source="FXBlast01.xml" />
+		<Include type="all" source="FXEmbersLight.xml" />
+		<Include type="all" source="FXLenzFlare01.xml" />
+		<Include type="all" source="FXLenzFlare04.xml" />
+		<Include type="all" source="FXCloud4x.xml" />
+		
+		<Include type="all" source="FXFlakExplosionGDI_5x5.xml" />
+		<Include type="all" source="FXEmbersLight_Blue.xml" />
+		<Include type="all" source="FXSmoke4x.xml" />
+		<Include type="all" source="FXRock01.xml" />
+		
+		<Include type="all" source="FXFireBlast_5x5.xml" />
+		
+		<Include type="all" source="FXAlienBlood.xml" />
+		
+		<Include type="all" source="FXFlakExplosion_5x5.xml" />
+		<Include type="all" source="FXSphereNRM.xml" />
+		<Include type="all" source="FXFlames_4x4.xml" />
+		
+		<Include type="all" source="FXSmokeBallA.xml" />
+		<Include type="all" source="FXSmokeBallC.xml" />
+		<Include type="all" source="FX_Debris01.xml" />
+		
+		<Include type="all" source="FXNukeMarkA.xml" />
+		<Include type="all" source="FXCloud4xNRM.xml" />
+		<Include type="all" source="FXRocks.xml" />
+		
+		<Include type="all" source="FXRailgunThread.xml" />
+		<Include type="all" source="FXRocks.xml" />
+		
+		<Include type="all" source="FXBloomAdd.xml" />
+		<Include type="all" source="FXRocks.xml" />
+		
+		<Include type="all" source="FXDebris02.xml" />
+		<Include type="all" source="FXLightning01_5x5.xml" />
+		<Include type="all" source="FXBloomAdd.xml" />
+		<Include type="all" source="FXRocks.xml" />
+		<Include type="all" source="FXBloomAdd.xml" />
+		<Include type="all" source="FXRocks.xml" />
+		
+		<Include type="all" source="FXFireScroll2.xml" />
+		
+		<Include type="all" source="FXFireballA_BW_6x6.xml" />
+		<Include type="all" source="FXExplosionBallD.xml" />
+		
+		<Include type="all" source="FXCracksAlpha.xml" />
+		
+		<Include type="all" source="FXDirtClumps.xml" />
+		
+		<Include type="all" source="FXSparks.xml" />
+		<Include type="all" source="FXSparks01.xml" />
+		
+		<Include type="all" source="FXGDICannonFlash.xml" />
+		
+		<Include type="all" source="FXSonicProjectile.xml" />
+		
+		<Include type="all" source="FXFlamesOrange_6x6.xml" />
+		
+		<Include type="all" source="railshotdots.xml" />
+		
+		<Include type="all" source="FXFireball4x4.xml" />
+		
+		<Include type="all" source="FXNRMStar.xml" />
+		
+		<Include type="all" source="FXCloudCR01.xml" />
+		
+		<Include type="all" source="FXEmpXP.xml" />
+		<Include type="all" source="FXEmpBeam.xml" />
+		
+		<Include type="all" source="FXCell_03.xml" />
+		<Include type="all" source="FXLightStreaks.xml" />
+		<Include type="all" source="FXShieldDiffuse.xml" />
+		
+		<Include type="all" source="FXGlass.xml" />
+		<Include type="all" source="FXNRMStreaksA.xml" />
+		<Include type="all" source="FXNukeRing02.xml" />
+		
+		<Include type="all" source="EXNukeFX.xml" />
+		<Include type="all" source="EXNukeDecal.xml" />
+		
+		<Include type="all" source="FXObeliskFlare.xml" />
+	</Includes>
+</AssetDeclaration>

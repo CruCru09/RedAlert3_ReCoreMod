@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include type="all" source="ART:Units/Ursa Major/NPRADIATIONLARGEBEAR_DIEA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/NPRADIATIONLARGEBEAR_SKL.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/NPRADIATIONLARGEBEAR_SKN.THEBEARBLOB.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/NPRADIATIONLARGEBEAR_SKN.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/NPRADIATIONLARGEBEAR_WDIEA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_ABTA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_AIDA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_ATKA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_BATA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_BIDA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_BIFA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_BIFB.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_BIFC.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_CDTA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_CDTB.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_CWRA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_DTPA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_ELEC_DIEA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_ELEC_SKL.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_ELEC_SKN.BEAR_SKELETON.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_ELEC_SKN.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_ELEC_WDIEA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_FLYA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_GTPA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_LNDA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_MCNA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_MCNB.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_MCNC.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_MCND.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_RORA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_RUNA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_RUNDA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_SKL.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_SKN.OBBOX01.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_SKN.SOVIETSCOUTINFANTRY.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_SKN.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_SWMA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_SWMB.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_SWMC.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_WAIDA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_WATKA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_WCWRA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_WDIA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_WLNDA.w3x" />
+		<Include type="all" source="ART:Units/Ursa Major/SULARGESCOUTINFANTRY_WRORA.w3x" />
+	</Includes>
+</AssetDeclaration>

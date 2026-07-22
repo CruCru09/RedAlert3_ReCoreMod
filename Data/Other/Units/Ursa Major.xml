@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include type="all" source="Ursa Major/AudioEvent.xml" />
+		<Include type="all" source="Ursa Major/AudioFile.xml" />
+		<Include type="all" source="Ursa Major/ExperienceLevelTemplate.xml" />
+		<Include type="all" source="Ursa Major/FXList.xml" />
+		<Include type="all" source="Ursa Major/FXParticleSystemTemplate.xml" />
+		<Include type="all" source="Ursa Major/GameObject.xml" />
+		<Include type="all" source="Ursa Major/Locomotor.xml" />
+		<Include type="all" source="Ursa Major/LogicCommand.xml" />
+		<Include type="all" source="Ursa Major/LogicCommandSet.xml" />
+		<Include type="all" source="Ursa Major/Multisound.xml" />
+		<Include type="all" source="Ursa Major/ObjectCreationList.xml" />
+		<Include type="all" source="Ursa Major/W3X.xml" />
+		<Include type="all" source="Ursa Major/WeaponTemplate.xml" />
+	</Includes>
+</AssetDeclaration>

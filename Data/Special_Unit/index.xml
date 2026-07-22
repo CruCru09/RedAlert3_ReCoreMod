@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 特殊单位全局贴图 -->
+		<Include type="all" source="Texture.xml" />
+		
+		<!-- DBV 152 -->
+		<Include type="all" source="Allied DBV-152/Includes.xml" />
+		
+		<!-- 阿波罗战斗机 X型 -->
+		<Include type="all" source="AlliedMultiRoleFighterAircraft/Includes.xml" />
+	</Includes>
+</AssetDeclaration>

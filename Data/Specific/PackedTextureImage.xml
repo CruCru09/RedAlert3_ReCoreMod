@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+		<!-- 游戏设置旗帜 帝国 -->
+	<PackedTextureImage id="GameSetup_flag_Japan" Texture="ShellPackedImages_GameSetup" Rotated="false">
+		<Dimensions x="32" y="16"/>
+		<Coords x="1" y="36"/>
+		<TextureDimensions x="128" y="64"/>
+	</PackedTextureImage>
+	
+	<PackedTextureImage id="Scenario_Japan" Texture="ShellPackedImages_GameSetup" Rotated="false">
+		<Dimensions x="106" y="106"/>
+		<Coords x="1" y="109"/>
+		<TextureDimensions x="128" y="64"/>
+	</PackedTextureImage>
+	
+		<!-- 游戏设置旗帜 天穹阵线 -->
+	<PackedTextureImage id="GameSetup_flag_Aether" Texture="GameSetup_flag_Aether" Rotated="false">
+		<Dimensions x="196" y="100"/>
+		<Coords x="0" y="0"/>
+		<TextureDimensions x="196" y="100"/>
+	</PackedTextureImage>
+	
+	<PackedTextureImage id="Scenario_Aether" Texture="GameSetup_flag_Aether" Rotated="false">
+		<Dimensions x="196" y="100"/>
+		<Coords x="0" y="0"/>
+		<TextureDimensions x="196" y="100"/>
+	</PackedTextureImage>
+</AssetDeclaration>

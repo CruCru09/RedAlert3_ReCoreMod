@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 前哨基地 GameObject -->
+		<Include type="all" source="SovietOutPost.xml" />
+		
+		<!-- 维修蜂 -->
+		<Include type="all" source="SovietOutPostRepairDrone.xml" />
+	</Includes>
+</AssetDeclaration>

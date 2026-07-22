@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<Include
+			type="all"
+			source="DATA:GlobalData/GlobalDefines.xml" />
+	</Includes>
+	<AttributeModifier
+		id="AttributeModifer_JapanNavalPower_JapanAntiStructureShip"
+		Category="NONE"
+		ObjectStatusToSet="WEAPON_UPGRADED_01"
+		StartFX="FX_JAP_FortifyFleetUpgrade">
+		<Modifier Type="ARMOR" Value="75%"/>
+		<Modifier Type="SPEED" Value="125%"/>
+		<Modifier Type="SHROUD_CLEARING" Value="125%"/>
+	</AttributeModifier>
+</AssetDeclaration>

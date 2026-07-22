@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!-- 剃刀巡洋舰：航行 -->
+	<LocomotorTemplate
+		id="JapanAntiVehicleShipWaterLocomotor"
+		Surfaces="DEEP_WATER"
+		TurnTimeSeconds="2.0s"
+		TurnTimeDamagedSeconds="2.0s"
+		AccelerationSeconds="1.4s"
+		BrakingSeconds="0.08s"
+		MaxSpeedDamaged="75%"
+		SlowTurnRadius="20.0"
+		FastTurnRadius="30.0"
+		MinTurnSpeed="0%"
+		TurnPivotOffset="0"
+		PreferredHeight="0"
+		BehaviorZ="SEA_LEVEL"
+		Appearance="SHIP"
+		ActiveModelConditions="OVER_WATER"
+		ActiveObjectStatus="WATER_LOCOMOTOR_ACTIVE OVER_WATER"
+		ClampOrientationToPathTangent="true"
+		ReorientIfTurnTooSharp="true"
+		AccelPitchLimit="2d"
+		PitchStiffness="0.1"
+		PitchDamping="0.5"
+		RollStiffness="0.2"
+		RollDamping="0.2"
+		ForwardAccelerationPitchFactor="0.02"
+		LateralAccelerationRollFactor="-0.05"			
+		ElevatorCorrectionDegree="0.02"
+		ElevatorCorrectionRate="0.04"
+		AeleronCorrectionDegree="0.05"
+		AeleronCorrectionRate="0.06"	
+	/>
+	
+		<!-- 剃刀巡洋舰：离厂入海 -->
+	<LocomotorTemplate
+		id="JapanAntiVehicleShipWaterLocomotor_LeavingFactory"
+		inheritFrom="JapanAntiVehicleShipWaterLocomotor"
+		Surfaces="WATER DEEP_WATER"
+	/>
+</AssetDeclaration>

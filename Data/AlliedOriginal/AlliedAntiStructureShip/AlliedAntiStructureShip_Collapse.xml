@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
+	<Tags></Tags>
+	<Includes>
+    <Include type="all" source="ART:AUAntiStructureShip_COL.w3x" />
+    <Include type="all" source="ART:AUAntiStructureShip_D.xml" />
+    <Include type="instance" source="DATA:BaseObjects/BaseCollapsingObject.xml" />
+	</Includes>
+  <GameObject
+		id="AlliedAntiStructureShip_Collapse"
+		inheritFrom="BaseCollapsingObject" 
+		EditorName="AlliedAntiStructureShip_Collapse">
+		<Draws>
+			<DynamicsDraw 
+				id="ModuleTag_Draw" 
+				Collision="NONINTERCOLLIDING"
+				FlingPerturbation="20"
+				Explodiness="6" >
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="AlliedAntiStructureShip_COL" />
+					<Texture
+						Original="AUAntiStructureShip"
+						New="AUAntiStructureShip_D" />
+
+				<xi:include
+					href="DATA:Includes/VehicleCollapseParticles/AlliedVehicleCollapseParticles.xml"
+					xpointer="xmlns(n=uri:ea.com:eala:asset) xpointer(/n:AlliedVehicleCollapseParticles/child::*)" />
+					          
+					<!-- Main Hull -->
+					<ParticleSysBone
+						BoneName="BONE_D_01"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterFlash"
+						FollowBone="true"
+						OnlyIfOnWater="true"/>
+					<ParticleSysBone
+						BoneName="BONE_D_01"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterFlashLight"
+						FollowBone="true" 
+						OnlyIfOnWater="true"/>          
+					<ParticleSysBone
+						BoneName="BONE_D_01"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterBubbles"
+						FollowBone="true"
+						OnlyIfOnWater="true"/>
+				</ModelConditionState>
+
+	<BoneVolumes>
+
+					<!-- LinearDrag added to null bone below -->
+
+
+<BoneVolume BoneName="BONE_D_01" Mass="429661" Spinniness="0" ContactTag="DEBRIS" LinearDrag="0.35" >
+	<Box HalfSizeX="78.1337" HalfSizeY="24.1424" HalfSizeZ="22.4963" >
+		<Translation x="-5.18414" y="0.344754" z="0.0" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_02" Mass="1168" Spinniness="3.0" ContactTag="DEBRIS" LinearDrag="0.35" >
+	<Box HalfSizeX="4.09907" HalfSizeY="7.11956" HalfSizeZ="3.95558" >
+		<Translation x="-30.2921" y="-24.6708" z="39.0049" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_03" Mass="76" Spinniness="3.0" ContactTag="DEBRIS" LinearDrag="0.35" >
+	<Box HalfSizeX="1.06611" HalfSizeY="1.5" HalfSizeZ="4.71068" >
+		<Translation x="-32.8337" y="-24.0768" z="33.7438" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_04" Mass="747" Spinniness="3.0" ContactTag="DEBRIS" LinearDrag="0.35" >
+	<Box HalfSizeX="4.75" HalfSizeY="5.05" HalfSizeZ="3.07673" >
+		<Translation x="-63.6347" y="-24.4192" z="28.8184" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_05" Mass="240" Spinniness="3.0" ContactTag="DEBRIS" LinearDrag="0.35" >
+	<Box HalfSizeX="4.75" HalfSizeY="3.48172" HalfSizeZ="1.43339" >
+		<Translation x="-63.5341" y="-23.5972" z="24.8312" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_06" Mass="1230" Spinniness="3.0" ContactTag="DEBRIS" LinearDrag="0.35" >
+	<Box HalfSizeX="8.22586" HalfSizeY="6.75913" HalfSizeZ="2.18618" >
+		<Translation x="-53.46" y="-24.2086" z="40.1549" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+
+	</BoneVolumes>
+			<Lifetime
+				Delay="10s"
+				FadeTime="10s" />
+		</DynamicsDraw>
+	</Draws>
+	
+	<Behaviors>
+		<LifetimeUpdate
+			id="ModuleTag_LifeTime"
+			MinLifetime="10s"
+			MaxLifetime="10s" />	
+		<SlowDeath
+			id="ModuleTag_Death"
+			SinkDelay="1s"
+			SinkRate="1"
+			DestructionDelay="15s">
+			<DieMuxData
+				DeathTypes="ALL" />
+		</SlowDeath>
+	</Behaviors>
+		<AudioArraySound>
+			<AudioEntry Sound="ALL_Hydrofoil_Sink" AudioType="soundAmbient" />
+		</AudioArraySound>
+</GameObject>
+</AssetDeclaration>

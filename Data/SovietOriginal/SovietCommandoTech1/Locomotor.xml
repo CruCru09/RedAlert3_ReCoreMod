@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!-- 娜塔莎召唤用袋狸轰炸机 -->
+	<LocomotorTemplate
+		id="Soviet_BombingRunLocomotor"
+		Surfaces="AIR"
+		TurnTimeSeconds="2.0s"
+		TurnTimeDamagedSeconds="1.0s"
+		AccelerationSeconds="0.01s"
+		Lift="160%"
+		BrakingSeconds="0.01s"
+		MinTurnSpeed="0%"
+		SlowTurnRadius="20.0"
+		FastTurnRadius="50.0"
+		PreferredHeight="175"
+		PreferredHeightDamping=".1"
+		LookAheadMult="2.0"
+		AllowMotiveForceWhileAirborne="true"
+		ClampOrientationToPathTangent="false"
+		BehaviorZ="SURFACE_RELATIVE_HEIGHT"
+		Appearance="HOVER"
+		TakeOffAndLandingSpeed="10.0"
+		PitchStiffness="0.5"
+		RollStiffness="1.5"
+		PitchDamping="1.0"
+		RollDamping="0.5"
+		ForwardVelocityPitchFactor="0.0"
+		LateralVelocityRollFactor="0.8"
+		Apply2DFrictionWhenAirborne="true"
+		AirborneTargetingHeight="30"
+		LocomotorWorksWhenDead="true"
+		RudderCorrectionDegree="0.169"
+		RudderCorrectionRate="0.15"
+		ElevatorCorrectionDegree="0.103"
+		ElevatorCorrectionRate="0.016"
+	/>
+</AssetDeclaration>

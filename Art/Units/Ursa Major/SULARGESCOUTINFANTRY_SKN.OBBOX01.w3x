@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<W3DCollisionBox
+		id="SULARGESCOUTINFANTRY_SKN.OBBOX01"
+		JoypadPickingOnly="false">
+		<Center
+			X="0.000000"
+			Y="0.000000"
+			Z="19.818640" />
+		<Extent
+			X="26.589312"
+			Y="15.072597"
+			Z="19.818640" />
+	</W3DCollisionBox>
+</AssetDeclaration>

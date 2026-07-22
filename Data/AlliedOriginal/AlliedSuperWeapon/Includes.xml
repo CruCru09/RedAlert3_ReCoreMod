@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 超时空传送仪 GameObject -->
+		<Include type="all" source="AlliedSuperWeapon.xml" />
+		<Include type="all" source="AlliedSuperWeaponAdvanced.xml" />
+		
+	</Includes>
+</AssetDeclaration>

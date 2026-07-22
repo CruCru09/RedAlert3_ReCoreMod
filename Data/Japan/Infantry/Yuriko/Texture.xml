@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Texture id="FXYurikoShieldFadeLUT" File="ART:Units/Yuriko/FXYurikoShieldFadeLUT.dds" GenerateMipMaps="false" AllowAutomaticResize="false" />
+	<Texture id="FXYurikoShieldFractal" File="ART:Units/Yuriko/FXYurikoShieldFractal.dds" GenerateMipMaps="false" AllowAutomaticResize="false" />
+	<Texture id="FXJapanPsyonicBlastLightRays" File="ART:Units/Yuriko/FXJapanPsyonicBlastLightRays.dds" GenerateMipMaps="false" AllowAutomaticResize="false" />
+	<Texture id="FXXrayMask" File="ART:Units/Yuriko/FXXrayMask.dds" GenerateMipMaps="false" AllowAutomaticResize="false" />
+	<Texture id="FXBlood" File="ART:Units/Yuriko/FXBlood.dds" GenerateMipMaps="false" AllowAutomaticResize="false" />
+    	<Texture id="Decal_Yuriko" File="Decal_Yuriko.tga" OutputFormat="A8R8G8B8" GenerateMipMaps="false" AllowAutomaticResize="false" />
+</AssetDeclaration>

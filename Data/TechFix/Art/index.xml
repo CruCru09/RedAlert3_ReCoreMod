@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include type="all" source="ABWARFACTORY.UPGRADE_01.w3x" />
+		<Include type="all" source="ABWARFACTORY.UPGRADE_02.w3x" />
+		<Include type="all" source="ABWARFACTORY.UPGRADE_03.w3x" />
+		<Include type="all" source="ABWARFACTORY_CTR.w3x" />
+		<Include type="all" source="AUOUTPOST_UPGRADE.UPGRADE_01.w3x" />
+		<Include type="all" source="AUOUTPOST_UPGRADE.UPGRADE_02.w3x" />
+		<Include type="all" source="AUOUTPOST_UPGRADE.UPGRADE_03.w3x" />
+		<Include type="all" source="AUOUTPOST_UPGRADE_CTR.w3x" />
+		<Include type="all" source="JBBARRACKS_UPGRADE.UPGRADE_01.w3x" />
+		<Include type="all" source="JBBARRACKS_UPGRADE.UPGRADE_02.w3x" />
+		<Include type="all" source="JBBARRACKS_UPGRADE.UPGRADE_03.w3x" />
+		<Include type="all" source="JBBARRACKS_UPGRADE_CTR.w3x" />
+		<Include type="all" source="JBNAVALYARD_UPGRADE.UPGRADE_01.w3x" />
+		<Include type="all" source="JBNAVALYARD_UPGRADE.UPGRADE_02.w3x" />
+		<Include type="all" source="JBNAVALYARD_UPGRADE.UPGRADE_03.w3x" />
+		<Include type="all" source="JBNAVALYARD_UPGRADE_CTR.w3x" />
+		<Include type="all" source="JBWARFACTORY_UPGRADE.UPGRADE_01.w3x" />
+		<Include type="all" source="JBWARFACTORY_UPGRADE.UPGRADE_02.w3x" />
+		<Include type="all" source="JBWARFACTORY_UPGRADE.UPGRADE_03.w3x" />
+		<Include type="all" source="JBWARFACTORY_UPGRADE_CTR.w3x" />
+      </Includes>
+</AssetDeclaration>

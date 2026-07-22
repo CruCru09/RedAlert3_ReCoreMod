@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<ButtonSingleStateData
+		id="ButtonStateAbilityToggleAlliedGunship">
+		<State
+			Image="AUA_Harbinger_Chaingun"
+			Title="NAME:ToggleAlliedGunshipEP"
+			Description="DESC:ToggleAlliedGunshipEP" />
+	</ButtonSingleStateData>
+	
+	<ButtonSingleStateData
+		id="ButtonStateAbilityToggleAlliedGunshipAutoCannon">
+		<State
+			Image="AUA_Harbinger_Cannon"
+			Title="NAME:ToggleAlliedGunshipAutoCannonEP"
+			Description="DESC:ToggleAlliedGunshipAutoCannonEP" />
+	</ButtonSingleStateData>
+</AssetDeclaration>

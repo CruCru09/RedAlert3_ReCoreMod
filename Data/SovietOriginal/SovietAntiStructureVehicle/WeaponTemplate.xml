@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="ScatterableWeapon">
+		<ScatterRadiusVsType
+			Radius="70.0"
+			RequiredModelConditions="SHRINK_EFFECT">
+			<Filter
+				Rule="ANY"
+				Include="INFANTRY AIRCRAFT VEHICLE HUGE_VEHICLE" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+	
+	<!-- V4 导弹武器 -->
+	<WeaponTemplate
+		id="SovietAntiStructureVehicleV4Rocket"
+		inheritFrom="ScatterableWeapon"
+		AttackRange="500.0"
+		MinimumAttackRange="200"
+		WeaponSpeed="200"
+        MinWeaponSpeed="0" 
+		AcceptableAimDelta="20d"
+		ClipSize="1"
+		AutoReloadsClip="AUTO"
+		CanFireWhileMoving="false"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		FireSound="SOV_V4MissileLauncher_MissileFire"
+		FireFX="FX_None"
+		FireVeteranFX="FX_None"
+		RadiusDamageAffects="ENEMIES"
+		ReAcquireDetailType="PRE_FIRE"
+		RevealShroudOnFire="true"
+ 		>
+ 		<PreAttackDelay
+		  MinSeconds=".5s"
+		  MaxSeconds=".5s" />
+		<FiringDuration
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+		<ClipReloadTime
+			MinSeconds="4.5s"
+			MaxSeconds="5.5s" />
+    <WeaponAiHintInfo
+      UseLongLockOnTimeCode="true" />
+		<Nuggets>
+			<ProjectileNugget
+				WarheadTemplate="SovietAntiStructureVehicleV4RocketWarhead"
+				ProjectileTemplate="SovietAntiStructureVehicleV4RocketProjectile">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="SovietAntiStructureVehicleV4RocketProjectile_Veteran"/>
+			</ProjectileNugget>
+			<InformTargetNugget />
+		</Nuggets>
+		<ScatterRadiusVsType
+			Radius="0.1">
+			<Filter
+				Rule="ANY"
+				Include="INFANTRY VEHICLE" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+
+	<!-- V4 导弹武器 抛射体 -->
+	<WeaponTemplate
+			id="SovietAntiStructureVehicleV4RocketWarhead"
+			ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+			RadiusDamageAffects="ALLIES ENEMIES NEUTRALS SELF"
+			Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+			RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE">
+		<Nuggets>
+			<DamageNugget
+				Damage="500.0"
+				DamageType="EXPLOSIVE"
+				DeathType="EXPLODED"
+				Radius="60"
+				DamageTaperOff="0"> 
+			<DamageScalarDetails Scalar= "50%">
+					<Filter
+						Rule="ALL"
+						Relationship="ALLIES" />
+			</DamageScalarDetails>	
+			</DamageNugget>
+		 <MetaImpactNugget
+				ShockWaveAmount="50.0"
+				ShockWaveRadius="50.0"
+				   ShockWaveTaperOff="1.0"/>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

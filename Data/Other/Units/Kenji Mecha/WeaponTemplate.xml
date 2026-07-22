@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+	<WeaponTemplate
+		id="JapanKenjiMechaMisslePods"
+		AttackRange="400.0"
+		WeaponSpeed="200"
+		MinWeaponSpeed="300"
+		MaxWeaponSpeed="310"
+		BombardType="true"
+		FireSound="S07_JAP_EmperorKingOni_MissileFire"
+		FireFX="FX_JapanMIRVFire"
+		FireVeteranFX="FX_JapanMIRVFire"
+		AcceptableAimDelta="180d"
+		ClipSize="8"
+		AutoReloadsClip="AUTO"
+		CanFireWhileMoving="false"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY"
+		RadiusDamageAffects="ENEMIES NEUTRALS">
+		<FiringDuration
+			MinSeconds="0.07s"
+			MaxSeconds="0.07s" />
+		<ClipReloadTime
+			MinSeconds="2.8s"
+			MaxSeconds="3.2s" />
+		<Nuggets>
+			<ProjectileNugget
+				WarheadTemplate="JapanKenjiMechaMissleWarhead"
+				ProjectileTemplate="JapanKenjiMechaMissileProjectile">
+			</ProjectileNugget>
+		</Nuggets>
+	</WeaponTemplate>
+
+	<WeaponTemplate
+		id="JapanKenjiMechaMissleWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ENEMIES NEUTRALS"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_GROUND ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY ANTI_STRUCTURE  ANTI_WATER">
+		<Nuggets>
+			<DamageNugget
+				Damage="250.0"
+				Radius="0.0"
+				DamageType="ROCKET"
+				DamageFXType="JAPAN_MECHAMISSILE"
+				DeathType="EXPLODED" />
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

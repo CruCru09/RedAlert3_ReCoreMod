@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<W3DMesh id="FXAutoCannonHitSmoke" GeometryType="Normal" SortLevel="1">
+		<BoundingBox>
+			<Min X="-30.952156" Y="-55.982370" Z="-15.017637"/>
+			<Max X="160.047844" Y="55.017637" Z="15.982363"/>
+		</BoundingBox>
+		<BoundingSphere Radius="85.077671">
+			<Center X="81.546591" Y="0.017630" Z="-0.004595"/>
+		</BoundingSphere>
+		<Vertices>
+			<V X="-30.952156" Y="-0.000004" Z="-15.017637"/>
+			<V X="160.047844" Y="-0.000005" Z="15.982363"/>
+			<V X="-30.952156" Y="-0.000002" Z="15.982363"/>
+			<V X="160.047844" Y="55.017630" Z="0.000002"/>
+			<V X="-30.952156" Y="55.017637" Z="-0.000002"/>
+			<V X="160.047844" Y="-55.982370" Z="0.000002"/>
+			<V X="-30.952156" Y="-55.982363" Z="-0.000002"/>
+			<V X="160.047844" Y="-0.000007" Z="-15.017637"/>
+		</Vertices>
+		<Normals>
+			<N X="0.000000" Y="1.000000" Z="0.000000"/>
+			<N X="0.000000" Y="1.000000" Z="0.000000"/>
+			<N X="0.000000" Y="1.000000" Z="0.000000"/>
+			<N X="0.000000" Y="0.000000" Z="1.000000"/>
+			<N X="0.000000" Y="0.000000" Z="1.000000"/>
+			<N X="0.000000" Y="0.000000" Z="1.000000"/>
+			<N X="0.000000" Y="0.000000" Z="1.000000"/>
+			<N X="0.000000" Y="1.000000" Z="0.000000"/>
+		</Normals>
+		<VertexColors>
+			<C R="1.000000" G="1.000000" B="1.000000" A="1.000000"/>
+			<C R="1.000000" G="1.000000" B="1.000000" A="1.000000"/>
+			<C R="1.000000" G="1.000000" B="1.000000" A="1.000000"/>
+			<C R="1.000000" G="1.000000" B="1.000000" A="1.000000"/>
+			<C R="1.000000" G="1.000000" B="1.000000" A="1.000000"/>
+			<C R="1.000000" G="1.000000" B="1.000000" A="1.000000"/>
+			<C R="1.000000" G="1.000000" B="1.000000" A="1.000000"/>
+			<C R="1.000000" G="1.000000" B="1.000000" A="1.000000"/>
+		</VertexColors>
+		<TexCoords>
+			<T X="0.000000" Y="0.000000"/>
+			<T X="1.000000" Y="1.000000"/>
+			<T X="1.000000" Y="0.000000"/>
+			<T X="0.000000" Y="1.000000"/>
+			<T X="0.000000" Y="0.000000"/>
+			<T X="1.000000" Y="1.000000"/>
+			<T X="1.000000" Y="0.000000"/>
+			<T X="0.000000" Y="1.000000"/>
+		</TexCoords>
+		<Triangles>
+			<T>
+				<V>2</V>
+				<V>1</V>
+				<V>0</V>
+				<Nrm X="0.000000" Y="1.000000" Z="0.000000"/>
+				<Dist>-0.000003</Dist>
+			</T>
+			<T>
+				<V>0</V>
+				<V>1</V>
+				<V>7</V>
+				<Nrm X="0.000000" Y="0.000000" Z="0.000000"/>
+				<Dist>-0.000003</Dist>
+			</T>
+			<T>
+				<V>3</V>
+				<V>4</V>
+				<V>5</V>
+				<Nrm X="0.000000" Y="0.000000" Z="1.000000"/>
+				<Dist>-0.000001</Dist>
+			</T>
+			<T>
+				<V>5</V>
+				<V>4</V>
+				<V>6</V>
+				<Nrm X="0.000000" Y="0.000000" Z="0.000000"/>
+				<Dist>-0.000001</Dist>
+			</T>
+		</Triangles>
+		<FXShader ShaderName="BasicW3D.fx">
+			<Constants>
+				<Float Name="ColorAmbient">
+					<Value>0.000000</Value>
+					<Value>0.000000</Value>
+					<Value>0.000000</Value>
+				</Float>
+				<Float Name="ColorDiffuse">
+					<Value>0.000000</Value>
+					<Value>0.000000</Value>
+					<Value>0.000000</Value>
+				</Float>
+				<Float Name="ColorSpecular">
+					<Value>0.000000</Value>
+					<Value>0.000000</Value>
+					<Value>0.000000</Value>
+				</Float>
+				<Float Name="Shininess">
+					<Value>1.000000</Value>
+				</Float>
+				<Float Name="ColorEmissive">
+					<Value>1.000000</Value>
+					<Value>1.000000</Value>
+					<Value>1.000000</Value>
+				</Float>
+				<Texture Name="Texture_0">
+					<Value>FXDustBurst02</Value>
+				</Texture>
+				<Bool Name="DepthWriteEnable">
+					<Value>false</Value>
+				</Bool>
+				<Bool Name="AlphaTestEnable">
+					<Value>false</Value>
+				</Bool>
+				<Bool Name="CullingEnable">
+					<Value>false</Value>
+				</Bool>
+				<Int Name="BlendMode">
+					<Value>2</Value>
+				</Int>
+			</Constants>
+		</FXShader>
+	</W3DMesh>
+</AssetDeclaration>

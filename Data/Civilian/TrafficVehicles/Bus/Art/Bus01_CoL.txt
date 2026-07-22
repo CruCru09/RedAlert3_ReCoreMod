@@ -1,0 +1,30 @@
+<BoneVolume BoneName="BONE_D_01" Mass="74725" Spinniness="3.0" DontaDtTag="DEBRIS" >
+	<Box HalfSizeX="47.0984" HalfSizeY="10.9918" HalfSizeZ="14.2561" >
+		<Translation x="0.239258" y="0.0292118" z="0.0" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_02" Mass="276" Spinniness="3.0" DontaDtTag="DEBRIS" >
+	<Box HalfSizeX="4.56662" HalfSizeY="4.3783" HalfSizeZ="1.36528" >
+		<Translation x="28.1676" y="11.0165" z="4.35821" />
+		<Rotation x="0.707107" y="0.0" z="0.0" w="0.707107" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_03" Mass="276" Spinniness="3.0" DontaDtTag="DEBRIS" >
+	<Box HalfSizeX="4.56662" HalfSizeY="4.3783" HalfSizeZ="1.36528" >
+		<Translation x="-19.454" y="11.0165" z="4.35821" />
+		<Rotation x="0.707107" y="0.0" z="0.0" w="0.707107" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_04" Mass="276" Spinniness="3.0" DontaDtTag="DEBRIS" >
+	<Box HalfSizeX="4.56662" HalfSizeY="4.3783" HalfSizeZ="1.36528" >
+		<Translation x="27.8265" y="-8.19302" z="4.35821" />
+		<Rotation x="0.707107" y="0.0" z="0.0" w="0.707107" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_05" Mass="276" Spinniness="3.0" DontaDtTag="DEBRIS" >
+	<Box HalfSizeX="4.56662" HalfSizeY="4.3783" HalfSizeZ="1.36528" >
+		<Translation x="-19.4535" y="-8.19302" z="4.35821" />
+		<Rotation x="0.707107" y="0.0" z="0.0" w="0.707107" />
+	</Box>
+</BoneVolume>

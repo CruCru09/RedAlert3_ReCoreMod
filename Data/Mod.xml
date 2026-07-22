@@ -1,0 +1,106 @@
+﻿<!-- 
+  Command & Conquer Red Alert 3 ReCore Mod
+  
+  author: Cru
+  license: MIT
+  Release date: 2026.7.22
+  
+  All rights, title, and interest in and to the intellectual property are owned by EA. [ 知识产权的所有权,所有权和利益均归EA所有 ]
+  
+  ReCore is developed based on the Insurrection source code. Should you find this inappropriate, we are prepared to remove all Insurrection-related content from the repository. We hereby uphold and retain the credits and rights pertaining to the Insurrection source code.
+  ReCore 的开发是基于Insurrection的源代码进行的。如果您认为此举不妥当,我们已准备好从存储库中移除所有与Insurrection相关的一切内容。我们在此维护并保留与Insurrection 源代码相关的所有权益与权利。
+  
+  The distribution of this content is intended to be helpful, but we do not take responsibility for any issues that may arise. If you use our related content and it results in copyright disputes or other losses of interest, we are not liable.
+  这些内容的分发希望能帮助到您,但是我们不对出问题的内容做出负责,如果您有使用到我们的相关内容,造成了一定的版权纠纷或其他利益损失,与我们无关
+  
+  For more details, please refer to the MIT Public License.
+  详细参见MIT公共协议
+  
+  At the same time, we also have the right to require that you retain the original copyright notice and permission notice, regardless of whether the distribution is in source code or binary form.
+  同时,我们也有权要求您保留原始版权声明和许可声明,无论以源代码形式还是二进制形式分发
+  
+  Should you breach any of the above terms, we reserve the right to immediately terminate your access to this MOD and require that you delete all associated files in your possession.
+  若您违反上述任何条款,我们保留立即终止您使用本MOD的权利,并有权要求您删除已获取的所有相关文件
+  
+  At the same time, we would like to extend our thanks to the RAT community, the Insurrection source code, and the players who have played this MOD. We also appreciate all the players and creators who are willing to share and exchange technical knowledge. Our gratitude goes out to everyone here!
+  同时,我们想要向RAT社区 Insurrection源代码以及参与过这个MOD的玩家表示感激。我们也感谢所有愿意分享和交流技术知识的玩家和创作者。在这里致谢面向这里的每一个人!
+  
+ -->
+ 
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- RA3 MOD RECONNECTION -->
+		<Include type="reference" source="DATA:Static.xml" />
+		<Include type="reference" source="DATA:Global.xml" />
+		<Include type="reference" source="DATA:Audio.xml" />
+
+		<Include type="all" source="Common.xml" />
+		<Include type="all" source="Specific.xml" />
+
+		<Include type="all" source="Allied.xml" />
+		<Include type="all" source="Japan.xml" />
+		<Include type="all" source="Soviet.xml" />
+		<Include type="all" source="Other.xml" />
+		
+		<!-- Aether 新阵营 天穹阵线 
+		<Include type="all" source="Aether/Aether.xml"/> -->
+		
+		<!-- WorldBuilder文件 -->
+		<Include type="all" source="Terrain.xml" />
+		
+		<Include type="all" source="ART:FX_Chartlet/FX_Chartlet.xml" />
+		<Include type="all" source="ART:Civilian_Texture/Civilian_Texture.xml" />
+		
+		<!-- 单位PackedTextureImage -->
+		<Include type="all" source="ART:Unit Badge/PackedTextureImage.xml" />
+		
+<!--    <Include type="all" source="AUDIO:Music/AudioFile.xml" />  
+		<Include type="all" source="AUDIO:General/AudioFile.xml" />
+		<Include type="all" source="AUDIO:General/AudioEvent.xml" /> -->
+		
+		<!-- Civilian -->
+		<Include type="all" source="Civilian/Includes.xml" />
+		
+		<!-- Neutral -->
+		<Include type="all" source="Neutral/index.xml" />
+		
+		<!-- 天空盒 -->
+		<Include type="all" source="Sky/Textures/Skyboxes.xml" />
+		
+		<!-- 通用特效 -->
+		<Include type="all" source="FXParticleSystems.xml" />
+		
+		<!-- 通用模型 -->
+		<Include type="all" source="Art_SKN.xml" />
+		
+		<!-- 科技灯修复 -->
+		<Include type="all" source="TechFix/MOD.xml" />
+
+				<!-- 全局代码文件.xml -->
+		
+		<Include type="all" source="GlobalData.xml" />
+		<Include type="all" source="Includes.xml" />
+		<Include type="all" source="System.xml" />
+		<Include type="all" source="Base.xml" />
+
+				<!-- 原版单位文件 -->
+		
+		<!-- 原版盟军 -->
+		<Include type="all" source="AlliedOriginal/Includes.xml" />
+		
+		<!-- 原版苏联 -->
+		<Include type="all" source="SovietOriginal/Includes.xml" />
+		
+		<!-- 原版帝国 -->
+		<Include type="all" source="JapanOriginal/Includes.xml" />
+
+				<!-- 新单位文件 
+		
+		<Include type="all" source="New Units/index.xml" />
+		
+				 特殊单位文件 
+		
+		<Include type="all" source="Special_Unit/index.xml" />   -->
+	</Includes>
+</AssetDeclaration>

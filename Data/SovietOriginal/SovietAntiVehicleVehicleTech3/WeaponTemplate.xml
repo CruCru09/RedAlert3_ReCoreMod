@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="ScatterableWeapon">
+		<ScatterRadiusVsType
+			Radius="70.0"
+			RequiredModelConditions="SHRINK_EFFECT">
+			<Filter
+				Rule="ANY"
+				Include="INFANTRY AIRCRAFT VEHICLE HUGE_VEHICLE" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+	
+	<WeaponTemplate
+		id="Leech_ApocCannon"
+		inheritFrom="SovietAntiVehicleVehicleTech3Cannon" 
+		ForbiddenFiringObjectStatus=""/>
+	
+		<!-- 天启坦克 主炮 -->
+	<WeaponTemplate
+		id="SovietAntiVehicleVehicleTech3Cannon"
+		inheritFrom="ScatterableWeapon"
+		AttackRange="195.0"
+		MinTargetPitch="-10d"
+		MaxTargetPitch="10d"
+		AcceptableAimDelta="90d"
+		FireSound="SOV_ApocalypseTank_CannonFire"
+		WeaponSpeed="1000"
+		WeaponRecoil="1d"
+		FireFX="FX_HeavyConnonFire"
+		FireVeteranFX="FX_HeavyConnonFire"
+		RadiusDamageAffects="ENEMIES"
+		CanFireWhileMoving="true"
+		ClipSize="2"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		ReAcquireDetailType="PER_SHOT"
+		ShotsPerBarrel="1"		
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
+		<FiringDuration
+				MinSeconds="0.3s"
+				MaxSeconds="0.3s" />
+		<ClipReloadTime
+				MinSeconds="2s"
+				MaxSeconds="2s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="FXSovietAntiVehicleVehicleTech3Projectile"
+				WarheadTemplate="SovietAntiVehicleVehicleTech3Cannon_Warhead">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="FXSovietAntiVehicleVehicleTech3Projectile_Veteran"/>
+			</ProjectileNugget>
+            <!--DamageNugget
+				Damage="100.0"
+				DamageType="CANNON"
+				DamageFXType="SOVIET_CANNON"
+				DeathType="EXPLODED" />
+			<SuppressionNugget
+					  Radius="25.0"
+					  Suppression="75"
+					  DurationSeconds="2s" /-->
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+
+		<!-- 天启坦克 主炮弹头 -->
+	<WeaponTemplate
+		id="SovietAntiVehicleVehicleTech3Cannon_Warhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
+		<Nuggets>
+			<DamageNugget
+				Damage="100.0"
+				DamageType="CANNON"
+				DamageFXType="SOVIET_CANNON"
+				DeathType="EXPLODED" />
+		</Nuggets>
+	</WeaponTemplate>
+	
+		<!-- 天启坦克 星级主炮 -->
+	<WeaponTemplate
+		id="SovietAntiVehicleVehicleTech3Cannon_Veteran"
+		inheritFrom="SovietAntiVehicleVehicleTech3Cannon">
+			<Nuggets
+         xai:joinAction="Replace"  xmlns:xai="uri:ea.com:eala:asset:instance">
+			<ProjectileNugget
+				ProjectileTemplate="FXSovietAntiVehicleVehicleTech3Projectile_Veteran"
+				WarheadTemplate="SovietAntiVehicleVehicleTech3CannonVeteran_Warhead">
+			</ProjectileNugget>
+		</Nuggets>
+	</WeaponTemplate>
+
+		<!-- 天启坦克 星级主炮弹头 -->
+		<WeaponTemplate
+			id="SovietAntiVehicleVehicleTech3CannonVeteran_Warhead"
+			ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+			RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+			Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+			RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
+		<Nuggets>
+			<DamageNugget
+				Damage="125.0"
+				Radius="15.0"
+				DamageType="EXPLOSIVE"
+				DamageFXType="SOVIET_CANNON"
+				DeathType="EXPLODED" />
+		</Nuggets>
+	</WeaponTemplate>
+
+		<!-- 天启坦克 技能 -->
+	<WeaponTemplate
+		id="SovietAntiVehicleVehicleTech3Harpoon"
+		AttackRange="300.0"
+		MinTargetPitch="-15d"
+		MaxTargetPitch="15d"
+		AcceptableAimDelta="1d"
+		FireSound="SOV_Apocalypse_WeaponHarpoon"
+		WeaponSpeed="1000"
+		FireFX="FX_None"
+		FireVeteranFX="FX_None"
+		RadiusDamageAffects="ENEMIES"
+		CanFireWhileMoving="true"
+		ClipSize="1"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		ReAcquireDetailType="PER_CLIP"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		RequiredFiringObjectStatus="GENERIC_TOGGLE_STATE"
+		IgnoresContactPoints="true">
+	 	<!-- FiringLoopSound="SOV_ApocalypseTank_HarpoonLoop"
+		FiringLoopSoundContinuesDuringReload="true"
+		this only worked when force firing on ground, which isn't supposed to work anyways -->
+		<FiringDuration
+			MinSeconds="1s"
+			MaxSeconds="1s" />
+		<ClipReloadTime
+			MinSeconds="2s"
+			MaxSeconds="2s" />
+		<Nuggets>
+
+			<GrapplingHookNugget
+				Damage="1.0"
+				DamageType="CANNON"
+				ForbiddenTargetObjectStatus="UNDER_RUSH_ATTACK" >
+				<SpecialObjectFilter
+					Rule="ANY"
+					Relationship="ALLIES ENEMIES NEUTRAL"
+					Include="VEHICLE STRUCTURE TIME_BOMB"
+					Exclude="AIRCRAFT BRIDGE BRIDGE_SEGMENT BRIDGE_GATEHOUSE BRIDGE_ENDCAP" />
+			</GrapplingHookNugget>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

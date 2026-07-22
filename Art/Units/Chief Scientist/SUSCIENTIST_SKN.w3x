@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<W3DContainer
+		id="SUSCIENTIST_SKN"
+		Hierarchy="SUSCIENTIST_SKL">
+		<SubObject
+			SubObjectID="SUSCIENTIST"
+			BoneIndex="0">
+			<RenderObject>
+				<Mesh>SUSCIENTIST_SKN.SUSCIENTIST</Mesh>
+			</RenderObject>
+		</SubObject>
+		<SubObject
+			SubObjectID="OBBOX01"
+			BoneIndex="1">
+			<RenderObject>
+				<CollisionBox>SUSCIENTIST_SKN.OBBOX01</CollisionBox>
+			</RenderObject>
+		</SubObject>
+	</W3DContainer>
+</AssetDeclaration>

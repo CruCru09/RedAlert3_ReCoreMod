@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="ScatterableWeapon">
+		<ScatterRadiusVsType
+			Radius="70.0"
+			RequiredModelConditions="SHRINK_EFFECT">
+			<Filter
+				Rule="ANY"
+				Include="INFANTRY AIRCRAFT VEHICLE HUGE_VEHICLE" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+	
+	<!-- 海啸坦克 主炮 -->
+	<WeaponTemplate
+		id="JapanAntiVehicleVehicleTech1Cannon"
+		inheritFrom="ScatterableWeapon"
+		AttackRange="170.0"
+		WeaponSpeed="5000"
+		MinWeaponSpeed="5000"
+		MaxWeaponSpeed="5000"
+		AcceptableAimDelta="20d"
+		WeaponRecoil="2d"
+		ClipSize="3"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="true"
+		ReAcquireDetailType="PRE_FIRE"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		FireSound="JAP_Tsunami_CannonFire"
+		FireFX="FX_JapanTankGun"
+		FireVeteranFX="FX_JapanTankGunHeroic"		
+ 		>
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="2.25s"
+			MaxSeconds="2.25s" />
+		<Nuggets>
+			<ProjectileNugget
+				WarheadTemplate="JapanAntiVehicleVehicleTech1Warhead"
+				ProjectileTemplate="JapanAntiVehicleVehicleTech1Projectile">
+                <VeterancyProjectiles
+                    VeterancyLevel="HEROIC"
+                    ProjectileTemplate="JapanAntiVehicleVehicleTech1Projectile_Veteran"/>
+            </ProjectileNugget>
+            <!--DamageNugget
+				Damage="20.0"
+				DamageType="CANNON"
+				DamageFXType="JAPAN_CANNON"
+				DeathType="EXPLODED" />
+            <SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="3s" /-->
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- 海啸坦克 弹头 -->
+	<WeaponTemplate
+		id="JapanAntiVehicleVehicleTech1Warhead"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+        Flags="NOT_ATTRACTED_BY_MAGNETS" 
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
+		<Nuggets>
+			<DamageNugget
+				Damage="25.0"
+				DamageType="CANNON"
+				DamageFXType="JAPAN_CANNON"
+				DeathType="EXPLODED" />
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

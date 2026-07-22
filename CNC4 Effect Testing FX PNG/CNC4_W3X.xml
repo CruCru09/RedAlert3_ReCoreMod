@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+<Includes>
+		<!-- CNC -->
+		<Include type="all" source="CNC_W3X/FXTANKSHELLHEROIC.w3x" />
+		<Include type="all" source="CNC_W3X/FXSONICPROJECTILE.w3x" />
+		<Include type="all" source="CNC_W3X/FXARTSHELLVET.w3x" />
+		<Include type="all" source="CNC_W3X/FXARTSHELL.w3x" />
+		<Include type="all" source="CNC_W3X/FXCASINGS.w3x" />
+		<Include type="all" source="CNC_W3X/FXEMPXPLOSION.w3x" />
+		<Include type="all" source="CNC_W3X/EMPCARD.w3x" />
+		<Include type="all" source="CNC_W3X/FXFIELDREPAIRSICON.w3x" />
+		<Include type="all" source="CNC_W3X/FXCATALYSTRAYS.w3x" />
+		<Include type="all" source="CNC_W3X/FXNUKEEX.w3x" />
+		<Include type="all" source="CNC_W3X/FXNUKEEX2.w3x" />
+      </Includes>
+
+</AssetDeclaration>

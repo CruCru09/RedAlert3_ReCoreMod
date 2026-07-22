@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 海港 GameObject -->
+		<Include type="all" source="AlliedNavalYard.xml" />
+		
+		<!-- 海港 Collapse -->
+		<Include type="all" source="AlliedNavalYard_Collapse.xml" />
+		
+		<!-- 海港 RepairDrone -->
+		<Include type="all" source="AlliedNavalYardRepairDrone.xml" />
+	</Includes>
+</AssetDeclaration>

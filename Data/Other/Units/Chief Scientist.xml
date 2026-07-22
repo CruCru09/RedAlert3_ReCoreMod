@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include type="all" source="Chief Scientist/AudioEvent.xml" />
+		<Include type="all" source="Chief Scientist/AudioFile.xml" />
+		<Include type="all" source="Chief Scientist/ExperienceLevelTemplate.xml" />
+		<Include type="all" source="Chief Scientist/GameObject.xml" />
+		<Include type="all" source="Chief Scientist/LogicCommand.xml" />
+		<Include type="all" source="Chief Scientist/LogicCommandSet.xml" />
+		<Include type="all" source="Chief Scientist/Multisound.xml" />
+		<Include type="all" source="Chief Scientist/PackedTextureImage.xml" />
+		<Include type="all" source="Chief Scientist/Texture.xml" />
+		<Include type="all" source="Chief Scientist/UnitIntro.xml" />
+		<Include type="all" source="Chief Scientist/Video.xml" />
+		<Include type="all" source="Chief Scientist/VideoEventList.xml" />
+		<Include type="all" source="Chief Scientist/W3X.xml" />
+	</Includes>
+</AssetDeclaration>

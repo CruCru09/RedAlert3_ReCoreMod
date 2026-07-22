@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 阿波罗战斗机 X型 GameObject -->
+		<Include type="all" source="AlliedMultiRoleFighterAircraft.xml" />
+		
+		<!-- 阿波罗战斗机 X型 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- 阿波罗战斗机 鱼雷 -->
+		<Include type="all" source="AlliedMultiRoleFighterAircraftTorpedoProjectile.xml" />
+		
+		<!-- 阿波罗战斗机 导弹 -->
+		<Include type="all" source="AlliedMultiRoleFighterAircraftMissileProjectile.xml" />
+		
+		<!-- 阿波罗战斗机 X型 SKL -->
+		<Include type="all" source="Art/AlliedMultiRoleFighterAircraft_SKL.w3x" />
+		
+		<!-- 阿波罗战斗机 X型 SKN -->
+		<Include type="all" source="Art/AlliedMultiRoleFighterAircraft_SKN.w3x" />
+		
+		<!-- 阿波罗战斗机 X型 引擎放下动画 -->
+		<Include type="all" source="Art/AlliedMultiRoleFighterAircraft_Thruster.w3x" />
+	</Includes>
+</AssetDeclaration>

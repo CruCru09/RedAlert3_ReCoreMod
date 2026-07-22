@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+	<Texture id="AlliedAntiGroundAircraft" File="RepairDecal/AlliedAntiGroundAircraft.dds"/>
+	<Texture id="AlliedBomberAircraft" File="RepairDecal/AlliedBomberAircraft.dds"/>
+	<Texture id="AlliedFighterAircraft" File="RepairDecal/AlliedFighterAircraft.dds"/>
+	<Texture id="AlliedGunshipAircraft" File="RepairDecal/AlliedGunshipAircraft.dds"/>
+	<Texture id="AlliedSupportAircraft" File="RepairDecal/AlliedSupportAircraft.dds"/>
+	<Texture id="JapanAntiAirShip" File="RepairDecal/JapanAntiAirShip.dds"/>
+	<Texture id="JapanAntiInfantryVehicle" File="RepairDecal/JapanAntiInfantryVehicle.dds"/>
+	<Texture id="JapanAntiVehicleInfantryTech3" File="RepairDecal/JapanAntiVehicleInfantryTech3.dds"/>
+	<Texture id="JapanFortressShip" File="RepairDecal/JapanFortressShip.dds"/>
+	<Texture id="JapanScoutInfantry" File="RepairDecal/JapanScoutInfantry.dds"/>
+	<Texture id="SovietBomberAircraft" File="RepairDecal/SovietBomberAircraft.dds"/>
+	<Texture id="SovietFighterAircraft" File="RepairDecal/SovietFighterAircraft.dds"/>
+	<Texture id="SuperFighterX" File="RepairDecal/SuperFighterX.dds"/>
+	<Texture id="SuperTransportHelicopter" File="RepairDecal/SuperTransportHelicopter.dds"/>
+	<Texture id="SovietAntiGroundAircraft" File="RepairDecal/SovietAntiGroundAircraft.dds"/>
+	<Texture id="JapanAntiAirVehicleTech1" File="RepairDecal/JapanAntiAirVehicleTech1.dds"/>
+	<Texture id="JapanCommandoTech1" File="RepairDecal/JapanCommandoTech1.dds"/>
+	
+</AssetDeclaration>

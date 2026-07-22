@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<W3DAnimation id="ALLIEDANTIINFANTRYVEHICLE_FIRETORPEDO" Hierarchy="ALLIEDANTIINFANTRYVEHICLE_SKL" NumFrames="16" FrameRate="30">
+		<Channels>
+			<ChannelScalar Pivot="23" Type="XTranslation" FirstFrame="1">
+				<Frame>-0.766139</Frame>
+				<Frame>-1.141809</Frame>
+				<Frame>-1.641824</Frame>
+				<Frame>-2.079093</Frame>
+				<Frame>-2.484818</Frame>
+				<Frame>-2.737750</Frame>
+				<Frame>-2.074390</Frame>
+				<Frame>-1.506124</Frame>
+				<Frame>-1.127700</Frame>
+				<Frame>-0.654642</Frame>
+				<Frame>-0.307993</Frame>
+				<Frame>-0.182616</Frame>
+				<Frame>0.005965</Frame>
+				<Frame>0.131341</Frame>
+				<Frame>0.256603</Frame>
+			</ChannelScalar>
+			<ChannelScalar Pivot="23" Type="YTranslation" FirstFrame="1">
+				<Frame>-0.278852</Frame>
+				<Frame>-0.415585</Frame>
+				<Frame>-0.597574</Frame>
+				<Frame>-0.756727</Frame>
+				<Frame>-0.904399</Frame>
+				<Frame>-0.996458</Frame>
+				<Frame>-0.755015</Frame>
+				<Frame>-0.548183</Frame>
+				<Frame>-0.410449</Frame>
+				<Frame>-0.238270</Frame>
+				<Frame>-0.112101</Frame>
+				<Frame>-0.066467</Frame>
+				<Frame>0.002171</Frame>
+				<Frame>0.047804</Frame>
+				<Frame>0.093395</Frame>
+			</ChannelScalar>
+			<ChannelScalar Pivot="25" Type="XTranslation" FirstFrame="1">
+				<Frame>-0.766139</Frame>
+				<Frame>-1.141810</Frame>
+				<Frame>-1.641825</Frame>
+				<Frame>-2.079094</Frame>
+				<Frame>-2.484818</Frame>
+				<Frame>-2.737751</Frame>
+				<Frame>-2.074391</Frame>
+				<Frame>-1.506124</Frame>
+				<Frame>-1.127701</Frame>
+				<Frame>-0.654643</Frame>
+				<Frame>-0.307993</Frame>
+				<Frame>-0.182617</Frame>
+				<Frame>0.005964</Frame>
+				<Frame>0.131341</Frame>
+				<Frame>0.256603</Frame>
+			</ChannelScalar>
+			<ChannelScalar Pivot="25" Type="YTranslation" FirstFrame="1">
+				<Frame>0.278852</Frame>
+				<Frame>0.415585</Frame>
+				<Frame>0.597575</Frame>
+				<Frame>0.756727</Frame>
+				<Frame>0.904399</Frame>
+				<Frame>0.996459</Frame>
+				<Frame>0.755015</Frame>
+				<Frame>0.548184</Frame>
+				<Frame>0.410449</Frame>
+				<Frame>0.238271</Frame>
+				<Frame>0.112101</Frame>
+				<Frame>0.066467</Frame>
+				<Frame>-0.002171</Frame>
+				<Frame>-0.047804</Frame>
+				<Frame>-0.093395</Frame>
+			</ChannelScalar>
+		</Channels>
+	</W3DAnimation>
+</AssetDeclaration>

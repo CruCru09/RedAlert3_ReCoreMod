@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<FXParticleSystemTemplate ParticleTexture="FXLenzFlare01" PerParticleAttachedSystem="" Priority="HIGH_OR_ABOVE" Shader="ALPHA" Type="WAVE_PARTICLE" id="FX_AntiNavyShipWaterMistWake">
+		<Lifetime High="1" Low="1"/>
+		<Size High="1" Low="1"/>
+		<BurstDelay High="3" Low="3"/>
+		<BurstCount High="1" Low="1"/>
+		<Physics/>
+		<Draw/>
+		<Volume>
+			<Cylinder Radius="25">
+				<Offset x="0" y="0" z="0"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Wavefront Shape="CIRCLE">
+				<Velocity High="60" Low="50"/>
+				<Amplitude High="10" Low="10"/>
+				<InitialRadius High="15" Low="8"/>
+			</Wavefront>
+		</Velocity>
+		<Event/>
+		<Update/>
+	</FXParticleSystemTemplate>
+	
+	<FXParticleSystemTemplate EmitterSound="ALL_Vindicator_BombImpactWater" ParticleTexture="FXWaterFall" PerParticleAttachedSystem="" Priority="MEDIUM_OR_ABOVE" Shader="ALPHA" SortLevel="1" Type="GPU_PARTICLE" id="FX_AntiNavyWaterMist">
+		<Lifetime High="75" Low="75"/>
+		<Size High="10" Low="10"/>
+		<BurstCount High="2" Low="2"/>
+		<Alphas>
+			<Alpha Frame="2" High="1" Low="1" RelativeAge="0"/>
+			<Alpha Frame="3" High="0" Low="0" RelativeAge="100"/>
+		</Alphas>
+		<Colors>
+			<Color Frame="1" RelativeAge="0">
+				<Color b="0.745098" g="0.745098" r="0.745098"/>
+			</Color>
+			<Color Frame="2" RelativeAge="14.999999">
+				<Color b="0.845098" g="0.845098" r="0.845098"/>
+			</Color>
+			<Color Frame="3" RelativeAge="100">
+				<Color b="0.945098" g="0.945098" r="0.945098"/>
+			</Color>
+		</Colors>
+		<Wind AngleChangeMax="0" AngleChangeMin="0" FullStrengthDist="1" Motion="PING_PONG" PingPongEndAngleMin="4.49779" Strength="1" TurbulenceAmplitude="0.01" TurbulenceFrequency="0.1"/>
+		<Physics>
+			<Default>
+				<VelocityDamping High="1" Low="1"/>
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu Shader="gpuparticlexy.fx" SpeedMultiplier="1"/>
+		</Draw>
+		<Volume>
+			<Cylinder IsHollow="true" Radius="15">
+				<Offset x="-3" y="1" z="1"/>
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Outward>
+				<Speed High="0" Low="0"/>
+				<OtherSpeed High="0" Low="0"/>
+			</Outward>
+		</Velocity>
+		<Event/>
+		<Update>
+			<Default Rotation="ROTATE_IN_WORLD_SPACE">
+				<SizeRate High="2" Low="2"/>
+				<SizeRateDamping High="0.9" Low="0.9"/>
+				<AngleZ High="1" Low="-1"/>
+				<AngularRateZ High="0.1" Low="-0.1"/>
+				<AngularDamping High="0.9" Low="0.9"/>
+				<AngularDampingXY High="1" Low="1"/>
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

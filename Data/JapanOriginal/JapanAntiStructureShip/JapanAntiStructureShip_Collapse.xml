@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
+	<Tags></Tags>
+	<Includes>
+    <Include
+		type="all"
+		source="ART:JUAntiStructureShip_COL.w3x" />
+	<Include
+		type="all"
+		source="ART:JUAntiStructureShip01_D.xml" />		
+    <Include
+		type="instance"
+		source="DATA:BaseObjects/BaseCollapsingObject.xml" />
+	</Includes>
+	<GameObject
+		id="JapanAntiStructureShip_Collapse"
+		inheritFrom="BaseCollapsingObject" 
+		EditorName="JapanAntiStructureShip_Collapse">
+		<Draws>
+			<DynamicsDraw 
+			id="ModuleTag_Draw" 
+			Collision="NONINTERCOLLIDING"
+			FlingPerturbation="30"
+			Explodiness="6">
+			<ModelConditionState
+				ParseCondStateType="PARSE_DEFAULT">
+				<Model
+					Name="JapanAntiStructureShip_COL" />
+				<Texture
+					Original="JUAntiStructureShip01"
+					New="JUAntiStructureShip01_D" />
+
+				<xi:include
+					href="DATA:Includes/VehicleCollapseParticles/JapanVehicleCollapseParticles.xml"
+					xpointer="xmlns(n=uri:ea.com:eala:asset) xpointer(/n:JapanVehicleCollapseParticles/child::*)" />
+
+        <!-- Main Hull -->
+        <ParticleSysBone
+          BoneName="Bone_D_01"
+          FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterFlash"
+          FollowBone="true" />
+        <ParticleSysBone
+          BoneName="Bone_D_01"
+          FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterFlashLight"
+          FollowBone="true" />
+        <ParticleSysBone
+          BoneName="Bone_D_01"
+          FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterBubbles"
+          FollowBone="true"
+          OnlyIfOnWater="true"/>
+
+        <ParticleSysBone
+          BoneName="Bone_D_02"
+          FXParticleSystemTemplate="JapanVehicleDamagedFire"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="Bone_D_02"
+          FXParticleSystemTemplate="JapanVehicleDamagedSparks"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="Bone_D_02"
+          FXParticleSystemTemplate="JapanVehicleDamagedSmoke"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="Bone_D_02"
+          FXParticleSystemTemplate="JapanVehicleDamagedLight"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="Bone_D_02"
+          FXParticleSystemTemplate="AlliedCarrierDestructionDebrisBubbles"
+          FollowBone="true"
+          OnlyIfOnWater="true"/>
+
+        <ParticleSysBone
+          BoneName="Bone_D_03"
+          FXParticleSystemTemplate="JapanVehicleDamagedFire"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="Bone_D_03"
+          FXParticleSystemTemplate="JapanVehicleDamagedSparks"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="Bone_D_03"
+          FXParticleSystemTemplate="JapanVehicleDamagedSmoke"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="Bone_D_03"
+          FXParticleSystemTemplate="JapanVehicleDamagedLight"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="Bone_D_03"
+          FXParticleSystemTemplate="AlliedCarrierDestructionDebrisBubbles"
+          FollowBone="true"
+          OnlyIfOnWater="true"/>
+
+        <ParticleSysBone
+          BoneName="Bone_D_06"
+          FXParticleSystemTemplate="JapanVehicleDamagedFire"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="Bone_D_06"
+          FXParticleSystemTemplate="JapanVehicleDamagedSparks"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="Bone_D_06"
+          FXParticleSystemTemplate="JapanVehicleDamagedSmoke"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="Bone_D_06"
+          FXParticleSystemTemplate="JapanVehicleDamagedLight"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="Bone_D_06"
+          FXParticleSystemTemplate="AlliedCarrierDestructionDebrisBubbles"
+          FollowBone="true"
+          OnlyIfOnWater="true"/>
+
+        <ParticleSysBone
+          BoneName="BONE_D_05"
+          FXParticleSystemTemplate="JapanVehicleDamagedFire"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="BONE_D_05"
+          FXParticleSystemTemplate="JapanVehicleDamagedSparks"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="BONE_D_05"
+          FXParticleSystemTemplate="JapanVehicleDamagedSmoke"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>
+        <ParticleSysBone
+          BoneName="BONE_D_05"
+          FXParticleSystemTemplate="JapanVehicleDamagedLight"
+          FollowBone="true"
+          OnlyIfOnLand="true"/>        
+        <ParticleSysBone
+          BoneName="BONE_D_05"
+          FXParticleSystemTemplate="AlliedCarrierDestructionDebrisBubbles"
+          FollowBone="true"
+          OnlyIfOnWater="true"/>
+		  
+			</ModelConditionState>
+				<BoneVolumes>
+
+
+					<!-- LinearDrag added to null bone below -->
+
+<BoneVolume BoneName="BONE_D_01" Mass="296628" Spinniness="0.35" ContactTag="DEBRIS" LinearDrag="0.35" >
+	<Box HalfSizeX="85.8709" HalfSizeY="21.5634" HalfSizeZ="15.8217" >
+		<Translation x="-0.308532" y="0.00028865" z="0.46965" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_02" Mass="91" Spinniness="0.35" ContactTag="DEBRIS" >
+	<Box HalfSizeX="3.29469" HalfSizeY="2.54369" HalfSizeZ="1.08197" >
+		<Translation x="-36.542" y="8.69125" z="14.7739" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_03" Mass="58" Spinniness="0.35" ContactTag="DEBRIS" >
+	<Box HalfSizeX="3.29469" HalfSizeY="1.62796" HalfSizeZ="1.08197" >
+		<Translation x="-22.8629" y="4.77459" z="23.2973" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_04" Mass="2347" Spinniness="0.35" ContactTag="DEBRIS" >
+	<Box HalfSizeX="11.5973" HalfSizeY="8.11437" HalfSizeZ="2.46415" >
+		<Translation x="28.6713" y="-0.230959" z="12.7186" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_05" Mass="2347" Spinniness="0.35" ContactTag="DEBRIS" >
+	<Box HalfSizeX="11.5973" HalfSizeY="8.11437" HalfSizeZ="2.46415" >
+		<Translation x="-51.9403" y="-0.230959" z="16.0719" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_06" Mass="91" Spinniness="0.35" ContactTag="DEBRIS" >
+	<Box HalfSizeX="3.29469" HalfSizeY="2.54369" HalfSizeZ="1.08197" >
+		<Translation x="1.48142" y="-17.1433" z="8.86746" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_07" Mass="58" Spinniness="0.35" ContactTag="DEBRIS" >
+	<Box HalfSizeX="3.29469" HalfSizeY="1.62796" HalfSizeZ="1.08197" >
+		<Translation x="-22.8629" y="-4.60882" z="23.2973" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+
+			</BoneVolumes>
+			<Lifetime
+				Delay="8s"
+				FadeTime="8s" />
+		</DynamicsDraw>
+	</Draws>
+
+	<Behaviors>
+		<LifetimeUpdate
+			id="ModuleTag_LifeTime"
+			MinLifetime="15s"
+			MaxLifetime="15s" />	
+		<SlowDeath
+			id="ModuleTag_Death"
+			SinkDelay="1s"
+			SinkRate="1"
+			DestructionDelay="20s">
+			<DieMuxData
+				DeathTypes="ALL" />
+		</SlowDeath>
+	</Behaviors>
+	
+</GameObject>
+</AssetDeclaration>

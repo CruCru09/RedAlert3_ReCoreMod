@@ -1,0 +1,1547 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Tags />
+	<Includes>
+		<Include type="instance" source="DATA:SageXml/Sounds/BaseSoundEffect.xml" />
+	</Includes>
+
+	<!-- ****************** QUICK CHAT QUICKCHAT ****************** -->
+	<!-- ****************** QUICK CHAT QUICKCHAT ****************** -->
+	<!-- ****************** QUICK CHAT QUICKCHAT ****************** -->
+
+		<!-- Allied Soldier Quick Chat QuickChat -->
+
+	<AudioEvent id="CHAT_AlliedSoldier01" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier01</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier02" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier02</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier03" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier03</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier04" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier04</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier05" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier05</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier06" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier06</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier07" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier07</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier08" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier08</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier09" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier09</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier10" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier10</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier11" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier11</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier12" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier12</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier13" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier13</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier14" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier14</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier15" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier15</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier16" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier16</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier17" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier17</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier18" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier18</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier19" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier19</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier20" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier20</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier21" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier21</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier22" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier22</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier23" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier23</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier24" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier24</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier25" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier25</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier26" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier26</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier27" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier27</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier28" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier28</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier29" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier29</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier30" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier30</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier31" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier31</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier32" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier32</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier33" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier33</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier34" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier34</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier35" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier35</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier36" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier36</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier37" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier37</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier38" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier38</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier39" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier39</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier40" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier40</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier41" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier41</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier42" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier42</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier43" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier43</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier44" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier44</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier45" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier45</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier46" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier46</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier47" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier47</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier48" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier48</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier49" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier49</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier50" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier50</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier51" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier51</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier52" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier52</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier53" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier53</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier54" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier54</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier55" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier55</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier56" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier56</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier57" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier57</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier58" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier58</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier59" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier59</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier60" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier60</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier61" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier61</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier62" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier62</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier63" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier63</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier64" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier64</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier65" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier65</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier66" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier66</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier67" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier67</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier68" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier68</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier69" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier69</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier70" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier70</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier71" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier71</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier72" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier72</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier73" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier73</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier74" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier74</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier75" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier75</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier76" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier76</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier77" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier77</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_AlliedSoldier78" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_AlliedSoldier78</Sound>
+	</AudioEvent>
+
+		<!-- Imperial Soldier Quick Chat QuickChat -->
+
+	<AudioEvent id="CHAT_ImperialSoldier01" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier01</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier02" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier02</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier03" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier03</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier04" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier04</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier05" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier05</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier06" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier06</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier07" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier07</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier08" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier08</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier09" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier09</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier10" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier10</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Directives_Rush01" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Directives_Rush01</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Directives_Rush02" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Directives_Rush02</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Directives_Rush03" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Directives_Rush03</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Directives_HitAndRun01" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Directives_HitAndRun01</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Directives_HitAndRun02" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Directives_HitAndRun02</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Global_GLHF01" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Global_GLHF01</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Global_GLHF02" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Global_GLHF02</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Responses_Yes01" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Responses_Yes01</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Responses_Yes02" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Responses_Yes02</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Responses_Yes03" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Responses_Yes03</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Responses_Yes04" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Responses_Yes04</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Responses_Yes05" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Responses_Yes05</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Requests_Retreat01" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Requests_Retreat01</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Requests_Retreat02" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Requests_Retreat02</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Responses_No01" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Responses_No01</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Responses_Land01" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Responses_Land01</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Responses_Incoming01" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Responses_Incoming01</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Responses_Incoming02" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Responses_Incoming02</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Responses_Incoming03" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Responses_Incoming03</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Requests_Help01" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Requests_Help01</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="Rena_Global_Taunt01" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>Rena_Global_Taunt01</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier11" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier11</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier12" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier12</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier13" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier13</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier14" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier14</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier15" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier15</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier16" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier16</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier17" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier17</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier18" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier18</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier19" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier19</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier20" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier20</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier21" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier21</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier22" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier22</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier23" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier23</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier24" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier24</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier25" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier25</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier26" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier26</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier27" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier27</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier28" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier28</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier29" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier29</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier30" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier30</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier31" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier31</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier32" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier32</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier33" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier33</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier34" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier34</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier35" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier35</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier36" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier36</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier37" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier37</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier38" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier38</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier39" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier39</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier40" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier40</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier41" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier41</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier42" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier42</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier43" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier43</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier44" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier44</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier45" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier45</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier46" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier46</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier47" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier47</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier48" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier48</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier49" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier49</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier50" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier50</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier51" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier51</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier52" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier52</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier53" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier53</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier54" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier54</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier55" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier55</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier56" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier56</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier57" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier57</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier58" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier58</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier59" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier59</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier60" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier60</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier61" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier61</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier62" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier62</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier63" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier63</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier64" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier64</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier65" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier65</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier66" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier66</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier67" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier67</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier68" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier68</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier69" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier69</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier70" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier70</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier71" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier71</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier72" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier72</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier73" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier73</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier74" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier74</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier75" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier75</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier76" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier76</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier77" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier77</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_ImperialSoldier78" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_ImperialSoldier78</Sound>
+	</AudioEvent>
+
+		<!-- Soviet Soldier Quick Chat QuickChat -->
+
+	<AudioEvent id="CHAT_SovietSoldier01" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier01</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier02" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier02</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier03" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier03</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier04" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier04</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier05" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier05</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier06" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier06</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier07" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier07</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier08" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier08</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier09" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier09</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier10" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier10</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier11" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier11</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier12" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier12</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier13" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier13</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier14" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier14</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier15" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier15</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier16" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier16</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier17" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier17</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier18" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier18</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier19" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier19</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier20" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier20</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier21" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier21</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier22" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier22</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier23" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier23</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier24" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier24</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier25" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier25</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier26" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier26</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier27" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier27</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier28" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier28</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier29" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier29</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier30" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier30</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier31" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier31</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier32" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier32</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier33" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier33</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier34" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier34</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier35" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier35</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier36" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier36</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier37" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier37</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier38" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier38</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier39" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier39</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier40" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier40</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier41" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier41</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier42" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier42</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier43" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier43</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier44" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier44</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier45" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier45</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier46" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier46</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier47" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier47</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier48" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier48</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier49" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier49</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier50" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier50</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier51" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier51</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier52" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier52</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier53" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier53</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier54" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier54</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier55" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier55</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier56" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier56</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier57" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier57</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier58" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier58</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier59" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier59</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier60" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier60</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier61" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier61</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier62" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier62</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier63" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier63</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier64" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier64</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier65" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier65</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier66" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier66</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier67" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier67</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier68" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier68</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier69" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier69</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier70" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier70</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier71" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier71</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier72" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier72</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier73" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier73</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier74" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier74</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier75" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier75</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier76" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier76</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier77" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier77</Sound>
+	</AudioEvent>
+
+	<AudioEvent id="CHAT_SovietSoldier78" inheritFrom="AudioEvent:BaseQuickChatDialog"
+		Type="UI EVERYONE VOICE"
+		SubmixSlider="VOICE" >
+		<Sound>CHAT_SovietSoldier78</Sound>
+	</AudioEvent>
+</AssetDeclaration>

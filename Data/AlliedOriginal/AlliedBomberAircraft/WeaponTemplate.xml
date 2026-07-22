@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="ScatterableWeapon">
+		<ScatterRadiusVsType
+			Radius="70.0"
+			RequiredModelConditions="SHRINK_EFFECT">
+			<Filter
+				Rule="ANY"
+				Include="INFANTRY AIRCRAFT VEHICLE HUGE_VEHICLE" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+	
+	<!-- 世纪轰炸机 航空炸弹武器 ContinueAttackRange="5.0" -->
+	<WeaponTemplate
+		id="AlliedBomberAircraftBombWeapon"
+		AttackRange="65.0"
+		ContinueAttackRange="0.0"
+		ScaleAttackRangeByAmmoRemaining="true"
+		RadiusDamageAffects="ENEMIES"
+		CanFireWhileMoving="true"
+		ClipSize="12"
+		FireSound="SOV_Kirov_BombDrop"
+		AutoReloadsClip="RETURN_TO_BASE"		
+		Flags="FORCE_EMPTY_ENTIRE_CLIP" 
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		AcceptableAimDelta="180d">
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="10.0s"
+			MaxSeconds="10.0s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="AlliedBomberAircraftBombProjectile"
+				WarheadTemplate="AlliedBomberAircraftBombWarhead" >
+        <VeterancyProjectiles
+          VeterancyLevel="HEROIC"
+          ProjectileTemplate="AlliedBomberAircraftBombProjectile_Vet"/>
+			</ProjectileNugget>
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- Air Power Upgraded Weapon -->
+	<WeaponTemplate
+		id="AlliedBomberAircraftBombWeapon_AirPower"
+		inheritFrom="AlliedBomberAircraftBombWeapon"
+		ClipSize="12"
+		FinishAttackOnceStarted="true"
+		Flags="+SYNC_AMMO_ON_ACTIVATE">
+		<ClipReloadTime
+			MinSeconds="10s"
+			MaxSeconds="10s" />
+	</WeaponTemplate>
+
+	<!-- 世纪轰炸机 航空炸弹弹头 -->
+	<WeaponTemplate
+		id="AlliedBomberAircraftBombWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+        Flags="NOT_ATTRACTED_BY_MAGNETS">
+		<Nuggets>
+			<DamageNugget
+				id="DefaultDamageNugget"
+				Damage="200.0"
+				Radius="25.0"
+				DamageTaperOff="0"
+				DamageType="EXPLOSIVE"
+				DamageFXType="ALLIED_BOMB"
+				DeathType="NORMAL"> 
+				<DamageScalarDetails Scalar= "50%">
+					<Filter
+						Rule="ALL"
+						Relationship="ALLIES" />
+				</DamageScalarDetails>	
+			</DamageNugget>
+			<MetaImpactNugget
+				ShockWaveAmount="50.0"
+				ShockWaveRadius="50.0"
+				ShockWaveTaperOff="1.0"/>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 世纪轰炸机 集束炸弹 -->
+	<WeaponTemplate
+		id="AlliedBomberAircraftBombWeapon_ClusterBomb"
+		AttackRange="65.0"
+		ContinueAttackRange="0.0"
+		ScaleAttackRangeByAmmoRemaining="true"
+		RadiusDamageAffects="ENEMIES"
+		CanFireWhileMoving="true"
+		ClipSize="6"
+		FireSound="SOV_Kirov_BombDrop"
+		AutoReloadsClip="RETURN_TO_BASE"		
+		Flags="FORCE_EMPTY_ENTIRE_CLIP" 
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		AcceptableAimDelta="180d">
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="10.0s"
+			MaxSeconds="10.0s" />
+		<Nuggets>
+			<ProjectileNugget
+				WarheadTemplate="DummyWeaponWarhead"
+				ProjectileTemplate="AlliedBomberAircraftBombMIRVProjectile">
+			</ProjectileNugget>
+			<InformTargetNugget />
+		</Nuggets>
+		<ScatterRadiusVsType
+			Radius="0.1">
+			<Filter
+				Rule="ALL"
+				Include="INFANTRY VEHICLE" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+	
+	<WeaponTemplate
+		id="AlliedBomberAircraftBombWeapon_ClusterBombAirPower"
+		inheritFrom="AlliedBomberAircraftBombWeapon_ClusterBomb"
+		FinishAttackOnceStarted="true"
+		Flags="+SYNC_AMMO_ON_ACTIVATE">
+		<ClipReloadTime
+			MinSeconds="10s"
+			MaxSeconds="10s" />
+	</WeaponTemplate>
+	
+	<!-- WeaponSpeed is zero, pick random from min and max 抛射体内部武器 -->
+	<WeaponTemplate
+		id="AlliedBomberAircraftBombWeapon_MIRVLauncher"
+		inheritFrom="ScatterableWeapon"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ENEMIES"
+		WeaponSpeed="0"
+		MinWeaponSpeed="50"
+		MaxWeaponSpeed="250"
+		ScatterIndependently="true"
+		ScatterRadius="100"
+		ClipSize="1"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE">
+		<FiringDuration
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+		<Nuggets>		
+			<ProjectileNugget
+				WarheadTemplate="AlliedBomberAircraftBombWeaponMIRVWarhead"
+				ProjectileTemplate="SovietAntiStructureVehicleMIRVMiniRocketProjectile">
+			</ProjectileNugget>
+			<ProjectileNugget
+				WarheadTemplate="AlliedBomberAircraftBombWeaponMIRVWarhead"
+				ProjectileTemplate="SovietAntiStructureVehicleMIRVMiniRocketProjectile">
+			</ProjectileNugget>
+			<ProjectileNugget
+				WarheadTemplate="AlliedBomberAircraftBombWeaponMIRVWarhead"
+				ProjectileTemplate="SovietAntiStructureVehicleMIRVMiniRocketProjectile">
+			</ProjectileNugget>
+			<ProjectileNugget
+				WarheadTemplate="AlliedBomberAircraftBombWeaponMIRVWarhead"
+				ProjectileTemplate="SovietAntiStructureVehicleMIRVMiniRocketProjectile">
+			</ProjectileNugget>
+			<ProjectileNugget
+				WarheadTemplate="AlliedBomberAircraftBombWeaponMIRVWarhead"
+				ProjectileTemplate="SovietAntiStructureVehicleMIRVMiniRocketProjectile">
+			</ProjectileNugget>
+			<ProjectileNugget
+				WarheadTemplate="AlliedBomberAircraftBombWeaponMIRVWarhead"
+				ProjectileTemplate="SovietAntiStructureVehicleMIRVMiniRocketProjectile">
+			</ProjectileNugget>
+			<ProjectileNugget
+				WarheadTemplate="AlliedBomberAircraftBombWeaponMIRVWarhead"
+				ProjectileTemplate="SovietAntiStructureVehicleMIRVMiniRocketProjectile">
+			</ProjectileNugget>
+			<ProjectileNugget
+				WarheadTemplate="AlliedBomberAircraftBombWeaponMIRVWarhead"
+				ProjectileTemplate="SovietAntiStructureVehicleMIRVMiniRocketProjectile">
+			</ProjectileNugget>
+			<ProjectileNugget
+				WarheadTemplate="AlliedBomberAircraftBombWeaponMIRVWarhead"
+				ProjectileTemplate="SovietAntiStructureVehicleMIRVMiniRocketProjectile">
+			</ProjectileNugget>
+			<ProjectileNugget
+				WarheadTemplate="AlliedBomberAircraftBombWeaponMIRVWarhead"
+				ProjectileTemplate="SovietAntiStructureVehicleMIRVMiniRocketProjectile">
+			</ProjectileNugget>
+			<SuppressionNugget
+			   Radius="100.0"
+			   Suppression="25"
+			   DurationSeconds="5s" />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- 世纪轰炸机 集束炸弹 弹头 -->
+	<WeaponTemplate
+		id="AlliedBomberAircraftBombWeaponMIRVWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS SELF"
+        Flags="NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE">
+        <Nuggets>
+            <DamageNugget
+				Damage="50.0"
+				DamageTaperOff="25"
+				DamageType="EXPLOSIVE"
+				DeathType="EXPLODED"
+				Radius="25"/>
+            <MetaImpactNugget
+				ShockWaveAmount="50.0"
+				ShockWaveRadius="25.0"
+				ShockWaveTaperOff="1.0"/>
+            <SuppressionNugget
+			   Radius="20.0"
+			   Suppression="25"
+			   DurationSeconds="5s" />
+        </Nuggets>
+    </WeaponTemplate>
+	
+	<!-- 世纪轰炸机 对空武器 -->
+	<WeaponTemplate
+		id="AlliedBomberAircraftAirWeapon"
+		FiringLoopSound="ALL_Pacifier_MachineGunLoopMS"
+		FiringLoopSoundContinuesDuringReload="false"
+		FireFX="FX_MuzzleSovietSickle"
+		AttackRange="300.0"
+		WeaponSpeed="999999.0"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE"
+		CanFireWhileMoving="true"
+		ClipSize="42"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		ReAcquireDetailType="PER_CLIP">
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="6"
+				Radius="0.0"
+				DamageType="AUTO_CANNON"
+                DamageFXType="ALLIED_FIGHTER" 
+				DeathType="NORMAL">
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

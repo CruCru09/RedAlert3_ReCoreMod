@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!-- /盟军采矿车、守护者坦克/ /帝国采矿车、海啸坦克/ /苏联采矿车/ ：陆地 -->
+		<!-- not for shipping -->
+	<LocomotorTemplate
+		id="TestReactiveLocomotorTANK"
+		Surfaces="GROUND CRUSHABLE_OBSTACLE"
+		TurnTimeSeconds="1.0s"
+		TurnTimeDamagedSeconds="1.2s"
+		MaxSpeedDamaged="75%"
+		MinTurnSpeed="0%"
+		AccelerationSeconds="0.6s"
+		BrakingSeconds="0.4s"
+		SlowTurnRadius="0.0"
+		FastTurnRadius="20.0"
+		TurnThresholdHS="90d"
+		BehaviorZ="NO_MOTIVE_FORCE"
+		Appearance="FOUR_WHEELS"
+		UseTerrainSmoothing="true"
+		CanReverseMove="true"
+		AccelPitchLimit="2.5d"
+		BounceKick="0.3r"
+		PitchStiffness="0.2"
+		RollStiffness="0.35"
+		PitchDamping="0.2"
+		RollDamping="0.35"
+		ForwardAccelerationPitchFactor="0.01"
+		LateralAccelerationRollFactor="0.0"
+		HasSuspension="true"
+		ClampOrientationToPathTangent="true"
+		MaximumWheelExtension="-2.3"
+		MaximumWheelCompression="1.4"
+		WheelTurnAngle="0d"
+		ReorientIfTurnTooSharp="true">
+		<BounceKickTerrainMap>TankBounceKickTerrainMapping</BounceKickTerrainMap>
+	</LocomotorTemplate>
+	
+	<LocomotorTemplate
+		id="MineTestReactiveLocomotorTANK"
+		Surfaces="GROUND CRUSHABLE_OBSTACLE"
+		TurnTimeSeconds="1.0s"
+		TurnTimeDamagedSeconds="1.0s"
+		MaxSpeedDamaged="75%"
+		MinTurnSpeed="0%"
+		AccelerationSeconds="0.01s"
+		BrakingSeconds="0.01s"
+		SlowTurnRadius="0.0"
+		FastTurnRadius="20.0"
+		TurnThresholdHS="90d"
+		BehaviorZ="NO_MOTIVE_FORCE"
+		Appearance="FOUR_WHEELS"
+		UseTerrainSmoothing="true"
+		CanReverseMove="true"
+		AccelPitchLimit="0.5r"
+		BounceKick="0.3r"
+		PitchStiffness="0.2"
+		RollStiffness="0.35"
+		PitchDamping="0.2"
+		RollDamping="0.35"
+		ForwardAccelerationPitchFactor="0.01"
+		LateralAccelerationRollFactor="0.0"
+		HasSuspension="true"
+		ClampOrientationToPathTangent="true"
+		MaximumWheelExtension="-2.3"
+		MaximumWheelCompression="1.4"
+		WheelTurnAngle="0d"
+		ReorientIfTurnTooSharp="true">
+		<BounceKickTerrainMap>TankBounceKickTerrainMapping</BounceKickTerrainMap>
+	</LocomotorTemplate>
+</AssetDeclaration>

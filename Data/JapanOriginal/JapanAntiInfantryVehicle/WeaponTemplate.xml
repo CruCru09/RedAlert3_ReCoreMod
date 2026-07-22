@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include
+			type="all"
+			source="DATA:GlobalData/GlobalDefines.xml" />
+	</Includes>
+	<Defines>
+		<!-- thaw rate -->
+		<Define name="FACTION_WEAPON_SECONDARY_DAMAGE_AMOUNT" value="-500.0" />
+
+		<Define name="EMPERORS_RESOLVE_AFFECTS" value="ALLIES NEUTRALS ENEMIES" />
+	</Defines>
+		<!-- 天狗 机枪 -->
+	<WeaponTemplate
+		id="JapanAntiInfantryVehicleGun"		
+		AttackRange="150.0"
+		WeaponSpeed="999999.0"
+		FireSound="JAP_JetTengu_WeaponFire"
+		FireFX="FX_JapanAutoCannonMuzzleFlash"
+		FireVeteranFX="FX_JapanAutoCannonMuzzleFlash_Vet"		
+		ClipSize="8"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER ANTI_STRUCTURE"
+		CanFireWhileMoving="true"
+		ReAcquireDetailType="PER_SHOT"
+		ForbiddenFiringObjectStatus="AIRBORNE_TARGET"
+		AcceptableAimDelta="10d"
+		>
+		<FiringDuration
+			MinSeconds="0.13s"
+			MaxSeconds="0.13s" />
+		<ClipReloadTime
+			MinSeconds=".13s"
+			MaxSeconds=".2s" />
+		<Nuggets>
+			<!-- Halved the damage from 6 to 3 because JapanAntiInfantryVehicle now has 
+			 2 of this weapon (it has 2 guns so i thought this made sense) -->
+			<DamageNugget
+				Damage="4.0"
+				Radius="0.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="AUTO_CANNON"
+				DamageFXType="NOD_MACHINEGUN"
+				DeathType="NORMAL" />
+		</Nuggets>
+	</WeaponTemplate>
+	
+		<!-- 天狗 对空机枪 -->
+	<WeaponTemplate
+		id="JapanFighterAircraftGun"
+		AttackRange="200.0"
+		WeaponSpeed="999999.0"
+		FireSound="JAP_JetTengu_WeaponFire"
+		FireFX="FX_JapanAutoCannonMuzzleFlash"
+		FireVeteranFX="FX_JapanAutoCannonMuzzleFlash_Vet"
+		ClipSize="=$UNLIMITED_CLIP_SIZE"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY"
+		CanFireWhileMoving="true"		
+		ReAcquireDetailType="PER_SHOT"
+		AcceptableAimDelta="20d"
+		>
+		<FiringDuration
+			MinSeconds="0.2s"
+			MaxSeconds="0.2s" />
+		<Nuggets>
+			<DamageNugget
+				id="DefaultNugget" 
+				Damage="23.0"
+				Radius="0.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="AUTO_CANNON"
+				DamageFXType="JAPAN_AUTOCANNON"
+				DeathType="NORMAL">	
+				<DamageScalarDetails Scalar="30%">
+					<Filter
+					Rule="NONE">
+						<IncludeThing>SovietFighterAircraft</IncludeThing>
+						<IncludeThing>AlliedFighterAircraft</IncludeThing>
+						<IncludeThing>JapanAntiInfantryVehicle</IncludeThing>
+					</Filter>		
+				</DamageScalarDetails>
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

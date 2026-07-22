@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 娜塔莎 GameObject -->
+		<Include type="all" source="SovietCommandoTech1.xml" />
+		
+		<!-- BaseBomber -->
+		<Include type="all" source="BaseSovietCommandoTech1Bomber.xml" />
+		
+		<!-- 娜塔莎召唤用袋狸轰炸机 -->
+		<Include type="all" source="Soviet_BombingRun.xml" />
+		
+		<!-- 移动 -->
+		<Include type="all" source="Locomotor.xml" />
+		
+		<!-- BaseSovietCommandoTech1Bomber 推进器特效 -->
+		<Include type="all" source="Art/FX_SovietCommandoTech1_BomberThruster.xml" />
+		
+		<!-- SKL -->
+		<Include type="all" source="Art/SovietCommandoTech1_Bomber_SKL.w3x" />
+		
+		<!-- SKN -->
+		<Include type="all" source="Art/SovietCommandoTech1_Bomber_SKN.w3x" />
+	</Includes>
+</AssetDeclaration>

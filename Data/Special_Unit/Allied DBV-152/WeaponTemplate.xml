@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- DBV 152 主炮 -->
+	<WeaponTemplate
+		id="AlliedDBV152Cannon"
+		AttackRange="250.0"
+		WeaponSpeed="800"
+		MinWeaponSpeed="800"
+		MaxWeaponSpeed="800"
+		AcceptableAimDelta="25d"
+		ClipSize="1"
+		WeaponRecoil="10d"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="true"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		FireSound="ALL_Guardian_WeaponFire"		
+		FireFX="FX_Connon152Fire"
+		FireVeteranFX="FX_Connon152Fire"		
+ 		>
+		<FiringDuration
+			MinSeconds="0.4s"
+			MaxSeconds="0.4s" />
+		<ClipReloadTime
+			MinSeconds="5.8s"
+			MaxSeconds="5.8s" />
+		<Nuggets>
+			<ProjectileNugget
+				WarheadTemplate="AlliedDBV152Warhead"			
+                ProjectileTemplate="AlliedDBV152Projectile">
+                <VeterancyProjectiles
+                    VeterancyLevel="HEROIC"
+                    ProjectileTemplate="AlliedDBV152Projectile"/>
+            </ProjectileNugget>
+            <!--DamageNugget
+                Damage="60.0"
+                DamageType="CANNON"
+                DamageFXType="ALLIED_CANNON"
+                DeathType="EXPLODED" />
+            <SuppressionNugget
+                Radius="20.0"
+                Suppression="10"
+                DurationSeconds="3s" /-->
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- DBV 152 弹头 -->
+	<WeaponTemplate
+		id="AlliedDBV152Warhead"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+        Flags="NOT_ATTRACTED_BY_MAGNETS">
+        <Nuggets>
+            <DamageNugget
+				Damage="420.0"
+				DamageType="CANNON"
+				DamageFXType="ALLIED_CANNON"
+				DeathType="EXPLODED" />
+            <SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="3s" />
+        </Nuggets>
+    </WeaponTemplate>
+	
+	<!-- DBV 152 激光 -->
+    <WeaponTemplate
+		id="AlliedDBV152TargetPainter"
+		AttackRange="300.0"
+		CanFireWhileMoving="true"
+		WeaponSpeed="999999.0"
+		RadiusDamageAffects="ENEMIES"
+		AcceptableAimDelta="20d"
+		ReAcquireDetailType="PER_CLIP"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		RequiredFiringObjectStatus="GENERIC_TOGGLE_STATE"
+		>
+		<FiringDuration
+			MinSeconds="1s"
+			MaxSeconds="1s" />
+		<Nuggets>
+			<!-- for visual display only -->
+			<ActivateLaserNugget
+				Lifetime="1.1s"
+				LaserId="1"/>
+
+      <!-- Normal Attribute Modifier -->
+      <AttributeModifierNugget
+				DamageFXType="ALLIED_PAINTER"
+				AttributeModifierName="AttributeMod_TargetPainted">
+        <ForbiddenUpgrade>Upgrade_AlliedHighTechnology</ForbiddenUpgrade>
+      </AttributeModifierNugget>
+			
+			<!-- Normal Weapon -->
+			<SpecialPowerNugget
+				SpecialPowerTemplate="SpecialPower_PaintTargetTrigger">
+				<ForbiddenUpgrade>Upgrade_AlliedHighTechnology</ForbiddenUpgrade>
+			</SpecialPowerNugget>
+
+      <!-- High Technology Attribute Modifier -->
+      <AttributeModifierNugget
+				DamageFXType="ALLIED_PAINTER"
+				AttributeModifierName="AttributeMod_TargetPainted_HighTechnology">
+        <RequiredUpgrade>Upgrade_AlliedHighTechnology</RequiredUpgrade>      
+    </AttributeModifierNugget>
+			<!-- High Technology Special power weapon -->
+			<SpecialPowerNugget
+				SpecialPowerTemplate="SpecialPower_PaintTargetTrigger_HighTechnology">
+				<RequiredUpgrade>Upgrade_AlliedHighTechnology</RequiredUpgrade>
+			</SpecialPowerNugget>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

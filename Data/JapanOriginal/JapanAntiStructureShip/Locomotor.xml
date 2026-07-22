@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!-- 将军战列舰：航行 -->
+	<LocomotorTemplate
+		id="JapanAntiStructureShipWaterLocomotor"
+		Surfaces="DEEP_WATER"
+		TurnTimeSeconds="3.0s"
+		TurnTimeDamagedSeconds="3.0s"
+		MaxSpeedDamaged="75%"
+		AccelerationSeconds="2.6s"
+		BrakingSeconds="0.01s"
+		SlowTurnRadius="0.0"
+		FastTurnRadius="30.0"
+		MinTurnSpeed="0%"
+		PreferredHeight="0"
+		BehaviorZ="SEA_LEVEL"
+		Appearance="SHIP"
+		ActiveModelConditions="OVER_WATER"
+		ActiveObjectStatus="WATER_LOCOMOTOR_ACTIVE OVER_WATER"
+		ClampOrientationToPathTangent="true"
+		ReorientIfTurnTooSharp="true"
+		TurnThresholdHS="90d"
+		AccelPitchLimit="10d"
+		BounceKick="2d"
+		PitchStiffness="0.2"
+		RollStiffness="0.01"
+		PitchDamping="0.2"
+		RollDamping="0.05"
+		ForwardAccelerationPitchFactor="0.01"
+		LateralAccelerationRollFactor="-0.01"						
+	
+		ElevatorCorrectionDegree="0.02"
+		ElevatorCorrectionRate="0.04"
+		AeleronCorrectionDegree="0.05"
+		AeleronCorrectionRate="0.06"	
+	/>
+	
+		<!-- 将军战列舰：离厂入海 -->
+	<LocomotorTemplate
+		id="JapanAntiStructureShipWaterLocomotor_LeavingFactory"
+		inheritFrom="JapanAntiStructureShipWaterLocomotor" 
+		Surfaces="WATER DEEP_WATER"
+	/>
+	
+		<!-- 将军战列舰：冲撞 -->
+	<LocomotorTemplate
+		id="JapanAntiStructureShipWaterLocomotor_Ramming"
+		Surfaces="DEEP_WATER"
+		TurnTimeSeconds="3.2s"
+		TurnTimeDamagedSeconds="3.2s"
+		AccelerationSeconds="2.01s"
+		MaxSpeedDamaged="75%"
+		BrakingSeconds="1.01s"
+		SlowTurnRadius="30.0"
+		FastTurnRadius="40.0"
+		MinTurnSpeed="0%"
+		PreferredHeight="0"
+		BehaviorZ="SEA_LEVEL"
+		Appearance="SHIP"
+		ActiveModelConditions="OVER_WATER"
+		ActiveObjectStatus="WATER_LOCOMOTOR_ACTIVE OVER_WATER"
+		ClampOrientationToPathTangent="true"
+		ReorientIfTurnTooSharp="true"
+		AccelPitchLimit="10d"
+		BounceKick="2d"
+		PitchStiffness="0.2"
+		RollStiffness="0.01"
+		PitchDamping="0.2"
+		RollDamping="0.05"
+		ForwardAccelerationPitchFactor="0.01"
+		LateralAccelerationRollFactor="-0.01"						
+	
+		ElevatorCorrectionDegree="0.02"
+		ElevatorCorrectionRate="0.04"
+		AeleronCorrectionDegree="0.05"
+		AeleronCorrectionRate="0.06"	
+	/>
+</AssetDeclaration>

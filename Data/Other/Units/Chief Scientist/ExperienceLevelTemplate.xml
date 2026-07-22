@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<Include type="instance" source="DATA:Base/BaseExperienceLevelTemplate.xml" />
+	</Includes>
+	
+	<ExperienceLevelTemplate
+		id="SovietChiefEngineerExperienceLevel_1"
+		inheritFrom="ExperienceLevel_SovietRank1"
+		RequiredExperience="1"
+		ExperienceAward="1500">
+		<Target>SovietChiefEngineer</Target>
+	</ExperienceLevelTemplate>
+	
+	<ExperienceLevelTemplate
+		id="SovietChiefEngineerExperienceLevel_2"
+		inheritFrom="ExperienceLevel_SovietRank2"
+		Prerequisite="SovietChiefEngineerExperienceLevel_1"
+		RequiredExperience="4500"
+		ExperienceAward="3000">
+		<Target>SovietChiefEngineer</Target>
+	</ExperienceLevelTemplate>
+	
+	<ExperienceLevelTemplate
+		id="SovietChiefEngineerExperienceLevel_3"
+		inheritFrom="ExperienceLevel_SovietRank3"
+		Prerequisite="SovietChiefEngineerExperienceLevel_2"
+		RequiredExperience="9000"
+		ExperienceAward="4500">
+		<Target>SovietChiefEngineer</Target>
+	</ExperienceLevelTemplate>
+	
+	<ExperienceLevelTemplate
+		id="SovietChiefEngineerExperienceLevel_4"
+		inheritFrom="ExperienceLevel_SovietRank4"
+		Prerequisite="SovietChiefEngineerExperienceLevel_3"
+		RequiredExperience="13500"
+		ExperienceAward="6000">
+		<Target>SovietChiefEngineer</Target>
+	</ExperienceLevelTemplate>
+</AssetDeclaration>

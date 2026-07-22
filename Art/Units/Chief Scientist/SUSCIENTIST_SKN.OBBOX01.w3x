@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<W3DCollisionBox
+		id="SUSCIENTIST_SKN.OBBOX01"
+		JoypadPickingOnly="false">
+		<Center
+			X="0.000000"
+			Y="0.000000"
+			Z="13.973944" />
+		<Extent
+			X="6.496443"
+			Y="6.496443"
+			Z="13.973944" />
+	</W3DCollisionBox>
+</AssetDeclaration>

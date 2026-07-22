@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	
+	<WeaponTemplate
+		id="JapanInfiltrationShiruken"
+		AttackRange="150.0"
+		MinimumAttackRange="35"
+		WeaponSpeed="400"	
+		AcceptableAimDelta="20d"
+		ClipSize="1"
+		AutoReloadsClip="AUTO"
+		CanFireWhileMoving="true"
+		FireSound="JAP_Shinobi_WeaponFire_ThrowingStar"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND"
+		RadiusDamageAffects="ENEMIES"		
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		FinishAttackOnceStarted="true"
+		ShouldPlayUnderAttackEvaEvent="false"
+		ShouldPlayTargetDeadEvaEvent="false">
+		<PreAttackDelay
+			MinSeconds="0.2s"
+			MaxSeconds="0.2s" />
+		<FiringDuration
+			MinSeconds="0.8s"
+			MaxSeconds="0.8s" />
+		<ClipReloadTime
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<Nuggets>
+			<ProjectileNugget
+				id="Default_Nugget"
+				WarheadTemplate="JapanShurikenProjectileWarhead"
+				ProjectileTemplate="JapanShurikenProjectile">
+					<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="JapanShurikenProjectile_Veteran"/>
+			</ProjectileNugget>
+		</Nuggets>
+    </WeaponTemplate>
+	<WeaponTemplate
+		id="JapanShurikenProjectileWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+        Flags="NOT_ATTRACTED_BY_MAGNETS"
+		ShouldPlayTargetDeadEvaEvent="false"
+		>
+		<Nuggets>
+			<DamageNugget
+				id="DefaultDamageNugget"
+				Damage="500.0"
+				Radius="0.0"
+				DamageFXType="JAPAN_SHIRUKEN" 
+				DamageType="SNIPER"
+				DeathType="NORMAL" >				
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	<WeaponTemplate
+		id="JapanInfiltrationShirukenGarrison"
+		AttackRange="150.0"
+		WeaponSpeed="400"	
+		AcceptableAimDelta="20d"
+		ClipSize="1"
+		AutoReloadsClip="AUTO"
+		CanFireWhileMoving="true"
+		FireSound="JAP_Shinobi_WeaponFire_ThrowingStar"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND"
+		RadiusDamageAffects="ENEMIES"		
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		FinishAttackOnceStarted="true"
+		ShouldPlayUnderAttackEvaEvent="false"
+		ShouldPlayTargetDeadEvaEvent="false">
+		<PreAttackDelay
+			MinSeconds="0.2s"
+			MaxSeconds="0.2s" />
+		<FiringDuration
+			MinSeconds="0.8s"
+			MaxSeconds="0.8s" />
+		<ClipReloadTime
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<Nuggets>
+			<ProjectileNugget
+				id="Default_Nugget"
+				WarheadTemplate="JapanShurikenProjectileWarhead"
+				ProjectileTemplate="JapanShurikenProjectile">
+					<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="JapanShurikenProjectile_Veteran"/>
+			</ProjectileNugget>
+		</Nuggets>
+    </WeaponTemplate>
+
+
+	<WeaponTemplate
+		id="JapanInfiltrationNinjaSword"
+		AttackRange="25.0"
+		WeaponSpeed="125"
+		RadiusDamageAffects="ENEMIES"
+    FireFX="FX_NinjaSword" 
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		ClipSize="1"
+		AcceptableAimDelta="2d"
+		FinishAttackOnceStarted="true"
+		ShouldPlayUnderAttackEvaEvent="false"
+		ShouldPlayTargetDeadEvaEvent="false">
+		<FiringDuration
+			MinSeconds="0.9s"
+			MaxSeconds="0.9s" />
+		<ClipReloadTime
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="500.0"
+				Radius="0.0"
+				DelayTimeSeconds="0.4s"
+				DamageType="MELEE"
+				DamageFXType="JAPAN_BONZAI" 
+				DeathType="STABBED">
+				<SpecialObjectFilter
+					   Rule="ALL"
+					   Exclude="STRUCTURE VEHICLE AIRCRAFT">
+					<ExcludeThing>SovietScoutVehicle</ExcludeThing>
+				</SpecialObjectFilter>
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

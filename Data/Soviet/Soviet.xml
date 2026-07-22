@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<Include type="all" source="Infantry/Desolator.xml" />
+		<Include type="all" source="Infantry/Mortar Cycle.xml" />
+		<Include type="all" source="Infantry/Natasha.xml" />
+		<Include type="all" source="Infantry/War Bear.xml" />
+		
+		<Include type="all" source="Vehicle/Hammer Tank.xml" />
+		<Include type="all" source="Vehicle/Reaper.xml" />
+		<Include type="all" source="Vehicle/Grinder.xml" />
+		<Include type="all" source="Vehicle/Terror Drone.xml" />
+	</Includes>
+</AssetDeclaration>

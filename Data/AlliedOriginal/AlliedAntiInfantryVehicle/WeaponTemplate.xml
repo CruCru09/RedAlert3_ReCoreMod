@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- 激流ACV 机枪武器 -->
+	<WeaponTemplate
+		id="AlliedAntiInfantryVehicleChaingun"
+		FireSoundPerClip="ALL_ACVRiptide_MGFire"
+		FireFX="FX_MuzzleSovietSickle"
+		FireVeteranFX="FX_MuzzleSovietSickle"
+		AttackRange="150.0"
+		WeaponSpeed="999999.0"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		CanFireWhileMoving="true"
+		ClipSize="5"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		ReAcquireDetailType="PER_CLIP">
+		<FiringDuration
+			MinSeconds="0.2s"
+			MaxSeconds="0.2s" />
+		<ClipReloadTime
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="8.0"
+				Radius="0.0"
+				DamageType="AUTO_CANNON"
+                DamageFXType="SOVIET_AK47" 
+				DeathType="NORMAL">
+		<DamageScalarDetails Scalar= "125%">
+					<Filter
+					Rule="NONE">
+						<IncludeThing>AlliedAntiInfantryInfantry</IncludeThing>
+					</Filter>		
+					</DamageScalarDetails>
+				</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 激流ACV 鱼雷发射器 -->
+	<WeaponTemplate
+		id="AlliedAntiInfantryVehicleTorpedoLauncher"
+		AttackRange="150.0"
+		WeaponSpeed="250"
+		FireSound="ALL_ACVRiptide_TorpedoFire"
+		CanFireWhileMoving="true"
+		ClipSize="1"
+		AcceptableAimDelta="30d"
+        Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_WATER ANTI_SUBMERGED ANTI_STRUCTURE"
+		ForbiddenAntiMask="ANTI_GROUND">
+		<FiringDuration
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<ClipReloadTime
+			MinSeconds="2s"
+			MaxSeconds="2s" />
+		<Nuggets>
+			<ProjectileNugget
+				id="AlliedAntiInfantryVehicleTorpedoLauncherProjectileNugget"
+				ProjectileTemplate="AlliedAntiInfantryVehicleTorpedoProjectile"
+				WarheadTemplate="AlliedAntiInfantryVehicleTorpedoWarhead">
+        		<VeterancyProjectiles
+          			VeterancyLevel="HEROIC"
+          			ProjectileTemplate="AlliedAntiInfantryVehicleTorpedoProjectile"/>
+      		</ProjectileNugget>
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 激流ACV 鱼雷发射器用于桥梁 -->
+	<!-- allows torpedos to be launched at bridges, which are ground structures -->
+	<WeaponTemplate
+		id="AlliedAntiInfantryVehicleTorpedoLauncherForBridges"	
+		inheritFrom="AlliedAntiInfantryVehicleTorpedoLauncher"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE"
+		ForbiddenAntiMask="ANTI_SUBMERGED">
+		<Nuggets>
+			<ProjectileNugget
+				id="AlliedAntiInfantryVehicleTorpedoLauncherProjectileNugget">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="BRIDGE_SEGMENT BRIDGE" />
+      		</ProjectileNugget>				
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 激流ACV 鱼雷弹头 -->
+	<WeaponTemplate
+		id="AlliedAntiInfantryVehicleTorpedoWarhead"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_WATER ANTI_SUBMERGED ANTI_STRUCTURE"
+        Flags="NOT_ATTRACTED_BY_MAGNETS" >
+		<Nuggets>
+			<DamageNugget
+				Damage="40.0"
+				Radius="15.0" 
+				DamageType="CONCUSSIVE"
+				DeathType="EXPLODED" />
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

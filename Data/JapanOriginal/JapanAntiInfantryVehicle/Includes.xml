@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 机甲天狗/喷气天狗 GameObject -->
+		<Include type="all" source="JapanAntiInfantryVehicle.xml" />
+		
+		<!-- 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+	</Includes>
+</AssetDeclaration>

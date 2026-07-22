@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<W3DAnimation id="ALLIEDANTIVEHICLEVEHICLETECH1_HITB" Hierarchy="ALLIEDANTIVEHICLEVEHICLETECH1_SKL" NumFrames="21" FrameRate="30">
+		<Channels>
+			<ChannelQuaternion Pivot="1" Type="Orientation" FirstFrame="1">
+				<Frame X="-0.000000" Y="-0.015280" Z="-0.000000" W="0.999883"/>
+				<Frame X="-0.000000" Y="-0.024005" Z="-0.000000" W="0.999712"/>
+				<Frame X="-0.000000" Y="-0.032728" Z="-0.000000" W="0.999464"/>
+				<Frame X="-0.000000" Y="-0.041449" Z="-0.000000" W="0.999141"/>
+				<Frame X="-0.000000" Y="-0.050166" Z="-0.000000" W="0.998741"/>
+				<Frame X="-0.000000" Y="-0.041449" Z="-0.000000" W="0.999141"/>
+				<Frame X="-0.000000" Y="-0.032728" Z="-0.000000" W="0.999464"/>
+				<Frame X="-0.000000" Y="-0.024005" Z="-0.000000" W="0.999712"/>
+				<Frame X="-0.000000" Y="-0.015280" Z="-0.000000" W="0.999883"/>
+				<Frame X="-0.000000" Y="-0.006554" Z="-0.000000" W="0.999979"/>
+				<Frame X="-0.000000" Y="0.002173" Z="-0.000000" W="0.999998"/>
+				<Frame X="-0.000000" Y="0.010899" Z="-0.000000" W="0.999941"/>
+				<Frame X="-0.000000" Y="0.019625" Z="-0.000000" W="0.999807"/>
+				<Frame X="-0.000000" Y="0.028349" Z="-0.000000" W="0.999598"/>
+				<Frame X="-0.000000" Y="0.037071" Z="-0.000000" W="0.999313"/>
+				<Frame X="-0.000000" Y="0.028349" Z="-0.000000" W="0.999598"/>
+				<Frame X="-0.000000" Y="0.019625" Z="-0.000000" W="0.999807"/>
+				<Frame X="-0.000000" Y="0.010899" Z="-0.000000" W="0.999941"/>
+				<Frame X="-0.000000" Y="0.002173" Z="-0.000000" W="0.999998"/>
+				<Frame X="-0.000000" Y="-0.006554" Z="-0.000000" W="0.999979"/>
+			</ChannelQuaternion>
+		</Channels>
+	</W3DAnimation>
+</AssetDeclaration>

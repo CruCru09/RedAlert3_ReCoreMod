@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include type="instance" source="DATA:Base/BaseMissionEvaDialogue.xml" />
+		<Include type="instance" source="DATA:SageXml/Sounds/BaseSoundEffect.xml" />
+	</Includes>
+	
+		<!-- 火炮开火音效 -->
+	<AudioEvent
+	id="Event_ArtilleryFireFX_MS"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="=$WEAPON_FIRE + 80"
+	VolumeShift="-5"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="INTERRUPT"
+	Priority="HIGH"
+	SubmixSlider="SOUNDFX">
+	<NonInterruptibleTime Low="0.0s" High="0.9s" />
+	<PitchShift
+	Low="5"
+	High="5" />
+		<Sound>ArtilleryFire01</Sound>
+		<Sound>ArtilleryFire02</Sound>
+		<Sound>ArtilleryFire03</Sound>
+		<Sound>ArtilleryFire04</Sound>
+	</AudioEvent>
+	
+		<!-- 火炮炮弹爆炸音效 -->
+	<AudioEvent
+	id="Event_ArtilleryExplosionFX_MS"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="110"
+	VolumeShift="-5"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="INTERRUPT"
+	Priority="HIGH"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="5"
+	High="5" />
+		<Sound>ArtilleryExplosion01</Sound>
+		<Sound>ArtilleryExplosion02</Sound>
+	</AudioEvent>
+	
+		<!-- 炮弹击中音效 -->
+	<AudioEvent
+	id="Event_VehicleDamageFX_MS"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="140"
+	VolumeShift="-5"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="INTERRUPT"
+	Priority="HIGH"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="5"
+	High="5" />
+		<Sound>105mmShell_HitA_MS</Sound>
+		<Sound>105mmShell_HitB</Sound> 
+		<Sound>105mmShell_HitC</Sound>
+	</AudioEvent>
+	
+		<!-- 炮弹击中建筑音效 -->
+	<AudioEvent
+	id="Event_StructureDamageFX_MS"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="110"
+	VolumeShift="-5"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="INTERRUPT"
+	Priority="HIGH"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="5"
+	High="5" />
+		<Sound>Shell_Explosion01</Sound>
+	</AudioEvent>
+	
+		<!-- 坦克爆炸音效 -->
+	<AudioEvent
+	id="Event_TankExplosion_MS"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="110"
+	VolumeShift="-5"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="INTERRUPT"
+	Priority="HIGH"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="5"
+	High="5" />
+		<Sound>TankExplosion_A</Sound>
+	</AudioEvent>
+	
+		<!-- 炮弹击中地面音效 -->
+	<AudioEvent
+	id="Event_ShellsHitGround_MS"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="110"
+	VolumeShift="-5"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="INTERRUPT"
+	Priority="HIGH"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="5"
+	High="5" />
+		<Sound>ShellsHitGround01</Sound>
+		<Sound>ShellsHitGround02</Sound>
+		<Sound>ShellsHitGround03</Sound>
+	</AudioEvent>
+	
+		<!-- 雷达锁定Beep -->
+	<AudioEvent
+	id="Event_RadarLockBeep_MS"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="110"
+	VolumeShift="-10"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="LOOP ALLOW_KILL_MID_FILE"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="5"
+	High="5" />
+		<Sound>RadarLockBeep</Sound>
+	</AudioEvent>
+	
+		<!-- 中口径开火音效 -->
+	<AudioEvent
+	id="Event_MediumCaliberFireFX_MS"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="=$WEAPON_FIRE + 80"
+	VolumeShift="-5"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="INTERRUPT"
+	Priority="HIGH"
+	SubmixSlider="SOUNDFX">
+	<NonInterruptibleTime Low="0.0s" High="1.5s" />
+	<PitchShift
+	Low="5"
+	High="5" />
+		<Sound>MediumCaliberFire</Sound>
+	</AudioEvent>
+	
+		<!-- 183口径开火音效 -->
+	<AudioEvent
+	id="Event_183CaliberFireFX_MS"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="=$WEAPON_FIRE + 80"
+	VolumeShift="-5"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="INTERRUPT"
+	Priority="HIGH"
+	SubmixSlider="SOUNDFX">
+	<NonInterruptibleTime Low="0.0s" High="1.5s" />
+	<PitchShift
+	Low="5"
+	High="5" />
+		<Sound>183CaliberFire</Sound>
+	</AudioEvent>
+	
+		<!-- 坦克引擎怠速音效 -->
+	<AudioEvent
+	id="Event_TankEngineIdle_MS"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="80"
+	VolumeShift="-5"
+	MinRange="100"
+	MaxRange="300"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="LOOP FADE_ON_KILL FADE_ON_START"
+	Priority="LOWEST"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="5"
+	High="5" />
+		<Sound>TankEngineIdle</Sound>
+	</AudioEvent>
+	
+		<!-- 坦克移动引擎音效 -->
+	<AudioEvent
+	id="Event_TankEngineMoveLoop_MS"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="110"
+	VolumeShift="-5"
+	MinRange="100"
+	MaxRange="700"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="LOOP FADE_ON_KILL FADE_ON_START"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="5"
+	High="5" />
+		<Sound>TankEngineMoveLoop</Sound>
+	</AudioEvent>
+	
+		<!-- 飞机引擎音效 -->
+	<AudioEvent
+	id="Event_FighterEngineLoop_MS"
+	inheritFrom="AudioEvent:BaseSoundEffect"
+	Volume="105"
+	VolumeShift="-5"
+	MinRange="100"
+	MaxRange="1100"
+	Limit="3"
+	Type="WORLD SHROUDED EVERYONE"
+	Control="LOOP FADE_ON_KILL FADE_ON_START"
+	SubmixSlider="SOUNDFX">
+	<PitchShift
+	Low="5"
+	High="5" />
+		<Sound>FighterEngineLoop</Sound>
+	</AudioEvent>
+</AssetDeclaration>

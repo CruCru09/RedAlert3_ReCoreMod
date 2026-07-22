@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<Include type="all" source="Infantry/Archer Maiden.xml" />
+		<Include type="all" source="Infantry/Burst Drone.xml" />
+		<Include type="all" source="Infantry/Rocket Angel.xml" />
+		<Include type="all" source="Infantry/Yuriko.xml" />
+		<Include type="all" source="Infantry/Shinobi.xml" />
+
+		<Include type="all" source="Vehicle/Steel Ronin.xml" />
+		<Include type="all" source="Vehicle/Giga-Fortress.xml" />
+		<Include type="all" source="Vehicle/Giga-Fortress Core.xml" />
+	</Includes>
+</AssetDeclaration>

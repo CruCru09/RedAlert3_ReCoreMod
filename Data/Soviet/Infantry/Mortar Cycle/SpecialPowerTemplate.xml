@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<SpecialPowerTemplate
+		id="SpecialPower_ToggleSovietMortarcycle"
+		TargetType="NONE"
+		ReloadTime="2s"
+		PreventConditions="UNDER_FROZEN"
+		WaypointModeTerminal="false" />
+</AssetDeclaration>

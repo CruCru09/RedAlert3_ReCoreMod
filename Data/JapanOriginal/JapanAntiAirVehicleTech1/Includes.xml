@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 打击者-VX/直升机-VX GameObject -->
+		<Include type="all" source="JapanAntiAirVehicleTech1.xml" />
+		
+		<!-- 打击者-VX/直升机-VX 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- 打击者-VX/直升机-VX 抛射体 -->
+		<Include type="all" source="JapanAntiAirVehicleTech1MissileProjectile.xml" />
+		
+		<!-- 打击者-VX/直升机-VX Air抛射体 防空 -->
+		<Include type="all" source="JapanAntiAirVehicleTech1AirMissileProjectile.xml" />
+		
+		<!-- 打击者-VX/直升机-VX Submarine抛射体 反潜 -->
+		<Include type="all" source="JapanAntiAirVehicleTech1AirMissileSubmarineProjectile.xml" />
+	</Includes>
+</AssetDeclaration>

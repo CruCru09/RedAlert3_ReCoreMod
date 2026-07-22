@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- ACV 模型 -->
+		<Include type="all" source="Art/AlliedAntiInfantryVehicle_SKN.w3x" />
+		
+		<!-- ACV 盟军鱼雷模型 -->
+		<Include type="all" source="Art/AP_Torpedo.w3x" />
+		
+		<!-- ACV 鱼雷发射动画 -->
+		<Include type="all" source="Art/AlliedAntiInfantryVehicle_FireTorpedo.w3x" />
+		
+		<!-- ACV SKL骨骼 -->
+		<Include type="all" source="Art/AlliedAntiInfantryVehicle_SKL.w3x" />
+		
+		<!-- ACV GameObject -->
+		<Include type="all" source="AlliedAntiInfantryVehicle.xml" />
+		
+		<!-- ACV 鱼雷抛射体 -->
+		<Include type="all" source="AlliedAntiInfantryVehicleTorpedoProjectile.xml" />
+		
+		<!-- ACV 武器Template -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- ACV 移动Locomotor -->
+		<Include type="all" source="Locomotor.xml" />
+	</Includes>
+</AssetDeclaration>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 迅雷运输载具 GameObject -->
+		<Include type="all" source="JapanLightTransportVehicle.xml" />
+	</Includes>
+</AssetDeclaration>

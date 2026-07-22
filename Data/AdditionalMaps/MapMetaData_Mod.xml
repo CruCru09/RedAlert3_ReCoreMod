@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?> 
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+        <Tags></Tags>
+	<Includes>
+		<!-- GLOBAL DATA OVERRIDES -->
+		<Include type="all" source="CameraSettings.xml" /> 
+		<Include type="all" source="QuickChatMessages.xml" /> 
+		<Include type="all" source="QuickChatSettings.xml" /> 
+		<Include type="all" source="Voice.xml" /> 
+		<Include type="all" source="AudioFile.xml" />
+		
+		<!-- Mod specific -->
+		<Include type="all" source="Global/Specific.xml" />
+		
+		<!-- Common used -->
+		<Include type="all" source="Global/Common.xml" />
+	</Includes>
+	<MpGameRules
+		id="TheMpGameRules">
+		<SkirmishStartCash
+			LoCash="5000"
+			HiCash="1000000"
+			ChoiceStepAmount="5000"
+			DefaultChoiceIndex="2"/>
+	</MpGameRules>
+</AssetDeclaration>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!-- 航空母舰：航行 -->
+	<LocomotorTemplate
+		id="AlliedAntiStructureShipWaterLocomotor"
+		Surfaces="DEEP_WATER"
+		TurnTimeSeconds="3.6s"
+		TurnTimeDamagedSeconds="3.6s"
+		MaxSpeedDamaged="75%"
+		AccelerationSeconds="2.5s"
+		BrakingSeconds="0.01s"
+		SlowTurnRadius="0.0"
+		FastTurnRadius="30.0"
+		TurnThresholdHS="90d"
+		MinTurnSpeed="10%"
+		PreferredHeight="0"
+		BehaviorZ="SEA_LEVEL"
+		Appearance="SHIP"
+		ClampOrientationToPathTangent="true"
+		ReorientIfTurnTooSharp="true"
+		AccelPitchLimit="0.3r"
+		RollStiffness="0.3"
+		RollDamping="0.3"
+		PitchStiffness="0.2"
+		PitchDamping="0.2"
+		ActiveModelConditions="OVER_WATER"
+		ActiveObjectStatus="WATER_LOCOMOTOR_ACTIVE OVER_WATER"
+		ElevatorCorrectionDegree="0.04"
+		ElevatorCorrectionRate="0.01"
+		AeleronCorrectionDegree="0.04"
+		AeleronCorrectionRate="0.04"
+	/>
+		
+		<!-- 航空母舰：离厂入海 -->
+	<LocomotorTemplate
+		id="AlliedAntiStructureShipWaterLocomotor_LeavingFactory"
+		inheritFrom="AlliedAntiStructureShipWaterLocomotor"
+		Surfaces="WATER DEEP_WATER"/>
+
+		<!-- 航空母舰无人机 -->
+	<LocomotorTemplate
+		id="AlliedAttackDroneLocomotor"
+		Surfaces="AIR"
+		TurnTimeSeconds="0.6s"
+		TurnTimeDamagedSeconds="1.0s"
+		AccelerationSeconds="0.06s"
+		BrakingSeconds="0.06s"
+		Lift="220%"
+		LiftDamaged="80%"
+		SlowTurnRadius="30.0"
+		FastTurnRadius="40.0"
+		MinTurnSpeed="20%"
+		PreferredHeight="80"
+		PreferredHeightDamping=".1"
+		PreferredHeightPitchingEpsilon="9"
+		LookAheadMult="2.0"
+		AllowMotiveForceWhileAirborne="true"
+		BehaviorZ="SURFACE_RELATIVE_HEIGHT"
+		Appearance="WINGS"
+
+		MinRandomTurnRadiusScale="0.6"
+		MaxRandomTurnRadiusScale="1.7"
+
+		AttackPathTrailDistanceMinScale="0.8"
+		AttackPathTrailDistanceMaxScale="1.2"
+		
+		PitchStiffness="0.5"
+		RollStiffness="0.1"
+		PitchDamping="0.9"
+		RollDamping="0.9"
+		ForwardVelocityPitchFactor="-0.4"
+		LateralVelocityRollFactor="-0.3"
+		Apply2DFrictionWhenAirborne="true"
+		AirborneTargetingHeight="30"
+		LocomotorWorksWhenDead="true"
+		
+		TakeOffAndLandingSpeed="20.0"
+		TakeOffAndLandingSlowDownDelta="25.0"
+		TakeOffAndLandingSlowDownTime=".1s"
+
+		AttackPathTrailDistance="200"
+		RudderCorrectionDegree="0.169"
+		RudderCorrectionRate="0.027"
+		ElevatorCorrectionDegree="0.103"
+		ElevatorCorrectionRate="0.016"
+		ClampOrientationToPathTangent="true"
+		ReorientIfTurnTooSharp="true" />
+</AssetDeclaration>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0"?>
+<BinaryAssetBuilderProject xmlns="urn:xmlns:ea.com:babproject">
+  <Stream Source="E:\RA3Mode\RA3 MODSDK-X\Mods\ReCore\data\mod.xml">
+    <Configuration Name="" Default="true">
+      <StreamReference ReferenceName="audio.xml" ReferenceManifest="E:\RA3Mode\RA3 MODSDK-X\BuiltMods\sagexml\audio.manifest" ReferenceConfiguration="" />
+      <StreamReference ReferenceName="global.xml" ReferenceManifest="E:\RA3Mode\RA3 MODSDK-X\BuiltMods\sagexml\global.manifest" ReferenceConfiguration="" />
+      <StreamReference ReferenceName="static.xml" ReferenceManifest="E:\RA3Mode\RA3 MODSDK-X\BuiltMods\sagexml\static.manifest" ReferenceConfiguration="" />
+    </Configuration>
+  </Stream>
+  <Stream Source="E:\RA3Mode\RA3 MODSDK-X\Mods\ReCore\data\aptui\fe_shared_mainMenuLib.xml">
+    <Configuration Name="" />
+  </Stream>
+  <Stream Source="E:\RA3Mode\RA3 MODSDK-X\Mods\ReCore\data\aptui\igm_pauseMenu.xml">
+    <Configuration Name="" />
+  </Stream>
+  <Stream Source="E:\RA3Mode\RA3 MODSDK-X\Mods\ReCore\data\aptui\TacticalHUDBuildQueuePage.xml">
+    <Configuration Name="" />
+  </Stream>
+  <Stream Source="E:\RA3Mode\RA3 MODSDK-X\Mods\ReCore\data\aptui\TacticalHUDCommandListBox.xml">
+    <Configuration Name="" />
+  </Stream>
+  <Stream Source="E:\RA3Mode\RA3 MODSDK-X\Mods\ReCore\data\aptui\TacticalHUDMainCommandBar.xml">
+    <Configuration Name="" />
+  </Stream>
+  <Stream Source="E:\RA3Mode\RA3 MODSDK-X\Mods\ReCore\data\aptui\TacticalHUDSelectionDetails.xml">
+    <Configuration Name="" />
+  </Stream>
+  <Stream Source="E:\RA3Mode\RA3 MODSDK-X\Mods\ReCore\data\aptui\TacticalHUDSelectionRefinementPage.xml">
+    <Configuration Name="" />
+  </Stream>
+  <Stream Source="E:\RA3Mode\RA3 MODSDK-X\Mods\ReCore\data\aptui\VerticalScrollBar.xml">
+    <Configuration Name="" />
+  </Stream>
+</BinaryAssetBuilderProject>

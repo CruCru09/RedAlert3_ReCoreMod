@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include
+			type="all"
+			source="DATA:GlobalData/GlobalDefines.xml" />
+	</Includes>
+	
+	<WeaponTemplate
+		id="JapanBaseDefenseGunAir"
+		AttackRange="300.0"
+		WeaponSpeed="200"
+		MinWeaponSpeed="300"
+		MaxWeaponSpeed="310"
+		FireSound="JAP_DefenderVX_MissileFire"
+		FireFX="FX_Japan_DefenderVX_Fire"
+		FireVeteranFX="FX_Japan_DefenderVX_Fire"
+		AcceptableAimDelta="20d"
+		ClipSize="=$UNLIMITED_CLIP_SIZE"
+		ReAcquireDetailType="PER_ATTACK"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="true"
+		VirtualDamage="SHARE"
+		RequiredAntiMask="ANTI_AIRBORNE_INFANTRY ANTI_AIRBORNE_VEHICLE">
+		<FiringDuration
+			MinSeconds=".2s"
+			MaxSeconds=".2s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="JapanAntiAirVehicleTech1AirMissileProjectile"
+				WarheadTemplate="JapanBaseDefenseMissilePodProjectileWarhead">
+        <VeterancyProjectiles
+          VeterancyLevel="HEROIC"
+          ProjectileTemplate="JapanAntiAirVehicleTech1MissileProjectile_Veteran"/>
+			</ProjectileNugget>
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="1.0s" />
+			<InformTargetNugget
+				 MaxTimeToImpactFudgeFactor="1.6" />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<WeaponTemplate
+		id="JapanBaseDefenseMissilePodProjectileWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"        
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY" >
+		<Nuggets>
+			<DamageNugget
+				Damage="20.0"
+				Radius="10.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="ROCKET"
+				DamageFXType="JAPAN_MISSILE"
+				DeathType="EXPLODED" />
+     	<SuppressionNugget
+				Radius="20.0"
+				Suppression="2"
+				DurationSeconds="3s" />
+		</Nuggets>
+		
+	</WeaponTemplate>
+</AssetDeclaration>

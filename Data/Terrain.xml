@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<TerrainAssetCollection
+		id="TerrainAssetNewTextures">
+		
+	<!-- Red Alert 3 New Textures -->
+
+		<!-- SandStone textures -->
+		<TerrainAsset
+			id="SandStone01"
+			Class="Dirt"
+			WBFolder="SandStone"
+			Texture="SandStone01.tga"
+			BumpTexture="SandStone01_NRM.tga"
+			/>
+			
+		<TerrainAsset
+			id="SandStone02"
+			Class="Dirt"
+			WBFolder="SandStone"
+			Texture="SandStone02.tga"
+			BumpTexture="SandStone02_NRM.tga"
+			/>
+			
+		<TerrainAsset
+			id="SandStone03"
+			Class="Dirt"
+			WBFolder="SandStone"
+			Texture="SandStone03.tga"
+			BumpTexture="SandStone03_NRM.tga"
+			/>
+			
+		<TerrainAsset
+			id="SandStone04"
+			Class="Dirt"
+			WBFolder="SandStone"
+			Texture="SandStone04.tga"
+			BumpTexture="SandStone04_NRM.tga"
+			/>
+			
+		<TerrainAsset
+			id="SandStone05"
+			Class="Dirt"
+			WBFolder="SandStone"
+			Texture="SandStone05.tga"
+			BumpTexture="SandStone05_NRM.tga"
+			/>
+			
+		<TerrainAsset
+			id="MountainSandStone01"
+			Class="Dirt"
+			WBFolder="SandStone"
+			Texture="MountainSandStone01.tga"
+			BumpTexture="MountainSandStone01_NRM.tga"
+			/>
+			
+		<TerrainAsset
+			id="MountainSandStone02"
+			Class="Dirt"
+			WBFolder="SandStone"
+			Texture="MountainSandStone02.tga"
+			BumpTexture="MountainSandStone02_NRM.tga"
+			/>
+			
+		<!-- Eclipse textures -->
+			<TerrainAsset id="Dirt01" Class="Dirt" WBFolder="Eclipse" Texture="TDirt01.tga" BumpTexture="TDirt01_NRM.tga" />
+			<TerrainAsset id="Grass05" Class="Grass" WBFolder="Eclipse" Texture="TGrass05.tga" BumpTexture="TGrass05_NRM.tga" />
+			<TerrainAsset id="Dirt02" Class="Dirt" WBFolder="Eclipse" Texture="TDirt02.tga" BumpTexture="TDirt02_NRM.tga" />
+	</TerrainAssetCollection>		
+</AssetDeclaration>

@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 突袭驱逐舰 模型 -->
+		<Include type="all" source="Art/AlliedAntiNavyShipTech1_SKN.w3x" />
+		
+		<!-- 突袭驱逐舰 履带动画 -->
+		<Include type="all" source="Art/AlliedAntiNavyShipTech1_TRANS.w3x" />
+		
+		<!-- 突袭驱逐舰 SKL骨骼 -->
+		<Include type="all" source="Art/AlliedAntiNavyShipTech1_SKL.w3x" />
+		
+		<!-- 突袭驱逐舰 FP陆地 -->
+		<Include type="all" source="Art/AlliedAntiNavyShipTech1_LandFP.w3x" />
+		
+		<!-- 突袭驱逐舰 FP水上 -->
+		<Include type="all" source="Art/AlliedAntiNavyShipTech1_WaterFP.w3x" />
+		
+		<!-- 突袭驱逐舰 整体崩溃 -->
+		<Include type="all" source="AlliedAntiNavyShipTech1_Collapse_Whole.xml" />
+		
+		<!-- 突袭驱逐舰 GameObject -->
+		<Include type="all" source="AlliedAntiNavyShipTech1.xml" />
+		
+		<!-- 突袭驱逐舰 主炮抛射体 -->
+		<Include type="all" source="AlliedAntiNavyShipTech1CannonProjectile.xml" />
+		
+		<!-- 突袭驱逐舰 深水炸弹抛射体 -->
+		<Include type="all" source="AlliedAntiNavyShipTech1DepthChargeProjectile.xml" />
+		
+		<!-- 突袭驱逐舰 武器Template -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- 突袭驱逐舰 移动Locomotor -->
+		<Include type="all" source="Locomotor.xml" />
+	</Includes>
+</AssetDeclaration>

@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Tags></Tags>
+	<Includes>
+		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" /> 
+		<!-- Base Object -->
+		<Include type="instance" source="DATA:BaseObjects/BaseVehicle.xml" />
+	</Includes>
+	<GameObject
+		id="MR_PoliceCar01"
+		inheritFrom="BaseVehicle"
+		SelectPortrait="Portrait_PresidentLimo"
+		ButtonImage="Button_PresidentLimo"
+		Side="Civilian"
+		BuildTime="5"
+		CommandSet="AlliedAntiStructureVehicleCommandSet"
+		KindOf="SELECTABLE CAN_ATTACK CAN_CAST_REFLECTIONS SCORE VEHICLE CAN_BE_FAVORITE_UNIT"
+		EditorSorting="DESTRUCTIBLE_PROPS"
+		Browser="REGION Mount_Rushmore_MR DESTRUCTIBLE_PROPS"
+		EditorName="MR_PoliceCar01"
+		Description="DESC:MR_PoliceCar"
+		TypeDescription="TYPE:MR_PoliceCar">
+		<DisplayName
+			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:MR_PoliceCar</DisplayName>
+		<ObjectResourceInfo>
+			<BuildCost Account="=$ACCOUNT_ORE" Amount="300"/>
+		</ObjectResourceInfo>
+		<ArmorSet
+			Armor="Civilian_Vehicle"
+			DamageFX="VehicleDamageFX" />
+		<LocomotorSet
+			Locomotor="CivilianAutoLocomotor"
+			Condition="NORMAL"
+			Speed="120.0" />
+		<SkirmishAIInformation
+			UnitBuilderStandardCombatUnit="false" />
+		<Draws>
+			<TruckDraw
+				id="ModuleTag_Draw"
+				LeftFrontTireBone="WheelLeftA"
+				RightFrontTireBone="WheelRightA"
+				LeftFrontTireBone2="WheelLeftB"
+				RightFrontTireBone2="WheelRightB"
+				
+				OkToChangeModelColor="true"
+				InitialRecoilSpeed="0.1"
+				MaxRecoilDistance="0.1"
+				RecoilDamping="2.0"
+				RecoilSettleSpeed="3.0">
+				
+					<TreadTerrainParticles>DefaultTankTerrainParticleMapping</TreadTerrainParticles>
+				
+			<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+				<Model
+					Name="MR_PoliceCar01_SKN" />
+			</ModelConditionState>
+			
+			<AnimationState
+					ConditionsYes="FORMATION_PREVIEW"
+					ParseCondStateType="PARSE_NORMAL">
+					<Script>
+						CurDrawableHideSubObjectPermanently("TurnSignalA")
+						CurDrawableHideSubObjectPermanently("TurnSignalB")
+						CurDrawableHideSubObjectPermanently("TailLight")
+					</Script>
+			</AnimationState>
+			
+		<!-- 转向灯 -->
+			<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="TURN_LEFT" >
+					<Script>
+						CurDrawableShowSubObjectPermanently("TurnSignalA")
+						CurDrawableHideSubObjectPermanently("TurnSignalB")
+						CurDrawableHideSubObjectPermanently("TailLight")
+					</Script>
+			</AnimationState>
+			
+			<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="TURN_RIGHT" >
+					<Script>
+						CurDrawableShowSubObjectPermanently("TurnSignalB")
+						CurDrawableHideSubObjectPermanently("TurnSignalA")
+						CurDrawableHideSubObjectPermanently("TailLight")
+					</Script>
+			</AnimationState>
+			
+		<!-- 刹车灯 -->
+			<AnimationState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="DECELERATE" >
+					<Script>
+						CurDrawableShowSubObjectPermanently(TailLight)
+						CurDrawableHideSubObjectPermanently("TurnSignalA")
+						CurDrawableHideSubObjectPermanently("TurnSignalB")
+					</Script>
+			</AnimationState>
+			
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="REALLYDAMAGED">
+					<Model
+						Name="MR_PoliceCar01_SKN" />
+					<Texture
+						Original="MR_Auto01"
+						New="MR_Auto01_D" />
+					<ParticleSysBone
+						BoneName="Bone_Damage_01"
+						FXParticleSystemTemplate="VehicleDamageSmoke"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="Bone_Damage_01"
+						FXParticleSystemTemplate="VehicleDamageFire"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="Bone_Damage_01"
+						FXParticleSystemTemplate="VehicleDamageFire02"
+						FollowBone="true" />
+				</ModelConditionState>
+			</TruckDraw>
+			
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_HeadLightL"
+				AttachToBoneInAnotherModule="HeadLightA"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="" />
+				</ModelConditionState>
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="NIGHT">
+					<Model
+						Name="EX_Headlights" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+			
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_HeadLightR"
+				AttachToBoneInAnotherModule="HeadLightB"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="" />
+				</ModelConditionState>
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="NIGHT">
+					<Model
+						Name="EX_Headlights" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+		</Draws>
+		
+		<Behaviors>
+			<Physics
+				id="ModuleTag_Physics" />
+			<CreateObjectDie
+				id="ModuleTag_CreateObjectDie"
+				CreationList="MR_PoliceCar01_Collapse_Die_OCL">
+				<DieMuxData
+					DeathTypes="ALL"/>
+			</CreateObjectDie>
+			<DestroyDie
+				id="ModuleTag_Die">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</DestroyDie>
+			<FXListBehavior
+				id="ModuleTag_FXList">
+				<DieMuxData
+					DeathTypes="ALL" />
+				<Event
+					Index="onDeath"
+					FX="FX_AlliedChieftanDie" />
+			</FXListBehavior>
+			
+			<!-- 设置一个可以无限发射的Weapon做持续特效 重点在OneShot -->
+			<FireWeaponUpdate
+				id="ModuleTag_FireWeaponUpdateBlue"
+				ActiveWhenDisabled=""
+				FireInterval="0.3s">
+				<FireWeaponNugget
+					WeaponName="PoliceLight_BlueWeapon"
+					OneShot="false"/>
+			</FireWeaponUpdate>
+			
+			<!-- 因为是闪烁灯所以要设置两个FireWeaponUpdate FireInterval="0.5s"调整两种特效的时间差达到闪烁效果 -->
+			<FireWeaponUpdate
+				id="ModuleTag_FireWeaponUpdateRed"
+				ActiveWhenDisabled=""
+				FireInterval="0.5s">
+				<FireWeaponNugget
+					WeaponName="PoliceLight_RedWeapon"
+					OneShot="false"/>
+			</FireWeaponUpdate>
+			
+		<LUAEventList
+			id="ModuleTag_LUAEventList"
+			EventListName="MR_PoliceCar01Functions"
+		/>	
+		</Behaviors>
+		<AI>
+			<AIUpdate
+				id="ModuleTag_AI"
+				AutoAcquireEnemiesWhenIdle="YES"
+				StateMachine="UnitAIStateMachine">
+				<UnitAITargetChooserData
+					CanPickDynamicTargets="false" />
+			</AIUpdate>
+		</AI>
+		<Body>
+			<ActiveBody
+				id="ModuleTag_Body"
+				MaxHealth="300" />
+		</Body>
+		
+    <Geometry
+	IsSmall="false">
+<Shape 
+     Type= "BOX"
+     MajorRadius = "6.90042"
+     MinorRadius = "13.1331"
+     Height = "9.49735" >
+    <Offset
+        x = "0.82844"
+        y = "0.165838"
+        z = "0.0" />
+</Shape>
+    </Geometry>
+	
+		<VisionInfo
+			VisionRange="85"
+			ShroudClearingRange="=$STANDARD_SHROUD_CLEAR" />
+		<CrusherInfo
+			id="id_CrusherInfo"
+			CrushEqualLevelProps="true"
+			CrusherLevel="0"
+			CrushableLevel="20" />
+	</GameObject>
+	
+			
+	<ObjectCreationList
+		id="MR_PoliceCar01_Collapse_Die_OCL">
+		<CreateObject
+			Options="IGNORE_ALL_OBJECTS"
+			Disposition="LIKE_EXISTING RANDOM_FORCE"
+			Count="1"
+			MinForceMagnitude="1.0"
+			MaxForceMagnitude="2.0"
+			MinForcePitch="90d"
+			MaxForcePitch="75d">
+			<CreateObject>MR_PoliceCar01_Collapse</CreateObject>
+		</CreateObject>
+	</ObjectCreationList>
+	
+	<!-- 特效组以支持FireFX -->
+	<FXList id="PoliceLight_Blue">
+		<NuggetList>
+			<ParticleSystem
+				Particle="PoliceLight_Blue">
+				<Offset x="3.0" y="-5.0" z="15.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="PoliceLight_BlueFlare">
+				<Offset x="3.0" y="-5.0" z="15.0"/>
+			</ParticleSystem>
+		</NuggetList>
+	</FXList>
+	<FXList id="PoliceLight_Red">
+		<NuggetList>
+			<ParticleSystem
+				Particle="PoliceLight_Red">
+				<Offset x="3.0" y="5.0" z="15.0"/>		<!-- 因为不能用WeaponFireFXBone等 所以要有Offset调整正确位置 -->
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="PoliceLight_RedFlare">
+				<Offset x="3.0" y="5.0" z="15.0"/>
+			</ParticleSystem>
+		</NuggetList>
+	</FXList>
+	
+	<!-- 武器的作用就是FireFX的特效发射 只要循环发射就是持续特效 -->
+	<WeaponTemplate
+		id="PoliceLight_BlueWeapon"
+		WeaponSpeed="0"
+		FiringLoopSound=""
+		FireFX="PoliceLight_Blue"
+		MinimumAttackRange="10"
+		AcceptableAimDelta="10d"
+		RequiredAntiMask=""
+		CanFireWhileMoving="true"
+		ClipSize="1"
+		Flags="NOT_ATTRACTED_BY_MAGNETS"
+		AutoReloadsClip="AUTO"
+		InstantLoadClipOnActivate="true" 
+		ReAcquireDetailType="PER_CLIP">
+		<ClipReloadTime
+			MinSeconds="5s"
+			MaxSeconds="5s" />
+		<Nuggets>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<WeaponTemplate
+		id="PoliceLight_RedWeapon"
+		WeaponSpeed="0"
+		FiringLoopSound=""
+		FireFX="PoliceLight_Red"
+		MinimumAttackRange="10"
+		AcceptableAimDelta="10d"
+		RequiredAntiMask=""
+		CanFireWhileMoving="true"
+		ClipSize="1"
+		Flags="NOT_ATTRACTED_BY_MAGNETS"
+		AutoReloadsClip="AUTO"
+		InstantLoadClipOnActivate="true" 
+		ReAcquireDetailType="PER_CLIP">
+		<ClipReloadTime
+			MinSeconds="5s"
+			MaxSeconds="5s" />
+		<Nuggets>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

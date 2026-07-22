@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<Include
+			type="all"
+			source="DATA:GlobalData/GlobalDefines.xml" />
+	</Includes>
+	<SpecialPowerTemplate
+		id="SpecialPower_ShrinkRay"
+		ReloadTime="60s"
+		TargetType="OBJECT"
+		NameOfVoiceNameToUseAsInitiateIntendToDoVoice="VoiceShrinkRay"
+		Flags="NEEDS_OBJECT_FILTER CANNOT_LEAVE_ENCLOSURE"
+		WaypointModeTerminal="false" >
+		<!-- must have same object filter as AlliedSupportAircraftShrinkRay -->
+		<ObjectFilter
+			Rule="ANY"
+			Include="VEHICLE HUGE_VEHICLE TIME_BOMB"
+			Exclude="AIRCRAFT"
+			StatusBitFlagsExclude="AIRBORNE_TARGET NOT_IN_WORLD UNDER_IRON_CURTAIN"/>
+	</SpecialPowerTemplate>
+</AssetDeclaration>

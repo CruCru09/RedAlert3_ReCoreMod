@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!-- 阿库拉潜艇：潜航 -->
+	<LocomotorTemplate
+		id="SovietAntiNavyShipTech2Locomotor"
+		Surfaces="DEEP_WATER"
+		TurnTimeSeconds="2.0s"
+		TurnTimeDamagedSeconds="2.0s"
+		MaxSpeedDamaged="75%"
+		AccelerationSeconds="0.01s"
+		BrakingSeconds="0.01s"
+		SlowTurnRadius="0.0"
+		FastTurnRadius="20.0"
+		MinTurnSpeed="0%"
+		PreferredHeight="-40"        
+		BehaviorZ="SEA_LEVEL_SMOOTH_Z"
+		Appearance="SHIP"
+		ActiveObjectStatus="WATER_LOCOMOTOR_ACTIVE OVER_WATER"
+		ClampOrientationToPathTangent="true"
+		ReorientIfTurnTooSharp="true"
+		RollStiffness="0.1"
+		RollDamping="0.3"
+		TurnThresholdHS="90d"
+	/>	
+	
+		<!-- 阿库拉潜艇：离厂入海 -->
+	<LocomotorTemplate
+		id="SovietAntiNavyShipTech2Locomotor_LeavingFactory"
+		inheritFrom="SovietAntiNavyShipTech2Locomotor"
+		Surfaces="WATER DEEP_WATER"
+	/>
+	
+		<!-- 阿库拉潜艇：上浮攻击 -->
+	<LocomotorTemplate
+		id="SovietAntiNavyShipTech2Locomotor_Float"
+		inheritFrom="SovietAntiNavyShipTech2Locomotor"
+		TakeOffAndLandingSpeed="1.5"
+		TakeOffAndLandingSlowDownDelta="1.0"
+		TakeOffAndLandingSlowDownTime="0.1s"
+		WaterSurfaceHeightOffset="-9"
+		PreferredHeight="0"
+	/>
+</AssetDeclaration>

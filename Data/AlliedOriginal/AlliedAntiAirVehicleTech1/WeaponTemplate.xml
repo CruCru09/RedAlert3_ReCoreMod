@@ -1,0 +1,741 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="ScatterableWeapon">
+		<ScatterRadiusVsType
+			Radius="70.0"
+			RequiredModelConditions="SHRINK_EFFECT">
+			<Filter
+				Rule="ANY"
+				Include="INFANTRY AIRCRAFT VEHICLE HUGE_VEHICLE" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+	
+	<!-- These are the weapons for the IFV 这些是IFV的武器 -->
+	
+		<!-- Primary Weapon 主武器 -->
+	<WeaponTemplate
+		id="AlliedAntiAirVehicleTech1MissileGroundLauncher"
+		inheritFrom="ScatterableWeapon"
+		AttackRange="220.0"
+		WeaponSpeed="420"
+		FireFX="FX_AlliedIFVMissileFire"
+		FireVeteranFX="FX_AlliedIFVMissileFire"
+		FireSound="ALL_JavelinSoldier_MissileFire"
+		AcceptableAimDelta="20d"
+		PreAttackType="PER_SHOT"
+		ReAcquireDetailType="PRE_FIRE"
+		ClipSize="3"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY"
+		CanFireWhileMoving="true">
+		<FiringDuration
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<ClipReloadTime
+			MinSeconds="0.8s"
+			MaxSeconds="0.8s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="AlliedAntiAirMissileProjectile"
+				WarheadTemplate="AlliedAntiAirVehicleTech1MissileLauncherGroundWarhead">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="AlliedAntiAirMissileProjectile_Veteran"/>
+			</ProjectileNugget>
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="1.0s"/>
+			<InformTargetNugget
+					 MaxTimeToImpactFudgeFactor="1.6" />
+		</Nuggets>
+	</WeaponTemplate>
+
+		<!-- Primary Weapon 主武器弹头 -->
+	<WeaponTemplate
+		id="AlliedAntiAirVehicleTech1MissileLauncherGroundWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY" >
+		<Nuggets>
+			<DamageNugget
+				Damage="45.0"
+				Radius="5.0"
+				DamageTaperOff="0"
+				DamageType="ROCKET"
+				DamageFXType="ALLIED_SAM"
+				DeathType="EXPLODED" />
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="2"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	
+	<!-- Primary Weapon Air 主武器对空 
+	<WeaponTemplate
+		id="AlliedAntiAirVehicleTech1MissileLauncher"
+		inheritFrom="ScatterableWeapon"
+		AttackRange="400.0"
+		WeaponSpeed="200"
+		MinWeaponSpeed="300"
+		MaxWeaponSpeed="310"
+		FireFX="FX_None"
+		FireVeteranFX="FX_None"
+		FireSound="ALL_MultiGunnerIFV_RocketFire"
+		AcceptableAimDelta="90d"
+		PreAttackType="PER_SHOT"
+		ReAcquireDetailType="PRE_FIRE"
+		ClipSize="6"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY"
+		CanFireWhileMoving="true">
+		<FiringDuration
+			MinSeconds=".25s"
+			MaxSeconds=".25s" />
+		<ClipReloadTime
+			MinSeconds="0.5s"
+			MaxSeconds="0.5s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="AlliedAntiAirMissileProjectile"
+				WarheadTemplate="AlliedAntiAirVehicleTech1MissileLauncherWarhead">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="AlliedAntiAirMissileProjectile_Veteran"/>
+			</ProjectileNugget>
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="1.0s"/>
+			<InformTargetNugget
+					 MaxTimeToImpactFudgeFactor="1.6" />
+		</Nuggets>
+	</WeaponTemplate>
+
+	 Primary Weapon Air 主武器对空弹头 
+	<WeaponTemplate
+		id="AlliedAntiAirVehicleTech1MissileLauncherWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask=" ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY" >
+		<Nuggets>
+			<DamageNugget
+				Damage="35.0"
+				Radius="10.0"
+				DamageTaperOff="0"
+				DamageType="ROCKET"
+				DamageFXType="ALLIED_SAM"
+				DeathType="EXPLODED" />
+     	<SuppressionNugget
+				Radius="20.0"
+				Suppression="2"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+	-->
+	
+	
+	<!-- Flak Trooper Weapon 高射炮 -->
+	<WeaponTemplate
+		id="AAAVT1_SovietAntiVehicleFlakLauncher"
+		FireSound="SOV_BullFrog_FlakCanonFire"
+		FireFX="FX_SovBatteryFire"
+		FireVeteranFX="FX_SovBatteryFire_Vet"
+		AttackRange="280.0"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY ANTI_PARACHUTE"
+		CanFireWhileMoving="true"
+		ClipSize="1"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		ReAcquireDetailType="PER_CLIP">
+		<FiringDuration
+			MinSeconds="0.20s"
+			MaxSeconds="0.20s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="15.0"
+				Radius="15.0"
+				DamageTaperOff="0"
+				DamageType="FLAK"
+				DamageFXType="SOVIET_FLAK"
+				DeathType="NORMAL"/>
+		</Nuggets>
+	</WeaponTemplate>
+	
+    <!--Missile Trooper Weapon 导弹兵武器 -->
+    <WeaponTemplate
+		id="AAAVT1_AlliedAntiVehicleInfantryMissileLauncher"
+		FireFX="FX_AlliedIFVMissileFire"
+		FireVeteranFX="FX_AlliedIFVMissileFire"
+		FireSound="ALL_JavelinSoldier_MissileFire"
+		WeaponSpeed="450"
+		AttackRange="280.0"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY"
+		ClipSize="6"
+		AcceptableAimDelta="20d"
+		PreAttackType="PER_SHOT"
+		ReAcquireDetailType="PRE_FIRE"
+		VirtualDamage="SHARE"
+		CanFireWhileMoving="true"
+		FinishAttackOnceStarted="true">
+        <PreAttackDelay
+		  MinSeconds="0.0s"
+		  MaxSeconds="0.0s" />
+        <FiringDuration
+                    MinSeconds="0.15s"
+                    MaxSeconds="0.2s" />
+        <ClipReloadTime
+                    MinSeconds="4.0s"
+                    MaxSeconds="4.0s"	/>
+
+        <Nuggets>
+            <ProjectileNugget
+                      WarheadTemplate="AlliedIFVUpgradedRocketWarhead"
+                      ProjectileTemplate="AlliedDefaultMissileProjectile">
+                <VeterancyProjectiles
+                            VeterancyLevel="HEROIC"
+                            ProjectileTemplate="AlliedDefaultMissileProjectile_Veteran"/>
+            </ProjectileNugget>
+            <SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="5s"/>
+            <InformTargetNugget
+					 MaxTimeToImpactFudgeFactor="1.6" />
+        </Nuggets>
+        <ScatterRadiusVsType
+                Radius="25.0">
+            <Filter
+				Rule="NONE"
+				Include="INFANTRY" />
+        </ScatterRadiusVsType>
+    </WeaponTemplate>
+  
+    <!--Missile Trooper Weapon 导弹兵武器弹头 -->
+    <WeaponTemplate
+		id="AlliedIFVUpgradedRocketWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY ANTI_STRUCTURE">
+		<Nuggets>
+			<DamageNugget
+				Damage="45.0"
+				Radius="5.0"
+				DamageType="ROCKET"
+				DamageFXType="ALLIED_MISSILE"
+				DeathType="EXPLODED">	
+				<DamageScalarDetails Scalar= "50%">
+					<Filter
+					Rule="NONE">
+						<IncludeThing>SovietMiner</IncludeThing>
+						<IncludeThing>AlliedMiner</IncludeThing>
+						<IncludeThing>JapanMiner</IncludeThing>
+						<IncludeThing>SovietAntiVehicleVehicleTech1</IncludeThing>
+						<IncludeThing>SovietAntiVehicleVehicleTech3</IncludeThing>
+						<IncludeThing>AlliedAntiVehicleVehicleTech1</IncludeThing>
+						<IncludeThing>AlliedAntiVehicleVehicleTech3</IncludeThing>
+						<IncludeThing>AlliedAntiNavyShipTech1</IncludeThing>
+						<IncludeThing>JapanAntiVehicleVehicleTech1</IncludeThing>
+						<IncludeThing>JapanAntiVehicleVehicleTech3</IncludeThing>
+					</Filter>		
+				</DamageScalarDetails>
+			</DamageNugget>
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="2"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- Garrisoned IFV Tank Buster weapon (JapanAntiVehicleInfantry) 坦克杀手武器（日本反车步兵） -->
+	<WeaponTemplate
+		id="AAAVT1_JapanAntiVehicleInfantryPlasmaBazooka"
+		FireSound="JAP_Tankbuster_WeaponFire"
+		FireFX="FX_JapanTankBusterFire"
+		PreAttackFX="FX_JapanTankBusterCharge"
+		FireVeteranFX="FX_JapanTankBusterFire_Vet"
+		AcceptableAimDelta="180d"
+		AttackRange="200.0"
+		WeaponSpeed="999999.0"
+		ClipSize="1"
+		ReAcquireDetailType="POST_FIRE"
+		PreAttackType="PER_TARGET"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RadiusDamageAffects="ENEMIES"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		CanFireWhileMoving="true"
+		FinishAttackOnceStarted="true" >
+		<PreAttackDelay
+			MinSeconds="0.23s"
+			MaxSeconds="0.27s" />
+		<FiringDuration
+			MinSeconds="0.23s"
+			MaxSeconds="0.27s" />
+    <!-- cannot be under 0.75s - see casey if you need it changed 不能低于0.75秒-如果你需要更改，请咨询Casey -->
+		<ClipReloadTime
+			MinSeconds="0.4s"
+			MaxSeconds="0.6s" />
+		<Nuggets>
+      <!-- if you change the lifetime - see casey -->
+			<ActivateLaserNugget
+				Lifetime="0.5s" 
+				LaserId="1"/>
+			<DamageNugget
+				id="DefaultDamageNugget"
+				Damage="60.0"
+				DamageType="ROCKET"
+				DamageFXType="JAPAN_PLASMA"
+				DeathType="NORMAL"/>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- Psyonic Crush weapon 心灵粉碎武器 (JapanCommandoTech1PsyonicCrush)-->
+	<WeaponTemplate
+		id="AAAVT1_JapanCommandoTech1PsyonicCrush"
+		AttackRange="200.0"
+		AcceptableAimDelta="15d"
+		ClipSize="1"
+		FiringLoopSound="JAP_YurikoOmega_PsyonicLoopMS"		
+		AutoReloadsClip="AUTO"
+		PreAttackType="PER_TARGET"
+		CanFireWhileMoving="false"		
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_LIFTED_GROUND_UNIT ANTI_WATER ANTI_SUBMERGED"
+		RadiusDamageAffects="ENEMIES"
+        Flags="NOT_ATTRACTED_BY_MAGNETS">
+		<PreAttackDelay
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<WeaponAiHintInfo
+			UseLongLockOnTimeCode="true" />
+		<Nuggets>
+			<StripMaxHealthPercentNugget
+				  AmountToStrip="4%"
+				  DamageType="KI" 
+				  DamageFXType="JAPAN_PSIONIC"
+				  DeathType="SHATTERED">
+                <SpecialObjectFilter
+					Rule="ANY"
+					Include="INFANTRY STRUCTURE VEHICLE VALID_TARGET_FOR_C4 TIME_BOMB"
+                    StatusBitFlagsExclude="UNCONTROLLABLY_SCARED">
+					<ExcludeThing>AlliedWallPiece</ExcludeThing>
+					<ExcludeThing>SovietWallPiece</ExcludeThing>
+					<ExcludeThing>JapanWallPiece</ExcludeThing>
+                     </SpecialObjectFilter>
+			</StripMaxHealthPercentNugget>	
+					
+			<ActivateLiftObjectNugget
+				Lifetime="0.2s">
+                <SpecialObjectFilter
+					Rule="ANY"
+					Include="INFANTRY VEHICLE STRUCTURE VALID_TARGET_FOR_C4 TIME_BOMB"
+                    StatusBitFlagsExclude="UNCONTROLLABLY_SCARED UNDER_IRON_CURTAIN">
+                    <ExcludeThing>AlliedWallPiece</ExcludeThing>
+                    <ExcludeThing>SovietWallPiece</ExcludeThing>
+                    <ExcludeThing>JapanWallPiece</ExcludeThing>
+                </SpecialObjectFilter>
+               
+			</ActivateLiftObjectNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+    <!-- Repair weapon (engineers) 修理武器（工程师） -->
+    <WeaponTemplate
+		id="AAAVT1_RepairWeapon"
+		FiringLoopSound="ALL_MultiGunnerIFV_EngineerRepairLoop"
+		FiringLoopSoundContinuesDuringReload="true"
+		FireFX="FX_AAAVT1_Engineer"
+		FireVeteranFX="FX_AAAVT1_Engineer"
+		AttackRange="25.0"
+		RadiusDamageAffects="ALLIES"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		CanFireWhileMoving="true">
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<Nuggets>
+            <DamageNugget
+				Damage="5.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="HEALING"
+				DamageFXType="SOVIET_REPAIR"
+				DeathType="NORMAL">
+                <SpecialObjectFilter
+					Rule="NONE"
+					Include="VEHICLE"
+                    StatusBitFlagsExclude="AIRBORNE_TARGET SUBMERGED NOT_IN_WORLD"/>
+            </DamageNugget>
+			<AttributeModifierNugget
+				AttributeModifierName="AttributeModifier_UnderRepair">
+				<SpecialObjectFilter
+					Rule="NONE"
+					Include="VEHICLE"
+                    StatusBitFlagsExclude="AIRBORNE_TARGET SUBMERGED NOT_IN_WORLD"/>
+			</AttributeModifierNugget>
+				
+        </Nuggets>
+    </WeaponTemplate>
+	
+	
+	
+	<!-- Roar weapon (dog, bear) 咆哮武器（狗，熊） -->
+	<WeaponTemplate
+		id="AAAVT1_RoarWeapon"
+		FireSound="ALL_MultiGunnerIFV_RoarWeaponMS"
+		FireFX="FX_AAAVT1_Scout"
+		FireVeteranFX="FX_AAAVT1_Scout"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS SELF"
+		AttackRange="150.0"
+		WeaponSpeed="9999999.0"
+		CanFireWhileMoving="true"
+        Flags="NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND">
+        <FiringDuration
+			MinSeconds="2s"
+			MaxSeconds="2s" />
+        <Nuggets>
+            <ParalyzeNugget
+				Radius="5.0"
+				DurationSeconds="5s"
+				ParalyzeType="EMP" >
+                <SpecialObjectFilter
+					Rule="ANY"
+					Relationship="ENEMIES"
+					Include="INFANTRY"
+					StatusBitFlagsExclude="IMMUNE_TO_BARK">
+					<ExcludeThing>AlliedAntiNavalScout</ExcludeThing>
+					<ExcludeThing>SovietScoutVehicle</ExcludeThing>
+					<ExcludeThing>AlliedCommandoTech1</ExcludeThing>
+					<ExcludeThing>SovietCommandoTech1</ExcludeThing>
+					<ExcludeThing>JapanCommandoTech1</ExcludeThing>
+				</SpecialObjectFilter>
+            </ParalyzeNugget>
+        </Nuggets>
+    </WeaponTemplate>
+	
+    <!-- Shotgun weapon (peacekeeper) 猎枪武器（维和） -->
+    <WeaponTemplate
+		id="AAAVT1_ShotgunWeapon"
+		FireFX="FX_Allied_IFV_Shotguns"
+		FireVeteranFX="FX_Allied_IFV_Shotguns"
+		AttackRange="150.0"
+		CanFireWhileMoving="true"
+		MinTargetPitch="-15d"
+		MaxTargetPitch="15d"
+		WeaponSpeed="750"
+		FireSound="ALL_Peacekeeper_WeaponFire"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="1"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		AcceptableAimDelta="1d"
+		DamageDealtAtSelfPosition="true"
+		ReAcquireDetailType="PER_CLIP"	
+		IgnoresContactPoints="true">
+        <FiringDuration
+			MinSeconds="0.5s"
+			MaxSeconds="0.5s" />
+        <ClipReloadTime
+			MinSeconds="0.5s"
+			MaxSeconds="0.5s" />
+        <Nuggets>
+            <DamageNugget
+            	id="peacekeeperdefaultdamage"
+				DamageType="AUTO_CANNON"
+				Damage="40.0"
+				Radius="160"
+				DamageFXType="ALLIED_SHOTGUN"
+				DeathType="NORMAL"
+				PartitionFilterTestType="SPHERE"
+				ForceFXPositionToVictim="true"
+				DamageTaperOff="25"
+				DelayTimeSeconds="0.0s"
+				DamageArc="5d"/>
+            <MetaImpactNugget
+                    ShockWaveAmount="50"
+                    ShockWaveRadius="100.0"
+                    ShockWaveTaperOff="1.0"
+                    ShockWaveZMult="1.0"
+                    ShockWaveArc="5d"
+                    ForbiddenTargetModelCondition="STUNNED_FLAILING"/>
+        </Nuggets>
+    </WeaponTemplate>
+	
+	<!-- Shuriken (Ninja) 飞镖（忍者） -->
+	<WeaponTemplate
+		id="AAAVT1_JapanInfiltrationShiruken"
+		AttackRange="180.0"
+		MinimumAttackRange="35"
+		WeaponSpeed="400"	
+		AcceptableAimDelta="20d"
+		ClipSize="1"
+		AutoReloadsClip="AUTO"
+		CanFireWhileMoving="true"
+		FireSound="JAP_Shinobi_WeaponFire_ThrowingStar"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND"
+		RadiusDamageAffects="ENEMIES"		
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		FinishAttackOnceStarted="true"
+		ShouldPlayUnderAttackEvaEvent="false"
+		ShouldPlayTargetDeadEvaEvent="false">
+		<PreAttackDelay
+			MinSeconds="0.2s"
+			MaxSeconds="0.2s" />
+		<FiringDuration
+			MinSeconds="0.8s"
+			MaxSeconds="0.8s" />
+		<ClipReloadTime
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<Nuggets>
+			<ProjectileNugget
+				id="Default_Nugget"
+				WarheadTemplate="JapanShurikenProjectileWarhead"
+				ProjectileTemplate="JapanShurikenProjectile_IFV">
+					<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="JapanShurikenProjectile_IFV"/>
+			</ProjectileNugget>
+		</Nuggets>
+    </WeaponTemplate>
+	
+    <!-- Tesla weapon 特斯拉武器 -->
+	<WeaponTemplate
+		id="AAAVT1_SovietHeavyAntiVehicleInfantryTeslaGun"
+		FireSoundPerClip="SOV_TeslaTrooper_WeaponFire"
+		FireFX="FX_TeslaTrooperFire"
+		FireVeteranFX="FX_TeslaTrooperFire_Vet"
+		AttackRange="200.0"
+		WeaponSpeed="999999.0"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		CanFireWhileMoving="true"
+		AcceptableAimDelta="10d"
+		ClipSize="1"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		ReAcquireDetailType="PER_CLIP"
+		FinishAttackOnceStarted="true"
+		ShotsPerBarrel="1">
+		<PreAttackDelay
+			MinSeconds="0.75s"
+			MaxSeconds="0.75s" />
+        <FiringDuration
+			MinSeconds="0.7s"
+			MaxSeconds="0.9s" />
+        <ClipReloadTime
+			MinSeconds="0.1s"
+			MaxSeconds="0.3s" />
+		<Nuggets>
+			<DamageNugget
+				id="DefaultDamageNugget"
+				Damage="100.0"
+				Radius="0.0"
+				DamageType="TESLA"
+				DamageFXType="SOVIET_TESLA"
+				DeathType="ELECTROCUTED"/>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- Machine Gun (Soviet Conscript) 机关枪(苏联征召) -->
+	<WeaponTemplate
+		id="AAAVT1_MachineGun"		
+		AttackRange="180.0"
+		WeaponSpeed="999999.0"
+		FireSoundPerClip="SOV_Conscript_GunFireMS"
+		FireFX="FX_MuzzleSoviet"
+		FireVeteranFX="FX_MuzzleSoviet"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="3"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		AcceptableAimDelta="10d"
+		CanFireWhileMoving="false"
+		ReAcquireDetailType="PER_CLIP"	
+		>
+		<PreAttackDelay
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.3s" />
+		<ClipReloadTime
+			MinSeconds="0.2s"
+			MaxSeconds="0.3s" />
+		<Nuggets>
+			<DamageNugget
+				id="DefaultDamageNugget"
+				Damage="5.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="GUN"
+			DamageFXType="SOVIET_AK47"
+				DeathType="NORMAL" />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- Pistol (spy) 手枪(间谍) -->
+	<WeaponTemplate
+		id="AAAVT1_PistolWeapon"
+		AttackRange="200.0"
+		WeaponSpeed="999999.0"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="1"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		FireSound="ALL_MultigunnerIFV_PistolFireForSpy"
+		FireFX="FX_AAAVT1_Spy"
+		FireVeteranFX="FX_AAAVT1_Spy"
+		CanFireWhileMoving="true"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND">
+		<FiringDuration
+			MinSeconds="1.0s"
+			MaxSeconds="1.2s" />
+		<ClipReloadTime
+			MinSeconds="1.0s"
+			MaxSeconds="1.2s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="30.0"
+				Radius="0.0"
+				DamageType="SNIPER"
+				DamageFXType="SOVIET_AK47"
+				DeathType="NORMAL">
+				<DamageScalarDetails Scalar= "1000000%">
+					<Filter
+						Rule="NONE"
+						Include="INFANTRY" />
+				</DamageScalarDetails>
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- Soviet Commando Weapon 娜塔莎武器 -->
+	<WeaponTemplate
+		id="AAAVT1_SovietCommandoSniperRifle"
+		AttackRange="240.0"
+		WeaponSpeed="999999.0"
+		FireSound="SOV_Commando_GunFire"
+		FireFX="FX_SovietSnipeFire_IFV"
+		FireVeteranFX="FX_SovietSnipeFire_IFV"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="1"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="false"
+		AcceptableAimDelta="10d"
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER"
+		>
+		<PreAttackDelay
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<FiringDuration
+			MinSeconds="1.5s"
+			MaxSeconds="1.5s" />
+		<ClipReloadTime
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<Nuggets>
+		<!--
+			<DamageNugget
+				Damage="1000.0"
+				Radius="0.0"
+				DamageType="SNIPER"
+				DamageFXType="SOVIET_SNIPERRIFLE"
+				DeathType="NORMAL" >
+				<SpecialObjectFilter
+					Rule="ALL"
+					Relationship="ENEMIES" 
+					Exclude="VEHICLE STRUCTURE VALID_TARGET_FOR_C4" />
+			</DamageNugget>		
+		-->
+      <LineDamageNugget
+				Damage="1000.0"
+				LineWidth="5.0"
+				DamageType="SNIPER"
+				DamageFXType="SOVIET_SNIPERRIFLE"
+				DeathType="NORMAL"
+				UseDynamicLineLength="true"
+				OverShootDistance="200.0">
+        <SpecialObjectFilter
+          Rule="NONE"
+          Include="INFANTRY"/>
+      </LineDamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- Pistol (Tanya) 手枪（谭雅） -->
+    <WeaponTemplate
+		id="AAAVT1_CommandoPistolWeapon"
+		AttackRange="140.0"
+		WeaponSpeed="999999.0"
+		FireSound="ALL_Commando_PistolFire"
+		FireFX="FX_MuzzleTanyaIFV"
+		FireVeteranFX="FX_MuzzleTanyaIFV"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="1"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		CanFireWhileMoving="true"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND"
+		AcceptableAimDelta="10d"
+		>
+        <FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+        <Nuggets>
+            <DamageNugget
+				Damage="100.0"
+				Radius="0.0"
+				DamageType="SNIPER"
+				DamageFXType="ALLIED_TANYA"
+				DeathType="NORMAL" >
+                <SpecialObjectFilter
+					Rule="ALL"
+					Exclude="VEHICLE STRUCTURE VALID_TARGET_FOR_C4" />
+            </DamageNugget>
+            <SuppressionNugget
+				Radius="10.0"
+				Suppression="25"
+				DurationSeconds="5s">
+                <SpecialObjectFilter
+					Rule="ALL"
+					Exclude="STRUCTURE VALID_TARGET_FOR_C4 VEHICLE" />
+            </SuppressionNugget>
+        </Nuggets>
+    </WeaponTemplate>
+	
+	<!-- Machine Gun (Japan Conscript) 帝国武士 -->
+	<WeaponTemplate
+		id="AAAVT1_JapanMachineGun"
+		AttackRange="180.0"
+		WeaponSpeed="999999.0"
+		FireFX="FX_JapanAutoCannonMuzzleFlash"
+		FireVeteranFX="FX_JapanAutoCannonMuzzleFlash_Vet"
+		FireSound="JAP_ImperialWarrior_WeaponFire_MachineGun"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="5"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		AcceptableAimDelta="5d"
+		CanFireWhileMoving="true"		
+		ReAcquireDetailType="PER_CLIP">
+		<FiringDuration
+			MinSeconds="0.2s"
+			MaxSeconds="0.2s" />
+		<ClipReloadTime
+			MinSeconds="0.2s"
+			MaxSeconds="0.3s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="8.0"
+				DamageType="GUN"
+				DamageFXType="JAPAN_AUTOCANNON"
+				DeathType="NORMAL" />
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

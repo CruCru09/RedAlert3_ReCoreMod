@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 世纪轰炸机 GameObject -->
+		<Include type="all" source="AlliedBomberAircraft.xml" />
+		
+		<!-- 护甲 -->
+		<Include type="all" source="Armor.xml" />
+		
+		<!-- 世纪轰炸机 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- 世纪轰炸机 移动 -->
+		<Include type="all" source="Locomotor.xml" />
+		
+		<!-- 世纪轰炸机 航空炸弹抛射体 -->
+		<Include type="all" source="AlliedBomberAircraftBombProjectile.xml" />
+		
+		<!-- 世纪轰炸机 集束炸弹抛射体 -->
+		<Include type="all" source="AlliedBomberAircraftBombMIRVProjectile.xml" />
+		
+		<!-- 世纪轰炸机 对空附加武器模型 -->
+		<Include type="all" source="Art/AlliedBomberAircraft_AntiAir.w3x" />
+		
+		<!-- 世纪轰炸机 FX模型 -->
+		<Include type="all" source="Art/AUBomberAircraft_WingFX.w3x" />
+		
+		<!-- 世纪轰炸机 技能模块 -->
+		<Include type="all" source="LogicCommand.xml" />
+		<Include type="all" source="LogicCommandSet.xml" />
+		<Include type="all" source="UnitAbilityButtonTemplate.xml" />
+		<Include type="all" source="ButtonTemplate.xml" />
+		<Include type="all" source="ButtonSingleStateData.xml" />
+	</Includes>
+</AssetDeclaration>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 冰冻直升机 GameObject -->
+		<Include type="all" source="AlliedSupportAircraft.xml" />
+		
+		<!-- 冰冻直升机 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- 冰冻直升机 技能 -->
+		<Include type="all" source="SpecialPowerTemplates.xml" />
+		
+		<!-- 冰冻直升机 修改器 -->
+		<Include type="all" source="AttributeModifier.xml" />
+	</Includes>
+</AssetDeclaration>

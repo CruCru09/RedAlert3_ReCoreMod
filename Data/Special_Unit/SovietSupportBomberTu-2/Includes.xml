@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- Tu-2轰炸机 GameObject -->
+		<Include type="all" source="SovietSupportBomberTu2.xml" />
+		
+		<!-- 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- 逻辑命令集 -->
+		<Include type="all" source="LogicCommandSet.xml" />
+		
+		<!-- 残骸 -->
+		<Include type="all" source="SovietSupportBomberTu2_Collapse.xml" />
+		
+		<!-- 死亡 -->
+		<Include type="all" source="SovietSupportBomberTu2_Dying.xml" />
+		
+		<!-- 对象创建列表 -->
+		<Include type="all" source="ObjectCreationList.xml" />
+		
+		<!-- 打包纹理图像 -->
+		<Include type="all" source="PackedTextureImage.xml" />
+		
+		<!-- 移动 -->
+		<Include type="all" source="Locomotor.xml" />
+		
+		<!-- SKL -->
+		<Include type="all" source="Art/SUSupportBomberTu2_SKL.w3x" />
+		
+		<!-- SKN -->
+		<Include type="all" source="Art/SUSupportBomberTu2_SKN.w3x" />
+		
+		<!-- COL -->
+		<Include type="all" source="Art/SUSupportBomberTu2_COL.w3x" />
+		
+		<!-- 动画 -->
+		<Include type="all" source="Art/SUSupportBomberTu2_Loop.w3x" />
+	</Includes>
+</AssetDeclaration>

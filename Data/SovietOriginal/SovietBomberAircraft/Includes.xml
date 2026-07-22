@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+	
+	 <!-- 被打死后生成Dyirng坠落到地面，Dyirng再生成Collapse -->
+	 
+		<!-- 基洛夫飞船 GameObject -->
+		<Include type="all" source="SovietBomberAircraft.xml" />
+		
+		<!-- 护甲 -->
+		<Include type="all" source="Armor.xml" />
+		
+		<!-- 基洛夫飞船 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- 基洛夫飞船 抛射体 -->
+		<Include type="all" source="SovietBomberAircraftBombProjectile.xml" />
+		
+		<!-- 基洛夫飞船 Collapse -->
+		<Include type="all" source="SovietBomberAircraft_Collapse.xml" />
+		
+		<!-- 基洛夫飞船 Debris 碎片 -->
+		<Include type="all" source="SovietBomberAircraft_Debris.xml" />
+		
+		<!-- 基洛夫飞船 Dying 死亡  -->
+		<Include type="all" source="SovietBomberAircraft_Dying.xml" />
+		
+		<!-- 基洛夫飞船 SKL -->
+		<Include type="all" source="Art/SovietBomberAircraft_SKL.w3x" />
+		
+		<!-- 基洛夫飞船 SKN -->
+		<Include type="all" source="Art/SovietBomberAircraft_SKN.w3x" />
+		
+		<!-- 基洛夫飞船 IDLA -->
+		<Include type="all" source="Art/SovietBomberAircraft_IDLA.w3x" />
+		
+		<!-- 基洛夫飞船 COL 残骸 -->
+		<Include type="all" source="Art/SovietBomberAircraft_COL.w3x" />
+		
+		<!-- 基洛夫飞船 Debris 碎片 -->
+		<Include type="all" source="Art/SovietBomberAircraft_Debris_SKN.w3x" />
+	</Includes>
+</AssetDeclaration>

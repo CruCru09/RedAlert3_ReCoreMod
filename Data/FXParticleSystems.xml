@@ -1,0 +1,206 @@
+﻿<!-- 
+  Command & Conquer Red Alert 3 ReCore Mod
+  
+  author: Cru
+  license: MIT
+  Release date: 2026.7.22
+  
+  All rights, title, and interest in and to the intellectual property are owned by EA. [ 知识产权的所有权,所有权和利益均归EA所有 ]
+  
+  ReCore is developed based on the Insurrection source code. Should you find this inappropriate, we are prepared to remove all Insurrection-related content from the repository. We hereby uphold and retain the credits and rights pertaining to the Insurrection source code.
+  ReCore 的开发是基于Insurrection的源代码进行的。如果您认为此举不妥当,我们已准备好从存储库中移除所有与Insurrection相关的一切内容。我们在此维护并保留与Insurrection 源代码相关的所有权益与权利。
+  
+  The distribution of this content is intended to be helpful, but we do not take responsibility for any issues that may arise. If you use our related content and it results in copyright disputes or other losses of interest, we are not liable.
+  这些内容的分发希望能帮助到您,但是我们不对出问题的内容做出负责,如果您有使用到我们的相关内容,造成了一定的版权纠纷或其他利益损失,与我们无关
+  
+  For more details, please refer to the MIT Public License.
+  详细参见MIT公共协议
+  
+  At the same time, we also have the right to require that you retain the original copyright notice and permission notice, regardless of whether the distribution is in source code or binary form.
+  同时,我们也有权要求您保留原始版权声明和许可声明,无论以源代码形式还是二进制形式分发
+  
+  Should you breach any of the above terms, we reserve the right to immediately terminate your access to this MOD and require that you delete all associated files in your possession.
+  若您违反上述任何条款,我们保留立即终止您使用本MOD的权利,并有权要求您删除已获取的所有相关文件
+  
+  At the same time, we would like to extend our thanks to the RAT community, the Insurrection source code, and the players who have played this MOD. We also appreciate all the players and creators who are willing to share and exchange technical knowledge. Our gratitude goes out to everyone here!
+  同时,我们想要向RAT社区 Insurrection源代码以及参与过这个MOD的玩家表示感激。我们也感谢所有愿意分享和交流技术知识的玩家和创作者。在这里致谢面向这里的每一个人!
+  
+ -->
+
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 通用特效 -->
+		
+		<!-- 通用火光特效 -->
+		<Include type="all" source="FXParticleSystems/FX_FireProjectileLight.xml" />
+		
+		<!-- 喷火器特效 -->
+		<Include type="all" source="FXParticleSystems/FX_FlameThrower.xml" />
+		
+		<!-- 通用建筑散烟特效 -->
+		<Include type="all" source="FXParticleSystems/FX_BuildingScatterSmoke.xml" />
+		
+		<!-- 通用空空导弹命中特效 -->
+		<Include type="all" source="FXParticleSystems/FX_MissileHit.xml" />
+		
+		<!-- 通用大型炮弹命中特效 -->
+		<Include type="all" source="FXParticleSystems/FX_LargeArtilleryHit.xml" />
+		
+		<!-- 通用机枪击中水面特效 -->
+		<Include type="all" source="FXParticleSystems/FX_MachineGunHitsWater.xml" />
+		
+		<!-- 火箭击中AOE -->
+		<Include type="all" source="FXParticleSystems/FX_RocketHit_AOE.xml" />
+		
+		<!-- 单位死亡特效 -->
+		<Include type="all" source="FXParticleSystems/DieSmoke.xml" />
+		
+		<!-- FXFire特效 -->
+		<Include type="all" source="FXParticleSystems/FXFire05_Small.xml" />
+		
+		<!-- 引擎涡轮ParticleSysBone特效 -->
+		<Include type="all" source="FXParticleSystems/FX_EngineTurbine.xml" />
+		
+		<!-- 中小型坦克行驶尘土ParticleSysBone特效 -->
+		<Include type="all" source="FXParticleSystems/FXTankDustAcc.xml" />
+		
+		<!-- 重型型坦克行驶尘土ParticleSysBone特效 -->
+		<Include type="all" source="FXParticleSystems/HeavyTankDustAcc.xml" />
+		
+		<!-- 鱼雷ParticleSysBone特效 -->
+		<Include type="all" source="FXParticleSystems/FX_WaterMist.xml" />
+		
+		<!-- 坦克炮弹轨迹ParticleSysBone特效 -->
+		<Include type="all" source="FXParticleSystems/FX_TankShellTrail.xml" />
+		
+		<!-- 烟雾10x10轨迹ParticleSysBone特效 -->
+		<Include type="all" source="FXParticleSystems/ZukovSmoke10x10.xml" />
+		<Include type="all" source="FXParticleSystems/ZuckovMain10x10.xml" />
+		
+		<!-- 中型舰船ParticleSysBone水雾特效 -->
+		<Include type="all" source="FXParticleSystems/FX_AntiNavyShipWaterMist.xml" />
+		
+		<!-- 小型舰船ParticleSysBone水雾特效 -->
+		<Include type="all" source="FXParticleSystems/FX_AntiNavyWaterMist.xml" />
+		
+		<!-- 水花尾流ParticleSysBone特效 -->
+		<Include type="all" source="FXParticleSystems/FX_ShipWaterMist01.xml" />
+		<Include type="all" source="FXParticleSystems/FX_ShipWaterMist02.xml" />
+		
+	
+		
+		<!-- 爆炸烟雾特效 文件 
+		<Include type="all" source="FXParticleSystems/FX_ExplosiveSmoke/Includes.xml" /> -->
+		
+		<!-- 苏联战车引擎特效 文件 -->
+		<Include type="all" source="FXParticleSystems/Soviet/SU_VehicleEngine/Includes.xml" />
+		
+	
+		
+		<!-- 击中地面特效A -->
+		<Include type="all" source="FXParticleSystems/FX_ShellMissA.xml" />
+		
+		<!-- 击中地面特效B -->
+		<Include type="all" source="FXParticleSystems/FX_ShellMissB.xml" />
+		
+		<!-- 击中水面特效A -->
+		<Include type="all" source="FXParticleSystems/FX_WaterShellMissExplosion.xml" />
+		
+		<!-- 炮弹击中受伤特效 -->
+		<Include type="all" source="FXParticleSystems/DamageFire.xml" />
+		<Include type="all" source="FXParticleSystems/FXAutoCannonHitSpark.xml" />
+		
+		<!-- 陆地单位死亡特效 盟军 苏联 -->
+		<Include type="all" source="FXParticleSystems/FX_ChieftanDie.xml" />
+		<Include type="all" source="FXParticleSystems/FX_VehicleExplode.xml" />
+		
+		<!-- 中小型开火武器 开火特效 -->
+		<Include type="all" source="FXParticleSystems/FXTankConnonFireFlash.xml" />
+		<Include type="all" source="FXParticleSystems/FXTankShootDust.xml" />
+		
+		<!-- 重型开火武器 开火特效 -->
+		<Include type="all" source="FXParticleSystems/FXHeavyTankConnonFireFlash.xml" />
+		<Include type="all" source="FXParticleSystems/FXHeavyTankShootDust.xml" />
+		<Include type="all" source="FXParticleSystems/FXHeavyTankShellSmoke.xml" />		  		<!-- Shellsmoke是弹道烟 -->
+	
+
+
+
+	
+			<!-- 阵营特效 -->
+		
+		<!-- 苏联特效 -->
+		<Include type="all" source="FXParticleSystems/Soviet/SovietV4Mirv_Fire05.xml" />   <!-- 苏联V4散弹爆炸特效 -->
+		<Include type="all" source="FXParticleSystems/Soviet/SovietDieSmoke.xml" />
+		<Include type="all" source="FXParticleSystems/Soviet/SovietDieSmoke02.xml" />
+		<Include type="all" source="FXParticleSystems/Soviet/SovietMissleHitSmoke.xml" />   <!-- 苏联导弹击中 烟雾ParticleSysBone特效 -->
+		<Include type="all" source="FXParticleSystems/Soviet/SovietV4_MissleHitSmoke.xml" />   <!-- 苏联V4导弹击中 烟雾ParticleSysBone特效 -->
+		<Include type="all" source="FXParticleSystems/Soviet/SovietZukovMissleFire.xml" />   <!-- 苏联导弹开火 烟雾ParticleSysBone特效 -->
+		<Include type="all" source="FXParticleSystems/Soviet/Fx_SovietProjectileTracking.xml" />   <!-- 苏联导弹火焰 ParticleSysBone特效 -->
+		
+		<Include type="all" source="FXParticleSystems/Soviet/Dam_Small.xml" />   
+		<Include type="all" source="FXParticleSystems/Soviet/FX_RocketHit.xml" />   
+		<Include type="all" source="FXParticleSystems/Soviet/FXSovietMissileProjectileHit.xml" />   
+		<Include type="all" source="FXParticleSystems/Soviet/FX_SU_ApocalypseDie.xml" />   
+		<Include type="all" source="FXParticleSystems/Soviet/FX_SOV_KirovCrash.xml" />   
+		
+		<Include type="all" source="FXParticleSystems/Soviet/FX_SOV_KirovV4Explosion.xml" />   
+		<Include type="all" source="FXParticleSystems/Soviet/FX_SOV_KirovV4Explosion_Vet.xml" />   
+		
+		<Include type="all" source="FXParticleSystems/Soviet/FX_SOV_V4Explosion.xml" />   
+		<Include type="all" source="FXParticleSystems/Soviet/FX_SOV_V4Explosion_Vet.xml" />   
+		<Include type="all" source="FXParticleSystems/Soviet/ChopperMissileSmoke.xml" />   
+		
+		<!-- 盟军特效 -->
+		<Include type="all" source="FXParticleSystems/Allied/AlliedSmokeSteam4x4.xml" />
+		<Include type="all" source="FXParticleSystems/Allied/AlliedMissleHitSmoke.xml" />   <!-- 盟军导弹击中 烟雾ParticleSysBone特效 -->
+		<Include type="all" source="FXParticleSystems/Allied/Allied_IFVMissleHitSmoke.xml" />   <!-- 盟军IFV导弹 烟雾ParticleSysBone特效 -->
+		<Include type="all" source="FXParticleSystems/Allied/Allied_IFVMissleFireSmoke.xml" />   <!-- 盟军IFV导弹发射 烟雾特效 -->
+		
+		<Include type="all" source="FXParticleSystems/Allied/AlliedAircraftHitDamage.xml" />
+		
+		<Include type="all" source="FXParticleSystems/Allied/AlliedZukovMissleFire.xml" />   <!-- 盟军导弹开火 烟雾特效 -->
+		<Include type="all" source="FXParticleSystems/Allied/AlliedMissileFire.xml" />
+		<Include type="all" source="FXParticleSystems/Allied/FXAlliedMissileMedium_Trail.xml" />
+		<Include type="all" source="FXParticleSystems/Allied/AlliedZukovSmokeEmission.xml" />
+		<Include type="all" source="FXParticleSystems/Allied/AlliedMissileFlash.xml" />
+		
+		<!-- 帝国特效 -->
+		<Include type="all" source="FXParticleSystems/Japan/FX_JapanAutoCannonMuzzleFlashNew.xml" />
+		<Include type="all" source="FXParticleSystems/Japan/FX_JAP_ChopperMissileHit.xml" />   <!-- 帝国VX导弹击中 -->
+		
+	
+		
+		<!-- 中小型舰船 水面移动特效 ParticleSysBone -->
+		<Include type="all" source="FXParticleSystems/Allied/FXAlliedAntiNavyShipFroth.xml" />
+		<Include type="all" source="FXParticleSystems/Allied/FXAlliedAntiNavyShipWaterMist.xml" />
+		
+		<Include type="all" source="FXParticleSystems/Japan/FXJapanAntiVehicleShipFroth.xml" />
+		<Include type="all" source="FXParticleSystems/Japan/FXJapanAntiVehicleShipWaterMist.xml" />
+		
+		<Include type="all" source="FXParticleSystems/Soviet/FXSovietAntiNavyShipTech1Froth.xml" />
+		<Include type="all" source="FXParticleSystems/Soviet/FXSovietAntiNavyShipTech1WaterMist.xml" />
+		
+		<!-- 大型舰船 水面移动特效 ParticleSysBone -->
+		<Include type="all" source="FXParticleSystems/Japan/FXJapanCapitalShipFroth.xml" />
+		<Include type="all" source="FXParticleSystems/Japan/FXJapanCapitalShipFroth_Body.xml" />
+		<Include type="all" source="FXParticleSystems/Japan/FXJapanCapitalShipWaterMist01.xml" />
+		<Include type="all" source="FXParticleSystems/Japan/FXJapanCapitalShipWaterMist02.xml" />
+		
+		<Include type="all" source="FXParticleSystems/Allied/FXAlliedAircraftCarrierFroth.xml" />
+		<Include type="all" source="FXParticleSystems/Allied/FXAlliedAircraftCarrierWaterMist.xml" />
+		
+		<Include type="all" source="FXParticleSystems/Soviet/FXSovietDreadnaughtFroth.xml" />
+		<Include type="all" source="FXParticleSystems/Soviet/FXSovietDreadnaughtWaterMist.xml" />
+		
+	
+
+
+
+	
+			<!-- 中立特效 -->
+		
+		<Include type="all" source="FXParticleSystems/PoliceLight.xml" />
+	</Includes>
+</AssetDeclaration>

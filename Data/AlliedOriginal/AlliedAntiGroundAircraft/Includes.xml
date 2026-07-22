@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 维和轰炸机 GameObject -->
+		<Include type="all" source="AlliedAntiGroundAircraft.xml" />
+		
+		<!-- 维和轰炸机 导弹抛射体 -->
+		<Include type="all" source="AlliedAntiGroundAircraftMissileProjectile.xml" />
+	</Includes>
+</AssetDeclaration>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<ObjectCreationList
+		id="OCL_AlliedAttackDrones">
+		<CreateObject
+			Options="IGNORE_ALL_OBJECTS RETURN_TO_SOURCE ISSUE_ATTACK_AFTER_CREATION MOVE_USES_STRAFE_UPDATE OFFSET_IN_LOCAL_SPACE ORIENT_IN_PRIMARY_DIRECTION INHERIT_ATTRIBUTES_FROM_SOURCE COPY_CREATORS_UPGRADES"
+			Disposition="LIKE_EXISTING"
+			StatusToCopyFromParent="UNDER_IRON_CURTAIN" 
+			Count="1">
+			<Offset
+				x="-25"
+				y="0"
+				z="0" />
+			<CreateObject>AlliedAttackDrone</CreateObject>
+		</CreateObject>
+	</ObjectCreationList>
+	
+	<ObjectCreationList
+		id="AUAntiStructureShip_Die_OCL">
+		<CreateObject
+			Options="IGNORE_ALL_OBJECTS"
+			Disposition="LIKE_EXISTING INHERIT_VELOCITY"
+			Count="1"
+			VelocityScale="20.0"
+			MinForceMagnitude="1.0"
+			MaxForceMagnitude="2.0"
+			MinForcePitch="90d"
+			MaxForcePitch="75d">
+			<CreateObject>AlliedAntiStructureShip_Collapse</CreateObject>
+		</CreateObject>
+	</ObjectCreationList>	
+</AssetDeclaration>

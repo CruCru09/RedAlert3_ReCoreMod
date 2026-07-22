@@ -1,0 +1,1816 @@
+﻿<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDIArtilleryMiss_Medium">
+		<NuggetList>
+			<!--
+			<DynamicDecal
+				Decal				= "FXArtilleryBlastMedium"
+				Size				= "45"
+				OpacityStart		= "0"
+				OpacityFadeTimeOne	= "0s"
+				OpacityPeak			= "1"
+				OpacityPeakTime		= "1s"
+				OpacityFadeTimeTwo	= "4s"
+				OpacityEnd			= "0"
+				StartingDelay		= "0s"
+				OnlyIfOnLand		="true"
+				Lifetime			= "5s">
+				<Color R="1" G="1" B="1" />
+				<Offset x="0" y="0" />
+			</DynamicDecal>
+			-->
+			<TerrainScorch
+				Type		= "RANDOM"
+				Weather		= "NORMAL"
+				Radius		= "50" >
+				<RandomRange Low="SCORCH_9"
+							 High="SCORCH_16" />
+			</TerrainScorch>
+
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Explosion"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Dirt"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Dots"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Fire"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Flash"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Shockwave"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_SphereShock"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Sparks"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Light"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDIArtilleryMiss">
+		<NuggetList>
+			<!--
+			<DynamicDecal
+				Decal				= "FXArtDecal"
+				Size				= "55"
+				OpacityStart		= "0"
+				OpacityFadeTimeOne	= "0s"
+				OpacityPeak			= "1"
+				OpacityPeakTime		= "1s"
+				OpacityFadeTimeTwo	= "4s"
+				OpacityEnd			= "0"
+				StartingDelay		= "0s"
+				OnlyIfOnLand		="true"
+				Lifetime			= "5s">
+				<Color R="1" G="1" B="1" />
+				<Offset x="0" y="0" />
+			</DynamicDecal>
+			-->
+			<TerrainScorch
+				Type		= "RANDOM"
+				Weather		= "NORMAL"
+				Radius		= "40" >
+				<RandomRange Low="SCORCH_9"
+							 High="SCORCH_16" />
+			</TerrainScorch>
+
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Explosion"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Dirt"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Dots"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Dust"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Fire"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Flash"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Shockwave"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Smoke"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Sparks"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<!--	<Sound Value="GDI_GenericCanon_WeaponShellDrop" /> -->
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDIMachineGun_Medium_Hit">
+		<NuggetList>
+			<Sound Value="Impact_Bullet" />
+			<ParticleSystem
+				Particle="GDIMachineGun_MedMiss_Dirt"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDIMachineGun_MedMiss_Rock"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDIMachineGun_MedHit_Fire"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDIMachineGun_MedHit_Sparks"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDIMachineGun_MedHit_Ric"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDIMachineGun_MedHit_Fire"
+				OrientToObject="true" />
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDI_GuardianCannon_DieExplosion">
+		<NuggetList>
+			<ParticleSystem
+				Particle="Dam_Small"
+			/>
+			<ParticleSystem
+				Particle="GDIVehicleMED_DeathFire">
+				<Offset x="0.0" y="0.0" z="10.0"/>
+			</ParticleSystem>
+			<TerrainScorch
+				Type		= "RANDOM"
+				Weather		= "NORMAL"
+				Radius		= "50" >
+				<RandomRange Low="SCORCH_9"
+							High="SCORCH_16" />
+			</TerrainScorch>
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+
+	<FXList id="FX_GDIShieldHit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDI_Shield_Hit"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDI_Shield_Hit_Sparks"
+				Ricochet="true" />
+			<Sound Value="GDI_Armadillo_VehM_DozerBladeRicochetMS"/>
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDI_CommandoA_SatchelChargeExplosion">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIVehicleLRG_DeathDirt">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleLRG_DeathDist">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleLRG_DeathExpl">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleLRG_DeathFinalDirt">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleLRG_DeathFire">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleLRG_DeathLight">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleLRG_DeathShockwave">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleLRG_DeathSmoke">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleLRG_DeathSphereShock">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+			<Sound Value="GDI_CommandoA_SatchelChargeExplosionMS" />
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+
+	<FXList id="FX_DirtHit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="DirtHit_Dirt"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="DirtHit_Dust"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="DirtHit_Rocks"
+				OrientToObject="true"
+				Ricochet="true" />
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+
+
+	<FXList id="FX_Groundpound_Hit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="Groundpound_Dust">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="Groundpound_Debris">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="Groundpound_Shockwave">
+			</ParticleSystem>
+			<DynamicDecal
+				Decal				= "FXNukeMarkA"
+				Size				= "100"
+				OpacityStart		= "0"
+				OpacityFadeTimeOne	= "0s"
+				OpacityPeak			= ".75"
+				OpacityPeakTime		= "10s"
+				OpacityFadeTimeTwo	= "30s"
+				OpacityEnd			= "0"
+				StartingDelay		= "0s"
+				OnlyIfOnLand		="true"
+				Lifetime			= "55s">
+				<Color R="0" G="0" B="0" />
+				<Offset x="0" y="0" />
+			</DynamicDecal>
+			<Sound Value="VehicleExplosionCarMS" />
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_RailGunFire">
+		<NuggetList>
+			<ParticleSystem
+				Particle="RailgunCore"
+				UseTarget="true"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="RailgunThreads"
+				UseTarget="true"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="RailgunThreads"
+				UseTarget="true"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="RailgunThreads"
+				UseTarget="true"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="RailgunFireFlash"/>
+			<ParticleSystem
+				Particle="RailgunFireSmoke"/>
+			<ParticleSystem
+				Particle="RailgunFireDistort"/>
+
+			<!-- <Sound Value="ZoneTrooperGunFire" /> -->
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+
+	<FXList id="FX_TankHit">
+		<NuggetList>
+
+			<ParticleSystem
+				Particle="GDIShellMissSparks"
+				OrientToObject="true"
+				Ricochet="true">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIShellMissSparks02"
+				OrientToObject="true"
+				Ricochet="true">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIShellMissFlash"
+				OrientToObject="true"
+				Ricochet="true">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIShellMissDebris"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<Sound Value="Impact_Vehicle_CannonDamage" />
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDIRocketHit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_Blast"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_Debris"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_Fire"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_Flash"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_Light"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_Sparks"
+				OrientToObject="true"
+				Ricochet="true" />
+			<!-- REMOVING SCORCH FOR POTENTIAL LOD ISSUES.  LET'S SEE IF ANYONE MISSES IT. (Aram)
+			<TerrainScorch
+				Type		= "RANDOM"
+				Weather		= "NORMAL"
+				Radius		= "8" >
+				<RandomRange Low="SCORCH_9"
+							High="SCORCH_16" />
+			</TerrainScorch>
+					 -->
+			<ViewShake 
+				Type = "SUBTLE" />
+				
+			<!-- <Sound Value="Explosion_MediumMS" /> -->
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDIRocketHit_AOE">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_Blast"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_Debris"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_ExplAOE"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_FireAOE"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_Flash"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_Light"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_ShockwaveAOE"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIRocket_Med_Hit_Sparks"
+				OrientToObject="true"
+				Ricochet="true" />
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDIAircraftFWeaponA_Miss">
+		<NuggetList>
+			<!--
+			<DynamicDecal
+				Decal				= "FXArtilleryBlastMedium"
+				Size				= "45"
+				OpacityStart		= "0"
+				OpacityFadeTimeOne	= "0s"
+				OpacityPeak			= "1"
+				OpacityPeakTime		= "1s"
+				OpacityFadeTimeTwo	= "4s"
+				OpacityEnd			= "0"
+				StartingDelay		= "0s"
+				OnlyIfOnLand		="true"
+				Lifetime			= "5s">
+				<Color R="1" G="1" B="1" />
+				<Offset x="0" y="0" />
+			</DynamicDecal>
+			-->
+			<TerrainScorch
+				Type		= "RANDOM"
+				Weather		= "NORMAL"
+				Radius		= "10" >
+				<RandomRange Low="SCORCH_9"
+							High="SCORCH_16" />
+			</TerrainScorch>
+
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Explosion"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Dirt"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Dots"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Dust"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Fire"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Flash"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_Shockwave"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryMiss_SphereShock"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<!--
+			<ParticleSystem
+				Particle="NodArt_Sparks01"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			-->
+			<!--	<Sound Value="GDI_GenericCanon_WeaponShellDrop" /> -->
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDIArtilleryHit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIArtilleryHit_Distortion"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryHit_Dots"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryHit_Fire"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryHit_Light"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryHit_Shockwave"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryHit_Smoke"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtilleryHit_Sphereshock"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<TerrainScorch
+				Type		= "RANDOM"
+				Weather		= "NORMAL"
+				Radius		= "50" >
+				<RandomRange Low="SCORCH_9"
+							High="SCORCH_16" />
+			</TerrainScorch>
+			<!--	<Sound Value="GDI_GenericCanon_WeaponShellDrop" /> -->
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDIBlastLight_Miss">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIBlastLight_Miss_Dirt"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="15.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBlastLight_Miss_Light"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBlastLight_Miss_Shockwave"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="1.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBlastLight_Miss_SphereShock"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDIBlastLight_Hit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIBlastLight_Hit_Distortion"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBlastLight_Hit_Dots"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBlastLight_Hit_Fire"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBlastLight_Hit_Light"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBlastLight_Hit_Shockwave"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBlastLight_Hit_Smoke"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBlastLight_Hit_Sphereshock"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<!--	<Sound Value="GDI_GenericCanon_WeaponShellDrop" /> -->
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_SonicEarthquake">
+		<NuggetList>
+			<Sound Value="GDI_Rhino_VehAG_PoundWeaponPoundMS"/>
+			<ParticleSystem
+				Particle="SonicEarthquake_Cracks"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="1.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="SonicEarthquake_CracksCenter"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="1.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="SonicEarthquake_Distort"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="SonicEarthquake_Dust"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="SonicEarthquake_Shockwave">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<FXList id="FX_GDIShellMiss_WithAudio">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIShellMissDebris"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIShellMissDirt"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<Sound Value="GDI_Medium_Cannon_Impact1MS" />
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDIShockwaveArtilery">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDISWDebris"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDISWDirt"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDISWDots"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDISWDust"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDISWExplosion"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDISWFlash"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDISWRing"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<Sound Value="GDI_ShockwaveArtillery_ImpactExplosion" />
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDIBombExpl">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIBombDebris"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDISWDirt"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBombDots"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDISWDust"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBombExplosion"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBombFlash"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBombShockwave"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDIVehicleExplode">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIVehicleN_DeathChunks">
+				<Offset x="0.0" y="0.0" z="5.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleN_DeathEmbers">
+				<Offset x="0.0" y="0.0" z="5.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleN_DeathEmbersLarge">
+				<Offset x="0.0" y="0.0" z="5.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleN_DeathFlash">
+				<Offset x="0.0" y="0.0" z="5.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleN_DeathLight">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleN_DeathSmoke">
+				<Offset x="0.0" y="0.0" z="5.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleN_DeathSphereShock">
+				<Offset x="0.0" y="0.0" z="5.0"/>
+			</ParticleSystem>
+			<!-- <Sound Value="VehicleSmallerExplosionTransportMS" /> -->
+			<!--
+			<DynamicDecal
+				Decal		= "FXNukeMarkA"
+				Size			= "50"
+				OpacityStart		= "0"
+				OpacityFadeTimeOne	= "0s"
+				OpacityPeak			= "100"
+				OpacityPeakTime		= "1000s"
+				OpacityFadeTimeTwo	= "3000s"
+				OpacityEnd			= "0"	
+				StartingDelay	= "0s"
+				Lifetime		= "50s">
+				<Color R="198" G="150" B="128" />
+				<Offset x="0" y="0" />
+			</DynamicDecal>
+		-->
+			<TerrainScorch
+				Type		= "RANDOM"
+				Weather		= "NORMAL"
+				Radius		= "25" >
+				<RandomRange Low="SCORCH_9"
+							 High="SCORCH_16" />
+			</TerrainScorch>
+
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDIVehicleExplode_Large">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIVehicleL_DeathDebrisSlave">
+				<Offset x="0.0" y="0.0" z="15.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleL_DeathDirt">
+				<Offset x="0.0" y="0.0" z="25.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleL_DeathDistortion">
+				<Offset x="0.0" y="0.0" z="25.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleL_DeathExp">
+				<Offset x="0.0" y="0.0" z="25.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleL_DeathFire">
+				<Offset x="0.0" y="0.0" z="25.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleL_DeathLight">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleL_DeathShockwave">
+				<Offset x="0.0" y="0.0" z="25.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleL_DeathSphereShock">
+				<Offset x="0.0" y="0.0" z="25.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleL_DeathSmoke">
+				<Offset x="0.0" y="0.0" z="25.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleL_DeathSphereShock">
+				<Offset x="0.0" y="0.0" z="25.0"/>
+			</ParticleSystem>
+			<TerrainScorch
+				Type		= "RANDOM"
+				Weather		= "NORMAL"
+				Radius		= "70" >
+				<RandomRange Low="SCORCH_7"
+							 High="SCORCH_16" />
+			</TerrainScorch>
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- please keep this in sync with FX_GDIVehicleExplode_Medium_WithAudio below, thanks -->
+	<FXList id="FX_GDIVehicleExplode_Medium">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIVehicleMed_DeathChunks">
+				<Offset x="0.0" y="0.0" z="5.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleMed_DeathEmbers">
+				<Offset x="0.0" y="0.0" z="5.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleMed_DeathEmbersLarge">
+				<Offset x="0.0" y="0.0" z="5.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleMed_DeathFlash">
+				<Offset x="0.0" y="0.0" z="5.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleMed_DeathLight">
+				<Offset x="0.0" y="0.0" z="0.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleMed_DeathSmoke">
+				<Offset x="0.0" y="0.0" z="5.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleMed_DeathSmokeBase">
+				<Offset x="0.0" y="0.0" z="5.0"/>
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleMed_DeathSphereShock">
+				<Offset x="0.0" y="0.0" z="5.0"/>
+			</ParticleSystem>
+			<TerrainScorch
+				Type		= "RANDOM"
+				Weather		= "NORMAL"
+				Radius		= "40" >
+				<RandomRange Low="SCORCH_1"
+							 High="SCORCH_16" />
+			</TerrainScorch>
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<FXList id="FX_GDI_ArtilleryFire">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIArtillery_Dots"
+				OrientToObject="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtillery_Dust"
+				OrientToObject="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtillery_Fire"
+				OrientToObject="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtillery_FireDistort"
+				OrientToObject="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtillery_FireLight"
+				OrientToObject="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIArtillery_Smoke"
+				OrientToObject="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<!-- <Sound Value="GDI_CommandPostGolemCannonFire" /> -->
+		</NuggetList>
+	</FXList>
+	
+	
+	
+	<!-- please keep this in sync with FX_GDIVehicleL_Damage_NoAudiom, thanks -->
+	<FXList id="FX_GDIVehicleL_Damage">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIVehicleL_DamageChunks"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="15.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleL_DamageEmbers"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="15.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleL_DamageExpl"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="20.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIVehicleL_DamageSmokeHit"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="15.0" />
+			</ParticleSystem>
+			<Sound Value="VehicleLarge_DamagedMS" />
+		</NuggetList>
+	</FXList>
+	
+	<!-- 这个！弹壳落下 -->
+	<FXList id="FX_GDI_CommandPostGolemCannonFire">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIPredGunDust"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDIPredGunFire"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDIPredGunGlow"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="TankShellEject"
+				OrientToObject = "true">
+				<Offset x="-30.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="JuggSmoke"
+				OrientToObject = "true">
+				<Offset x="-30.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<!-- <Sound Value="GDI_CommandPostGolemCannonFire" /> -->
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_GDI_JuggernaughtShellDust">
+		<NuggetList>
+			<ParticleSystem
+				Particle="FP_Step">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FP_StepLarge">
+			</ParticleSystem>
+			<Sound Value="NOD_Medium_Cannon_ShellEjectGroundImpact"/>
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_RailAtBoneFX">
+		<NuggetList>
+			<ParticleSystem
+				Particle="railshotdots"
+				OrientToObject="true" />
+			<ViewShake 
+				Type = "NORMAL" />
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_GDILightMissileLaunch">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIMissileMan_LaunchDust"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDIMissileMan_LaunchFire"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDIMissileMan_LaunchFlash"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDIMissileMan_LaunchGlow"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDIMissileMan_Backfire"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDIMissileMan_BackfireGlow"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDIMissileMan_BackfireSmoke"
+				OrientToObject="true" />
+		</NuggetList>
+	</FXList>
+
+	<FXList id="FX_WarHawkWarhead">
+		<NuggetList>
+			<ParticleSystem
+					Particle="WarHawkGeom">
+				<Offset x="0.0" y="0.0" z="3.0" />
+			</ParticleSystem>
+			<ParticleSystem
+					Particle="WarHawkGeom">
+				<Offset x="0.0" y="0.0" z="3.0" />
+			</ParticleSystem>
+
+			<ViewShake
+					Type = "NORMAL" />
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_RocketImpact">
+		<NuggetList>
+			<ParticleSystem
+				Particle="XPL_Add">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="XPL_Fire">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="XPL_Dirt">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="XPL_Embers">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="XPL_FireAdd">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="XPL_FireAnimAdd">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="XPL_Smoke">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_FirehawkBomb">
+		<NuggetList>
+			<ParticleSystem
+				Particle="WarHawkFlash">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="WarHawkGeom">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="WarHawkGeom02">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="WarHawkExp">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="WarHawkDirt">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="WarHawkDirt02">
+			</ParticleSystem>
+			<!--	Sound
+			Value="FirehawkFirebombExplosion">
+		End -->
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_RadarBomb">
+		<NuggetList>
+			<ParticleSystem
+				Particle="AirBomb_Exp">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="AirBomb_Exp2">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="AirBomb_Exp3">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="AirBomb_Glow">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="AirBomb_Glow2">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="AirBomb_Shockwave">
+			</ParticleSystem>
+
+			<!--	Sound
+			Value="FirehawkFirebombExplosion">
+		End -->
+		</NuggetList>
+	</FXList>
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+
+	<FXList id="FX_BattleshipExp">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIBS_Exp">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBS_Exp2">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBS_Exp3">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBS_Glow">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBS_Glow2">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDIBS_Shockwave">
+			</ParticleSystem>
+			<Sound Value="NOD_Battleship_DieMS" />
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_EMPExplosion">
+		<NuggetList>
+			<ParticleSystem
+				Particle = "EMPBlast">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle = "EMPBlast02">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle = "EMPBlast03">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle = "EMPCard">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle = "EMPCard02">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle = "EMPCard03">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<Sound Value="EMP_WeaponFire" />
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_FieldRepairs">
+		<NuggetList>
+			<ParticleSystem
+				Particle = "FieldRepairs_Dots">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle = "FieldRepairs_Flash">
+				<Offset x="0.0" y="0.0" z="30.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle = "FieldRepairs_Icon">
+				<Offset x="0.0" y="0.0" z="50.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle = "FieldRepairs_Rays">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle = "FieldRepairs_Sparks">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle = "FieldRepairs_Swirlies">
+				<Offset x="0.0" y="0.0" z="50.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle = "FieldRepairs_Trails">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle = "FieldRepairs_TrailSphere">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<Sound Value="EMP_WeaponFire" />
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_ClearGarrison">
+		<NuggetList>
+			<ParticleSystem
+				Particle="XPCG_Add"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="XPCG_Distort"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="XPCG_Flames"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="XPCG_Glass"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="XPCG_Smoke"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+		</NuggetList>
+	</FXList>
+	
+	<!-- +++++ This FXList is referenced in code (Object.cpp), so make sure you
+	remove that if you get rid of this data. +++++++ -->
+	<FXList id="FX_DecoyDeath">
+		<NuggetList>
+
+			<!-- Old fx
+			<ParticleSystem
+				Particle="DecoyDeath_Distort"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="DecoyDeath_Shockwave"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="DecoyDeath_Sparks"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="DecoyDeath_Sphere"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+
+			-->
+
+			<ParticleSystem
+				Particle="DecoyArmyDeath"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="DecoyArmyDeath02"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="DecoyArmyDeath03"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="DecoyArmyGrid"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<Sound Value="NOD_DecoyArmy_Die" />
+		</NuggetList>
+	</FXList>
+	
+	<!-- ++++++++++++++++++++++++++++++++++++++++++++ -->
+	<FXList id="FX_GDI_Nuke">
+		<NuggetList>
+			<Sound Value="GDI_Nuke_LiquidTiberiumBombMS" />
+			<ParticleSystem
+				Particle="NodNukeBlastDist"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeBaseDustExp"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeTopDust"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeBlast01"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="NODNukeBlast02"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeBlast03"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeBlast04"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="NodNukeColumnDist"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeColumnDust"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeColumnFire"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeAdd"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeAlpha"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeBaseGlow"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeBaseFire"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeBaseDustSuck"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="NodNukeBaseDist"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="NodNukeBaseDist02"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeBaseSW"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GDINukeBaseSW2"
+				OrientToObject="true" />
+			<DynamicDecal
+				Decal				= "EXNukeDecal"
+				Size				= "450"
+				OpacityStart		= "0"
+				OpacityFadeTimeOne	= "4s"
+				OpacityPeak			= "1"
+				OpacityPeakTime		= "140s"
+				OpacityFadeTimeTwo	= "50s"
+				OpacityEnd			= "0"
+				StartingDelay		= "0s"
+				OnlyIfOnLand		="true"
+				Lifetime			= "190s">
+				<Color R="120" G="240" B="120" />
+				<Offset x="0" y="0" />
+			</DynamicDecal>
+
+			<!-- 
+			<DynamicDecal
+				Decal				= "EXNukeDecal"
+				Size				= "450"
+				OpacityStart		= "0"
+				OpacityFadeTimeOne	= "0s"
+				OpacityPeak			= "1"
+				OpacityPeakTime		= "140s"
+				OpacityFadeTimeTwo	= "50s"
+				OpacityEnd			= "0"	
+				StartingDelay		= "0s"
+				Lifetime			= "190s">
+				<Color R="1" G="1" B="1" />
+				<Offset x="0" y="0" />
+			</DynamicDecal>
+			-->
+
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_CarsExplode">
+		<NuggetList>
+			<ParticleSystem
+				Particle="CarXP_Glass">
+			</ParticleSystem>
+
+			<Sound Value="Explosion_NeutralVehicleMS" />
+			<!-- <Sound Value="FireHawkFireBombExplosion" /> -->
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_TeraSweepExp_Lg">
+		<NuggetList>
+			<ParticleSystem
+				Particle="TeraDistortRingA_Lg"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TeraRingA_Lg"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TeraGlowRingA_Lg"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TeraGlowRadialEcho_Lg"
+				OrientToObject = "false">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TeraGlowRadial3Echo_Lg"
+				OrientToObject = "false">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TeraRingBEcho_Lg"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TeraSonicBlast_Dust"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TeraSparkRingA_Lg"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="5.0" />
+			</ParticleSystem>
+			<!-- <Sound Value="GDI_Orca_EchoCannonImpact" /> -->
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_MidAirFlakExplosion">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIMidAir_Add"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIMidAir_Distortion"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIMidAir_Explosions"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIMidAir_Flak"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIMidAir_Flash"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIMidAir_Smoke"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="GDIMidAir_Spark"
+				Ricochet="true" />
+			<Sound Value="Impact_Bullet" />
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_NEU_ForgottenGorilla_JumpLandImpact">
+		<NuggetList>
+			<Sound Value="NEU_ForgottenGorilla_JumpLand"/>
+			<TerrainScorch
+				Type		= "RANDOM"
+				Weather		= "NORMAL"
+				Radius		= "30" >
+				<RandomRange Low="SCORCH_9"
+							 High="SCORCH_16" />
+			</TerrainScorch>
+			<ParticleSystem
+				Particle="TiberiumBomb_Explosion"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TiberiumBomb_Dirt"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TiberiumBomb_Dots"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TiberiumBomb_Fire"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TiberiumBomb_Flash"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TiberiumBomb_Shockwave"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TiberiumBomb_SphereShock"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TiberiumBomb_Sparks"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="TiberiumBomb_Light"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_RockDestructable1_Damage">
+		<NuggetList>
+			<Sound Value="NEU_RockDestructable1_DamageImpactExplosion"/>
+			<ParticleSystem
+				Particle="GarStruct_DamageChunksBig"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GarStruct_DamageEmbers"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GarStruct_DamageFlash"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GarStruct_DamageLight"
+				OrientToObject="true" />
+			<ParticleSystem
+				Particle="GarStruct_DamageSmokeHit"
+				OrientToObject="true" />
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_TankHitVehicle">
+		<NuggetList>
+
+			<ParticleSystem
+				Particle="GDICannon_Hit_Debris"
+				OrientToObject="true"
+				Ricochet="true">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDICannon_Hit_Fire"
+				OrientToObject="true"
+				Ricochet="true">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDICannon_Hit_Flash"
+				OrientToObject="true"
+				Ricochet="true">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDICannon_Hit_Light"
+				OrientToObject="true"
+				Ricochet="true">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="GDICannon_Hit_Sparks"
+				OrientToObject="true"
+				Ricochet="true">
+				<Offset x="0.0" y="0.0" z="10.0" />
+			</ParticleSystem>
+			<Sound Value="Impact_Vehicle_CannonDamage" />
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_GDIBombHit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="GDIBombHit_Dist" />
+			<ParticleSystem
+				Particle="GDIBombHit_Dots" />
+			<ParticleSystem
+				Particle="GDIBombHit_Expl" />
+			<ParticleSystem
+				Particle="GDIBombHit_Fire" />
+			<ParticleSystem
+				Particle="GDIBombHit_Light" />
+			<ParticleSystem
+				Particle="GDIBombHit_Shockwave" />
+			<ParticleSystem
+				Particle="GDIBombHit_Smoke" />
+			<ParticleSystem
+				Particle="GDIBombHit_SphereShock" />
+			<Sound Value="GDI_MiniOrca_WeaponImpactExplosion" />
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_RailGunHit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="XPRailHit_Spark"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="RailShot_Distort"
+				OrientToObject="true"
+				Ricochet="true" />
+			<ParticleSystem
+				Particle="RailShot_Glow"
+				OrientToObject="true"
+				Ricochet="true" />
+		</NuggetList>
+	</FXList>
+	
+	
+	<FXList id="FX">
+		<NuggetList>
+			<ParticleSystem
+				Particle="XPStrucHit_DustSlave"
+				Ricochet="true" />
+		</NuggetList>
+	</FXList>
+</AssetDeclaration>

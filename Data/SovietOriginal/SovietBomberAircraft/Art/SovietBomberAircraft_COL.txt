@@ -1,0 +1,6 @@
+<BoneVolume BoneName="BONE_D_08" Mass="96390" Spinniness="3.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="53.2046" HalfSizeY="14.0883" HalfSizeZ="12.7008" >
+		<Translation x="0.670933" y="-0.169209" z="0.0" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>

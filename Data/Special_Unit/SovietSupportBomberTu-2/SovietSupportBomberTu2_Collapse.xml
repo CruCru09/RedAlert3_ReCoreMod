@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xi="http://www.w3.org/2001/XInclude">
+	<Tags></Tags>
+	<Includes>
+    <Include
+		type="all"
+		source="ART:SUSupportBomber_COL.w3x" />
+<!--
+    <Include
+		type="all"
+		source="ART:SUSupportBomber_D.xml" />
+-->				
+    <Include
+		type="instance"
+		source="DATA:BaseObjects/BaseCollapsingObject.xml" />
+	</Includes>
+	<GameObject
+		id="SovietSupportBomberTu2_Collapse"
+		inheritFrom="BaseCollapsingObject" 
+		EditorName="SovietSupportBomberTu2_Collapse">
+		<Draws>
+			<DynamicsDraw 
+			id="ModuleTag_Draw" 
+			Collision="NONINTERCOLLIDING"
+			FlingPerturbation="15"
+			Explodiness="8">
+			<ModelConditionState
+				ParseCondStateType="PARSE_DEFAULT">
+				<Model
+					Name="SUSupportBomberTu2_COL" />
+<!--
+					<Texture
+						Original="SUSupportBomber"
+						New="SUSupportBomber_D" />	
+-->											
+					<!-- FX for 5 Gibs..3FX each --> 
+					<!--Gib03-->
+
+					<ParticleSysBone
+						BoneName="BONE_D_01"
+						FXParticleSystemTemplate="KirovDestructionMainExplosion"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>          
+					<ParticleSysBone
+						BoneName="BONE_D_01"
+						FXParticleSystemTemplate="KirovDestructionMainFire01"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>
+					<ParticleSysBone
+						BoneName="BONE_D_01"
+						FXParticleSystemTemplate="KirovDestructionMainFireLight"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>          
+					<ParticleSysBone
+						BoneName="BONE_D_01"
+						FXParticleSystemTemplate="KirovDestructionMainSmoke01"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>
+					<ParticleSysBone
+						BoneName="BONE_D_01"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterFlash"
+						FollowBone="true"
+						OnlyIfOnWater="true"/>
+					<ParticleSysBone
+						BoneName="BONE_D_01"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterFlashLight"
+						FollowBone="true" 
+						OnlyIfOnWater="true"/>          
+					<ParticleSysBone
+						BoneName="BONE_D_01"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterBubbles"
+						FollowBone="true"
+						OnlyIfOnWater="true"/>
+						
+					<ParticleSysBone
+						BoneName="BONE_D_02"
+						FXParticleSystemTemplate="KirovDestructionMainExplosion"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>          
+					<ParticleSysBone
+						BoneName="BONE_D_02"
+						FXParticleSystemTemplate="KirovDestructionMainFire01"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>
+					<ParticleSysBone
+						BoneName="BONE_D_02"
+						FXParticleSystemTemplate="KirovDestructionMainFireLight"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>          
+					<ParticleSysBone
+						BoneName="BONE_D_02"
+						FXParticleSystemTemplate="KirovDestructionMainSmoke01"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>
+					<ParticleSysBone
+						BoneName="BONE_D_02"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterFlash"
+						FollowBone="true"
+						OnlyIfOnWater="true"/>
+					<ParticleSysBone
+						BoneName="BONE_D_02"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterFlashLight"
+						FollowBone="true" 
+						OnlyIfOnWater="true"/>          
+					<ParticleSysBone
+						BoneName="BONE_D_02"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterBubbles"
+						FollowBone="true"
+						OnlyIfOnWater="true"/>
+						
+					<ParticleSysBone
+						BoneName="BONE_D_04"
+						FXParticleSystemTemplate="KirovDestructionMainExplosion"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>          
+					<ParticleSysBone
+						BoneName="BONE_D_04"
+						FXParticleSystemTemplate="KirovDestructionMainFire01"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>
+					<ParticleSysBone
+						BoneName="BONE_D_04"
+						FXParticleSystemTemplate="KirovDestructionMainFireLight"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>          
+					<ParticleSysBone
+						BoneName="BONE_D_04"
+						FXParticleSystemTemplate="KirovDestructionMainSmoke01"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>
+					<ParticleSysBone
+						BoneName="BONE_D_04"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterFlash"
+						FollowBone="true"
+						OnlyIfOnWater="true"/>
+					<ParticleSysBone
+						BoneName="BONE_D_04"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterFlashLight"
+						FollowBone="true" 
+						OnlyIfOnWater="true"/>          
+					<ParticleSysBone
+						BoneName="BONE_D_04"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterBubbles"
+						FollowBone="true"
+						OnlyIfOnWater="true"/>
+						
+					<ParticleSysBone
+						BoneName="BONE_D_05"
+						FXParticleSystemTemplate="KirovDestructionMainExplosion"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>          
+					<ParticleSysBone
+						BoneName="BONE_D_05"
+						FXParticleSystemTemplate="KirovDestructionMainFire01"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>
+					<ParticleSysBone
+						BoneName="BONE_D_05"
+						FXParticleSystemTemplate="KirovDestructionMainFireLight"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>          
+					<ParticleSysBone
+						BoneName="BONE_D_05"
+						FXParticleSystemTemplate="KirovDestructionMainSmoke01"
+						FollowBone="true"
+						OnlyIfOnLand="true"/>
+					<ParticleSysBone
+						BoneName="BONE_D_05"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterFlash"
+						FollowBone="true"
+						OnlyIfOnWater="true"/>
+					<ParticleSysBone
+						BoneName="BONE_D_05"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterFlashLight"
+						FollowBone="true" 
+						OnlyIfOnWater="true"/>          
+					<ParticleSysBone
+						BoneName="BONE_D_05"
+						FXParticleSystemTemplate="AlliedCarrierDestructionUnderwaterBubbles"
+						FollowBone="true"
+						OnlyIfOnWater="true"/>
+						
+				<xi:include
+					href="DATA:Includes/VehicleCollapseParticles/SovietVehicleCollapseParticles.xml"
+					xpointer="xmlns(n=uri:ea.com:eala:asset) xpointer(/n:SovietVehicleCollapseParticles/child::*)" />
+				
+				
+			</ModelConditionState>
+				<BoneVolumes>
+				
+<BoneVolume BoneName="BONE_D_01" Mass="181809" Spinniness="1.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="39.8909" HalfSizeY="38.7672" HalfSizeZ="11.6114" >
+		<Translation x="6.96959" y="6.16204" z="11.6114" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_02" Mass="11158" Spinniness="3.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="14.9643" HalfSizeY="26.7504" HalfSizeZ="2.75317" >
+		<Translation x="6.02564" y="71.529" z="11.9812" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_03" Mass="2073" Spinniness="3.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="8.66391" HalfSizeY="12.9292" HalfSizeZ="1.82833" >
+		<Translation x="-60.7324" y="42.8515" z="12.4154" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_04" Mass="44554" Spinniness="3.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="51.2725" HalfSizeY="9.04808" HalfSizeZ="9.48541" >
+		<Translation x="-18.3908" y="-26.3808" z="12.9798" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_05" Mass="14105" Spinniness="3.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="16.6859" HalfSizeY="30.4584" HalfSizeZ="2.74125" >
+		<Translation x="4.41547" y="-65.4707" z="12.164" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+<BoneVolume BoneName="BONE_D_06" Mass="1523" Spinniness="3.0" ContactTag="DEBRIS" >
+	<Box HalfSizeX="8.66391" HalfSizeY="12.9292" HalfSizeZ="1.34357" >
+		<Translation x="-60.7324" y="-42.0798" z="12.4433" />
+		<Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+	</Box>
+</BoneVolume>
+
+
+			</BoneVolumes>
+			<Lifetime
+				Delay="5s"
+				FadeTime="10s" />
+		</DynamicsDraw>
+	</Draws>
+	
+	<Behaviors>
+		<LifetimeUpdate
+			id="ModuleTag_LifeTime"
+			MinLifetime="15s"
+			MaxLifetime="20s" />	
+		<SlowDeath
+			id="ModuleTag_Death"
+			SinkDelay="1s"
+			SinkRate="1"
+			DestructionDelay="15s">
+			<DieMuxData
+				DeathTypes="ALL" />
+		</SlowDeath>
+	</Behaviors>
+	
+</GameObject>
+</AssetDeclaration>

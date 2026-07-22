@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="ScatterableWeapon">
+		<ScatterRadiusVsType
+			Radius="70.0"
+			RequiredModelConditions="SHRINK_EFFECT">
+			<Filter
+				Rule="ANY"
+				Include="INFANTRY AIRCRAFT VEHICLE HUGE_VEHICLE" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+	
+		<!-- Repair weapon (engineers) 工程师 -->
+    <WeaponTemplate
+		id="ABD_RepairWeapon"
+		FireFX="FX_None"
+		AttackRange="25"
+		RadiusDamageAffects="ALLIES"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		CanFireWhileMoving="true">
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<Nuggets>
+            <DamageNugget
+				Damage="5.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="HEALING"
+				DamageFXType="SOVIET_REPAIR"
+				DeathType="NORMAL">
+                <SpecialObjectFilter
+					Rule="NONE"
+					Include="VEHICLE"
+                    StatusBitFlagsExclude="AIRBORNE_TARGET SUBMERGED NOT_IN_WORLD"/>
+            </DamageNugget>
+			<AttributeModifierNugget
+				AttributeModifierName="AttributeModifier_UnderRepair">
+				<SpecialObjectFilter
+					Rule="NONE"
+					Include="VEHICLE"
+                    StatusBitFlagsExclude="AIRBORNE_TARGET SUBMERGED NOT_IN_WORLD"/>
+			</AttributeModifierNugget>
+				
+        </Nuggets>
+	</WeaponTemplate>
+	
+	<WeaponTemplate
+		id="ABD_SovietCommandoSniperRifle"
+		AttackRange="300.0"
+		WeaponSpeed="999999.0"
+		FireSound="SOV_Commando_GunFire"
+		FireFX="FX_SovietSniperFire"
+		FireVeteranFX="FX_SovietSniperFireHeroic"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="1"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="false"
+		AcceptableAimDelta="10d"
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER"
+		>
+		<PreAttackDelay
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<FiringDuration
+			MinSeconds="1.5s"
+			MaxSeconds="1.5s" />
+		<ClipReloadTime
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<Nuggets>
+		<!--
+			<DamageNugget
+				Damage="1000.0"
+				Radius="0.0"
+				DamageType="SNIPER"
+				DamageFXType="SOVIET_SNIPERRIFLE"
+				DeathType="NORMAL" >
+				<SpecialObjectFilter
+					Rule="ALL"
+					Relationship="ENEMIES" 
+					Exclude="VEHICLE STRUCTURE VALID_TARGET_FOR_C4" />
+			</DamageNugget>		
+		-->
+      <LineDamageNugget
+				Damage="1000.0"
+				LineWidth="5.0"
+				DamageType="SNIPER"
+				DamageFXType="SOVIET_SNIPERRIFLE"
+				DeathType="NORMAL"
+				UseDynamicLineLength="true"
+				OverShootDistance="200.0">
+        <SpecialObjectFilter
+          Rule="NONE"
+          Include="INFANTRY"/>
+      </LineDamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

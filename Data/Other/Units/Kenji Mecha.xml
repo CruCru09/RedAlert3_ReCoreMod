@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include type="all" source="Kenji Mecha/ExperienceLevelTemplate.xml" />
+		<Include type="all" source="Kenji Mecha/FXList.xml" />
+		<Include type="all" source="Kenji Mecha/GameObject.xml" />
+		<Include type="all" source="Kenji Mecha/LogicCommand.xml" />
+		<Include type="all" source="Kenji Mecha/ObjectCreationList.xml" />
+		<Include type="all" source="Kenji Mecha/PackedTextureImage.xml" />
+		<Include type="all" source="Kenji Mecha/Texture.xml" />
+		<Include type="all" source="Kenji Mecha/W3X.xml" />
+		<Include type="all" source="Kenji Mecha/WeaponTemplate.xml" />
+	</Includes>
+</AssetDeclaration>

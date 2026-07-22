@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 多功能步兵炮塔 GameObject -->
+		<Include type="all" source="AlliedBaseDefense.xml" />
+		
+		<!-- 多功能步兵炮塔 SKN -->
+		<Include type="all" source="Art/AlliedBaseDefense_SKN.w3x" />
+		
+		<!-- 多功能步兵炮塔 SKL -->
+		<Include type="all" source="Art/AlliedBaseDefense_SKL.w3x" />
+		
+		<!-- 多功能步兵炮塔 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+	</Includes>
+</AssetDeclaration>

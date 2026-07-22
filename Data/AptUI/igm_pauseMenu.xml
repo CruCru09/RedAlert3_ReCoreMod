@@ -1,0 +1,6 @@
+﻿<?xml version="1.0"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <Includes>
+    <Include type="all" source="DATA:ReCore\data\aptui\igm_pauseMenu\igm_pauseMenu.xml" />
+  </Includes>
+</AssetDeclaration>

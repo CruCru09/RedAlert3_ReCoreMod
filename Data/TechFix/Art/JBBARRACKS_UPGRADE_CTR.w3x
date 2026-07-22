@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<W3DContainer id="JBBARRACKS_NEWUPGRADE" Hierarchy="JBBarracks_UPGRADE">
+		<SubObject SubObjectID="UPGRADE_03" BoneIndex="3">
+			<RenderObject>
+				<Mesh>JBBARRACKS_NEWUPGRADE.UPGRADE_03</Mesh>
+			</RenderObject>
+		</SubObject>
+		<SubObject SubObjectID="UPGRADE_02" BoneIndex="2">
+			<RenderObject>
+				<Mesh>JBBARRACKS_NEWUPGRADE.UPGRADE_02</Mesh>
+			</RenderObject>
+		</SubObject>
+		<SubObject SubObjectID="UPGRADE_01" BoneIndex="1">
+			<RenderObject>
+				<Mesh>JBBARRACKS_NEWUPGRADE.UPGRADE_01</Mesh>
+			</RenderObject>
+		</SubObject>
+	</W3DContainer>
+</AssetDeclaration>

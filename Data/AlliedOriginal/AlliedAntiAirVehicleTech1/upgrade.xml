@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes />
+<!-- These are the dummy upgrades used for the Infantry Fighting [Vehicle,Aircraft,Base Defense] -->
+	<UpgradeTemplate 
+		id="Uprade_IFV_FlakTrooper" 
+		Type="OBJECT" 
+		BuildCost="0"/>
+	<UpgradeTemplate 
+		id="Uprade_IFV_GoldenGun" 
+		Type="OBJECT" 
+		BuildCost="0"/>
+	<UpgradeTemplate
+		id="Uprade_IFV_MachineGun"
+		Type="OBJECT"
+		BuildCost="0"/>
+	<UpgradeTemplate
+		id="Uprade_IFV_JapanMachineGun"
+		Type="OBJECT"
+		BuildCost="0"/>	
+	<UpgradeTemplate
+		id="Uprade_IFV_MissleTrooper"
+		Type="OBJECT"
+		BuildCost="0"/>
+	<UpgradeTemplate
+		id="Uprade_IFV_Pistol"
+		Type="OBJECT"
+		BuildCost="0"/>
+	<UpgradeTemplate
+		id="Uprade_IFV_PlasmaBazooka"
+		Type="OBJECT"
+		BuildCost="0"/>
+	<UpgradeTemplate
+		id="Uprade_IFV_PsyonicCrush"
+		Type="OBJECT"
+		BuildCost="0"/>
+	<UpgradeTemplate
+		id="Uprade_IFV_Repair" 
+		Type="OBJECT"
+		BuildCost="0"/>
+	<UpgradeTemplate
+		id="Uprade_IFV_Roar" 
+		Type="OBJECT"
+		BuildCost="0"/>
+	<UpgradeTemplate
+		id="Uprade_IFV_Shotgun" 
+		Type="OBJECT"
+		BuildCost="0"/>
+	<UpgradeTemplate
+		id="Uprade_IFV_Shuriken" 
+		Type="OBJECT"
+		BuildCost="0"/>
+	<UpgradeTemplate
+		id="Uprade_IFV_SovietCommando" 
+		Type="OBJECT"
+		BuildCost="0"/>
+	<UpgradeTemplate
+		id="Uprade_IFV_TeslaTrooper" 
+		Type="OBJECT"
+		BuildCost="0"/>
+		
+	<UpgradeTemplate id="Upgrade_IFV_CryoLegionnaire" Type="OBJECT" />
+	<UpgradeTemplate id="Upgrade_IFV_Desolator" Type="OBJECT" />
+	<UpgradeTemplate id="Upgrade_IFV_ArcherMaiden" Type="OBJECT" />	
+</AssetDeclaration>

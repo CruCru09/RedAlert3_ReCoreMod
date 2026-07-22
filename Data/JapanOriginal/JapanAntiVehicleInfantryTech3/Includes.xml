@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 火箭天使 GameObject -->
+		<Include type="all" source="JapanAntiVehicleInfantryTech3.xml" />
+		
+		<!-- 抛射体 -->
+		<Include type="all" source="JapanAntiVehicleInfantryTech3MissileProjectile.xml" />
+	</Includes>
+</AssetDeclaration>

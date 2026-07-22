@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- AlliedSupportAircraft 技能武器 -->
+	<WeaponTemplate
+		id="AlliedSupportAircraftFreezing"
+		AttackRange="210.0"
+		WeaponSpeed="999999.0"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER"
+		AcceptableAimDelta="1d"
+		ReAcquireDetailType="PER_CLIP"
+		CanFireWhileMoving="false">
+		<FiringDuration
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+		<Nuggets>
+			<!-- ALL nuggets must have same object filter as SpecialPower_ShrinkRay -->
+			<ActivateLaserNugget
+				Lifetime="1s"
+				LaserId="1">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="VEHICLE HUGE_VEHICLE TIME_BOMB"
+					Exclude="AIRCRAFT"
+					StatusBitFlagsExclude="AIRBORNE_TARGET"/>
+			</ActivateLaserNugget>
+			
+			<SecondaryDamageNugget
+				Amount="200">
+				<SpecialObjectFilter
+					Rule="ALL"
+					Exclude="BRIDGE_GATEHOUSE"
+					StatusBitFlagsExclude="AIRBORNE_TARGET PARACHUTING" />
+				<ForbiddenUpgrade>Upgrade_AlliedHighTechnology</ForbiddenUpgrade>
+			</SecondaryDamageNugget>
+			
+			<SecondaryDamageNugget
+				Amount="200">
+				<SpecialObjectFilter
+					Rule="ALL"
+					Exclude="BRIDGE_GATEHOUSE"
+					StatusBitFlagsExclude="AIRBORNE_TARGET PARACHUTING" />
+				<RequiredUpgrade>Upgrade_AlliedHighTechnology</RequiredUpgrade>
+			</SecondaryDamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<WeaponTemplate
+		id="AlliedSupportAircraftShrinkRay"
+		AttackRange="99999"
+		RadiusDamageAffects="ALLIES ENEMIES"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="false"
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER">
+		<Nuggets>
+			<!-- ALL nuggets must have same object filter as SpecialPower_ShrinkRay -->
+			<ActivateLaserNugget
+				Lifetime="1s"
+				LaserId="1">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="VEHICLE HUGE_VEHICLE TIME_BOMB"
+					Exclude="AIRCRAFT"
+					StatusBitFlagsExclude="SUBMERGED AIRBORNE_TARGET"/>
+			</ActivateLaserNugget>
+
+			<!-- Normal Weapon -->
+			<AttributeModifierNugget
+				AttributeModifierName="AttributeMod_AlliedSupportAircraftShrinkRay">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="VEHICLE HUGE_VEHICLE TIME_BOMB"
+					Exclude="AIRCRAFT"
+					StatusBitFlagsExclude="SUBMERGED AIRBORNE_TARGET"/>
+				<ForbiddenUpgrade>Upgrade_AlliedHighTechnology</ForbiddenUpgrade>
+			</AttributeModifierNugget>
+
+			<!-- High Technology Special power weapon -->
+			<AttributeModifierNugget
+				AttributeModifierName="AttributeMod_AlliedSupportAircraftShrinkRay_HighTechnology">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="VEHICLE HUGE_VEHICLE TIME_BOMB"
+					Exclude="AIRCRAFT"
+					StatusBitFlagsExclude="SUBMERGED AIRBORNE_TARGET"/>
+				<RequiredUpgrade>Upgrade_AlliedHighTechnology</RequiredUpgrade>
+			</AttributeModifierNugget>
+			
+			<!-- temporary tint until we get some sort of real feedback -->
+			<TintObjectsNugget
+				PreColorTime="1s"
+				SustainedColorTime="19s"
+				PostColorTime="1s"
+				Frequency="0"
+				Amplitude="0">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="VEHICLE HUGE_VEHICLE"
+					Exclude="AIRCRAFT"
+					StatusBitFlagsExclude="SUBMERGED AIRBORNE_TARGET"/>
+				<Color R="2" G="2" B="2"/>
+			</TintObjectsNugget>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

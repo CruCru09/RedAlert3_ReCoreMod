@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Tags></Tags>
+	<Includes>
+		<!-- CNC4 -->
+		<Include type="all" source="FX_CNC4_DDS/FXArtilleryBlast_4x4.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXArtilleryBlast02_6x6.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXBlast02.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXBlast01.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXEmbersLight.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXLenzFlare01.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXLenzFlare04.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXCloud4x.xml" />
+		
+		
+		
+		<Include type="all" source="FX_CNC4_DDS/FXFlakExplosionGDI_5x5.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXEmbersLight_Blue.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXSmoke4x.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXRock01.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXFireBlast_5x5.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXAlienBlood.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXFlakExplosion_5x5.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXSphereNRM.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXFlames_4x4.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXSmokeBallA.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXSmokeBallC.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FX_Debris01.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXNukeMarkA.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXCloud4xNRM.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXRocks.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXRailgunThread.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXRocks.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXBloomAdd.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXRocks.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXDebris02.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXLightning01_5x5.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXBloomAdd.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXRocks.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXBloomAdd.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXRocks.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXFireScroll2.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXFireballA_BW_6x6.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXExplosionBallD.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXCracksAlpha.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXDirtClumps.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXSparks.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXSparks01.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXGDICannonFlash.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXSonicProjectile.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXFlamesOrange_6x6.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/railshotdots.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXFireball4x4.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXNRMStar.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXCloudCR01.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXEmpXP.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXEmpBeam.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXCell_03.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXLightStreaks.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXShieldDiffuse.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXGlass.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXNRMStreaksA.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXNukeRing02.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/EXNukeFX.xml" />
+		<Include type="all" source="FX_CNC4_DDS/EXNukeDecal.xml" />
+		
+		<Include type="all" source="FX_CNC4_DDS/FXFireball4x4_02.xml" />
+		<Include type="all" source="FX_CNC4_DDS/FXFire05.xml" />
+</Includes>
+</AssetDeclaration>

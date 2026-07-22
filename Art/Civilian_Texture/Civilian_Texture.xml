@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Texture id="CBBuilding_Holes" File="CBBuilding_Holes.dds"/>
+	<Texture id="MR_Auto01" File="MR_Auto01.dds"/>
+	<Texture id="MR_Auto01_D" File="MR_Auto01_D.dds"/>
+	<Texture id="MR_Auto01_NRM" File="MR_Auto01_NRM.dds"/>
+	<Texture id="MR_Auto01_SPM" File="MR_Auto01_SPM.dds"/>
+	<Texture id="Police_Light" File="Police_Light.tga"/>
+</AssetDeclaration>

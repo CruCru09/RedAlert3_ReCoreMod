@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 采矿车 GameObject -->
+		<Include type="all" source="JapanMiner.xml" />
+	</Includes>
+</AssetDeclaration>

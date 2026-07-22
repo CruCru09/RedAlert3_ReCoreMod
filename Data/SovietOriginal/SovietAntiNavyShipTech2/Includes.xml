@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 阿库拉潜艇 GameObject -->
+		<Include type="all" source="SovietAntiNavyShipTech2.xml" />
+		
+		<!-- 超级鱼雷 -->
+		<Include type="all" source="SovietAntiNavyShipTech2SuperTorpedoProjectile.xml" />
+		
+		<!-- 鱼雷 -->
+		<Include type="all" source="SovietAntiNavyShipTech2TorpedoProjectile.xml" />
+		
+		<!-- 移动 -->
+		<Include type="all" source="Locomotor.xml" />
+	</Includes>
+</AssetDeclaration>

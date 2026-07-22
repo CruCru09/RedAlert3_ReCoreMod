@@ -1,0 +1,667 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<W3DAnimation id="ALLIEDANTISTRUCTURESHIP_DOOR" Hierarchy="ALLIEDANTISTRUCTURESHIP_DOOR_SKL" NumFrames="31" FrameRate="30">
+		<Channels>
+			<ChannelScalar Pivot="1" Type="YTranslation" FirstFrame="1">
+				<Frame>0.205545</Frame>
+				<Frame>0.698854</Frame>
+				<Frame>1.284658</Frame>
+				<Frame>1.777967</Frame>
+				<Frame>1.983511</Frame>
+				<Frame>1.983511</Frame>
+				<Frame>1.983511</Frame>
+				<Frame>1.983511</Frame>
+				<Frame>1.983511</Frame>
+				<Frame>1.983511</Frame>
+				<Frame>1.983511</Frame>
+				<Frame>1.983511</Frame>
+				<Frame>1.983511</Frame>
+				<Frame>1.983511</Frame>
+				<Frame>1.983511</Frame>
+				<Frame>1.983511</Frame>
+				<Frame>2.013624</Frame>
+				<Frame>2.013624</Frame>
+				<Frame>2.013624</Frame>
+				<Frame>2.013624</Frame>
+				<Frame>2.013624</Frame>
+				<Frame>2.013624</Frame>
+				<Frame>2.013624</Frame>
+				<Frame>2.013624</Frame>
+				<Frame>2.013624</Frame>
+				<Frame>2.013624</Frame>
+				<Frame>2.013624</Frame>
+				<Frame>2.013624</Frame>
+				<Frame>2.013624</Frame>
+				<Frame>2.013624</Frame>
+			</ChannelScalar>
+			<ChannelScalar Pivot="1" Type="ZTranslation" FirstFrame="6">
+				<Frame>-0.319944</Frame>
+				<Frame>-1.080704</Frame>
+				<Frame>-1.990769</Frame>
+				<Frame>-2.751528</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+			</ChannelScalar>
+			<ChannelQuaternion Pivot="1" Type="Orientation" FirstFrame="6">
+				<Frame X="-0.076670" Y="-0.000000" Z="-0.000000" W="0.997057"/>
+				<Frame X="-0.258634" Y="-0.000000" Z="-0.000000" W="0.965975"/>
+				<Frame X="-0.462577" Y="-0.000000" Z="-0.000000" W="0.886579"/>
+				<Frame X="-0.617953" Y="-0.000000" Z="-0.000000" W="0.786215"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+			</ChannelQuaternion>
+			<ChannelScalar Pivot="2" Type="YTranslation" FirstFrame="1">
+				<Frame>0.152187</Frame>
+				<Frame>0.539814</Frame>
+				<Frame>1.059478</Frame>
+				<Frame>1.607774</Frame>
+				<Frame>2.081299</Frame>
+				<Frame>2.526279</Frame>
+				<Frame>3.011654</Frame>
+				<Frame>3.468082</Frame>
+				<Frame>3.826218</Frame>
+				<Frame>4.016720</Frame>
+				<Frame>4.086121</Frame>
+				<Frame>4.130749</Frame>
+				<Frame>4.155975</Frame>
+				<Frame>4.167175</Frame>
+				<Frame>4.167332</Frame>
+				<Frame>4.167492</Frame>
+				<Frame>4.167652</Frame>
+				<Frame>4.167809</Frame>
+				<Frame>4.167969</Frame>
+				<Frame>4.168125</Frame>
+				<Frame>4.168285</Frame>
+				<Frame>4.168446</Frame>
+				<Frame>4.168602</Frame>
+				<Frame>4.168762</Frame>
+				<Frame>4.168919</Frame>
+				<Frame>4.169079</Frame>
+				<Frame>4.169239</Frame>
+				<Frame>4.169395</Frame>
+				<Frame>4.169556</Frame>
+				<Frame>4.169716</Frame>
+			</ChannelScalar>
+			<ChannelScalar Pivot="2" Type="ZTranslation" FirstFrame="11">
+				<Frame>-0.319944</Frame>
+				<Frame>-1.080704</Frame>
+				<Frame>-1.990769</Frame>
+				<Frame>-2.751528</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+				<Frame>-3.074190</Frame>
+			</ChannelScalar>
+			<ChannelQuaternion Pivot="2" Type="Orientation" FirstFrame="11">
+				<Frame X="-0.076685" Y="-0.000000" Z="-0.000000" W="0.997055"/>
+				<Frame X="-0.258749" Y="-0.000000" Z="-0.000000" W="0.965945"/>
+				<Frame X="-0.463221" Y="-0.000000" Z="-0.000000" W="0.886243"/>
+				<Frame X="-0.619184" Y="-0.000000" Z="-0.000000" W="0.785246"/>
+				<Frame X="-0.678361" Y="-0.000000" Z="-0.000000" W="0.734729"/>
+				<Frame X="-0.678361" Y="-0.000000" Z="-0.000000" W="0.734729"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+			</ChannelQuaternion>
+			<ChannelScalar Pivot="3" Type="YTranslation" FirstFrame="1">
+				<Frame>0.149740</Frame>
+				<Frame>0.532472</Frame>
+				<Frame>1.048463</Frame>
+				<Frame>1.597982</Frame>
+				<Frame>2.081300</Frame>
+				<Frame>2.497437</Frame>
+				<Frame>2.912889</Frame>
+				<Frame>3.329109</Frame>
+				<Frame>3.747566</Frame>
+				<Frame>4.169721</Frame>
+				<Frame>4.665669</Frame>
+				<Frame>5.234441</Frame>
+				<Frame>5.770884</Frame>
+				<Frame>6.169859</Frame>
+				<Frame>6.326216</Frame>
+				<Frame>6.319487</Frame>
+				<Frame>6.303438</Frame>
+				<Frame>6.284288</Frame>
+				<Frame>6.268244</Frame>
+				<Frame>6.261515</Frame>
+				<Frame>6.261515</Frame>
+				<Frame>6.261515</Frame>
+				<Frame>6.261515</Frame>
+				<Frame>6.261515</Frame>
+				<Frame>6.261515</Frame>
+				<Frame>6.261515</Frame>
+				<Frame>6.261515</Frame>
+				<Frame>6.261515</Frame>
+				<Frame>6.261515</Frame>
+				<Frame>6.261515</Frame>
+			</ChannelScalar>
+			<ChannelScalar Pivot="3" Type="ZTranslation" FirstFrame="16">
+				<Frame>-0.321463</Frame>
+				<Frame>-1.082222</Frame>
+				<Frame>-1.992288</Frame>
+				<Frame>-2.753046</Frame>
+				<Frame>-3.072990</Frame>
+				<Frame>-3.072990</Frame>
+				<Frame>-3.072990</Frame>
+				<Frame>-3.072990</Frame>
+				<Frame>-3.072990</Frame>
+				<Frame>-3.072990</Frame>
+				<Frame>-3.072990</Frame>
+				<Frame>-3.072990</Frame>
+				<Frame>-3.072990</Frame>
+				<Frame>-3.072990</Frame>
+				<Frame>-3.072990</Frame>
+			</ChannelScalar>
+			<ChannelQuaternion Pivot="3" Type="Orientation" FirstFrame="16">
+				<Frame X="-0.081591" Y="-0.000000" Z="-0.000000" W="0.996666"/>
+				<Frame X="-0.272952" Y="-0.000000" Z="-0.000000" W="0.962028"/>
+				<Frame X="-0.487250" Y="-0.000000" Z="-0.000000" W="0.873262"/>
+				<Frame X="-0.647056" Y="-0.000000" Z="-0.000000" W="0.762442"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+			</ChannelQuaternion>
+			<ChannelScalar Pivot="4" Type="YTranslation" FirstFrame="1">
+				<Frame>0.149741</Frame>
+				<Frame>0.532472</Frame>
+				<Frame>1.048463</Frame>
+				<Frame>1.597981</Frame>
+				<Frame>2.081300</Frame>
+				<Frame>2.498473</Frame>
+				<Frame>2.915992</Frame>
+				<Frame>3.333766</Frame>
+				<Frame>3.751706</Frame>
+				<Frame>4.169721</Frame>
+				<Frame>4.590610</Frame>
+				<Frame>5.014434</Frame>
+				<Frame>5.436996</Frame>
+				<Frame>5.854089</Frame>
+				<Frame>6.261519</Frame>
+				<Frame>6.704537</Frame>
+				<Frame>7.185946</Frame>
+				<Frame>7.637860</Frame>
+				<Frame>7.992402</Frame>
+				<Frame>8.181684</Frame>
+				<Frame>8.251447</Frame>
+				<Frame>8.296281</Frame>
+				<Frame>8.321605</Frame>
+				<Frame>8.332828</Frame>
+				<Frame>8.333251</Frame>
+				<Frame>8.333673</Frame>
+				<Frame>8.334096</Frame>
+				<Frame>8.334519</Frame>
+				<Frame>8.334943</Frame>
+				<Frame>8.335366</Frame>
+			</ChannelScalar>
+			<ChannelScalar Pivot="4" Type="ZTranslation" FirstFrame="21">
+				<Frame>-0.319944</Frame>
+				<Frame>-1.080704</Frame>
+				<Frame>-1.990769</Frame>
+				<Frame>-2.751528</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.071473</Frame>
+				<Frame>-3.071473</Frame>
+			</ChannelScalar>
+			<ChannelQuaternion Pivot="4" Type="Orientation" FirstFrame="21">
+				<Frame X="-0.076670" Y="-0.000000" Z="-0.000000" W="0.997057"/>
+				<Frame X="-0.258634" Y="-0.000000" Z="-0.000000" W="0.965975"/>
+				<Frame X="-0.462577" Y="-0.000000" Z="-0.000000" W="0.886579"/>
+				<Frame X="-0.617953" Y="-0.000000" Z="-0.000000" W="0.786215"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+			</ChannelQuaternion>
+			<ChannelScalar Pivot="5" Type="YTranslation" FirstFrame="1">
+				<Frame>0.149739</Frame>
+				<Frame>0.532471</Frame>
+				<Frame>1.048461</Frame>
+				<Frame>1.597980</Frame>
+				<Frame>2.081299</Frame>
+				<Frame>2.498472</Frame>
+				<Frame>2.915992</Frame>
+				<Frame>3.333765</Frame>
+				<Frame>3.751704</Frame>
+				<Frame>4.169720</Frame>
+				<Frame>4.590609</Frame>
+				<Frame>5.014433</Frame>
+				<Frame>5.436995</Frame>
+				<Frame>5.854088</Frame>
+				<Frame>6.261519</Frame>
+				<Frame>6.653790</Frame>
+				<Frame>7.033705</Frame>
+				<Frame>7.409501</Frame>
+				<Frame>7.789414</Frame>
+				<Frame>8.181683</Frame>
+				<Frame>8.642633</Frame>
+				<Frame>9.166769</Frame>
+				<Frame>9.669607</Frame>
+				<Frame>10.066671</Frame>
+				<Frame>10.273478</Frame>
+				<Frame>10.342913</Frame>
+				<Frame>10.387709</Frame>
+				<Frame>10.413155</Frame>
+				<Frame>10.424543</Frame>
+				<Frame>10.427162</Frame>
+			</ChannelScalar>
+			<ChannelScalar Pivot="5" Type="ZTranslation" FirstFrame="26">
+				<Frame>-0.319944</Frame>
+				<Frame>-1.080704</Frame>
+				<Frame>-1.990769</Frame>
+				<Frame>-2.751528</Frame>
+				<Frame>-3.071473</Frame>
+			</ChannelScalar>
+			<ChannelQuaternion Pivot="5" Type="Orientation" FirstFrame="26">
+				<Frame X="-0.076685" Y="-0.000000" Z="-0.000000" W="0.997055"/>
+				<Frame X="-0.258749" Y="-0.000000" Z="-0.000000" W="0.965945"/>
+				<Frame X="-0.463221" Y="-0.000000" Z="-0.000000" W="0.886243"/>
+				<Frame X="-0.619184" Y="-0.000000" Z="-0.000000" W="0.785246"/>
+				<Frame X="-0.678361" Y="-0.000000" Z="-0.000000" W="0.734729"/>
+			</ChannelQuaternion>
+			<ChannelScalar Pivot="6" Type="YTranslation" FirstFrame="1">
+				<Frame>-0.111825</Frame>
+				<Frame>-0.399317</Frame>
+				<Frame>-0.790503</Frame>
+				<Frame>-1.213412</Frame>
+				<Frame>-1.596069</Frame>
+				<Frame>-1.931930</Frame>
+				<Frame>-2.268977</Frame>
+				<Frame>-2.617027</Frame>
+				<Frame>-2.985898</Frame>
+				<Frame>-3.385403</Frame>
+				<Frame>-3.830850</Frame>
+				<Frame>-4.315693</Frame>
+				<Frame>-4.816976</Frame>
+				<Frame>-5.311743</Frame>
+				<Frame>-5.777036</Frame>
+				<Frame>-6.207291</Frame>
+				<Frame>-6.617815</Frame>
+				<Frame>-7.016951</Frame>
+				<Frame>-7.413044</Frame>
+				<Frame>-7.814448</Frame>
+				<Frame>-8.244429</Frame>
+				<Frame>-8.697428</Frame>
+				<Frame>-9.138533</Frame>
+				<Frame>-9.532829</Frame>
+				<Frame>-9.845409</Frame>
+				<Frame>-10.071133</Frame>
+				<Frame>-10.233271</Frame>
+				<Frame>-10.339537</Frame>
+				<Frame>-10.397642</Frame>
+				<Frame>-10.415297</Frame>
+			</ChannelScalar>
+			<ChannelScalar Pivot="6" Type="ZTranslation" FirstFrame="26">
+				<Frame>0.338661</Frame>
+				<Frame>1.146235</Frame>
+				<Frame>2.110114</Frame>
+				<Frame>2.917688</Frame>
+				<Frame>3.256350</Frame>
+			</ChannelScalar>
+			<ChannelQuaternion Pivot="6" Type="Orientation" FirstFrame="26">
+				<Frame X="-0.076685" Y="-0.000000" Z="-0.000000" W="0.997055"/>
+				<Frame X="-0.258750" Y="-0.000000" Z="-0.000000" W="0.965944"/>
+				<Frame X="-0.463223" Y="-0.000000" Z="-0.000000" W="0.886242"/>
+				<Frame X="-0.619187" Y="-0.000000" Z="-0.000000" W="0.785244"/>
+				<Frame X="-0.678363" Y="-0.000000" Z="-0.000000" W="0.734727"/>
+			</ChannelQuaternion>
+			<ChannelScalar Pivot="7" Type="YTranslation" FirstFrame="1">
+				<Frame>-0.111825</Frame>
+				<Frame>-0.399317</Frame>
+				<Frame>-0.790503</Frame>
+				<Frame>-1.213411</Frame>
+				<Frame>-1.596068</Frame>
+				<Frame>-1.931930</Frame>
+				<Frame>-2.268977</Frame>
+				<Frame>-2.617028</Frame>
+				<Frame>-2.985898</Frame>
+				<Frame>-3.385404</Frame>
+				<Frame>-3.830852</Frame>
+				<Frame>-4.315694</Frame>
+				<Frame>-4.816978</Frame>
+				<Frame>-5.311742</Frame>
+				<Frame>-5.777036</Frame>
+				<Frame>-6.231631</Frame>
+				<Frame>-6.690829</Frame>
+				<Frame>-7.126473</Frame>
+				<Frame>-7.510400</Frame>
+				<Frame>-7.814448</Frame>
+				<Frame>-8.030490</Frame>
+				<Frame>-8.177300</Frame>
+				<Frame>-8.267072</Frame>
+				<Frame>-8.311994</Frame>
+				<Frame>-8.324258</Frame>
+				<Frame>-8.324258</Frame>
+				<Frame>-8.324258</Frame>
+				<Frame>-8.324258</Frame>
+				<Frame>-8.324258</Frame>
+				<Frame>-8.324258</Frame>
+			</ChannelScalar>
+			<ChannelScalar Pivot="7" Type="ZTranslation" FirstFrame="21">
+				<Frame>0.338659</Frame>
+				<Frame>1.146235</Frame>
+				<Frame>2.110114</Frame>
+				<Frame>2.917688</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+			</ChannelScalar>
+			<ChannelQuaternion Pivot="7" Type="Orientation" FirstFrame="21">
+				<Frame X="-0.076670" Y="-0.000000" Z="-0.000000" W="0.997057"/>
+				<Frame X="-0.258634" Y="-0.000000" Z="-0.000000" W="0.965975"/>
+				<Frame X="-0.462577" Y="-0.000000" Z="-0.000000" W="0.886579"/>
+				<Frame X="-0.617953" Y="-0.000000" Z="-0.000000" W="0.786215"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+			</ChannelQuaternion>
+			<ChannelScalar Pivot="8" Type="YTranslation" FirstFrame="1">
+				<Frame>-0.111824</Frame>
+				<Frame>-0.399316</Frame>
+				<Frame>-0.790504</Frame>
+				<Frame>-1.213410</Frame>
+				<Frame>-1.596068</Frame>
+				<Frame>-1.932963</Frame>
+				<Frame>-2.272082</Frame>
+				<Frame>-2.621684</Frame>
+				<Frame>-2.990037</Frame>
+				<Frame>-3.385404</Frame>
+				<Frame>-3.845134</Frame>
+				<Frame>-4.363719</Frame>
+				<Frame>-4.885131</Frame>
+				<Frame>-5.353347</Frame>
+				<Frame>-5.712340</Frame>
+				<Frame>-5.950322</Frame>
+				<Frame>-6.104648</Frame>
+				<Frame>-6.192992</Frame>
+				<Frame>-6.233035</Frame>
+				<Frame>-6.242454</Frame>
+				<Frame>-6.242454</Frame>
+				<Frame>-6.242454</Frame>
+				<Frame>-6.242454</Frame>
+				<Frame>-6.242454</Frame>
+				<Frame>-6.242454</Frame>
+				<Frame>-6.242454</Frame>
+				<Frame>-6.242454</Frame>
+				<Frame>-6.242454</Frame>
+				<Frame>-6.242454</Frame>
+				<Frame>-6.242454</Frame>
+			</ChannelScalar>
+			<ChannelScalar Pivot="8" Type="ZTranslation" FirstFrame="16">
+				<Frame>0.338659</Frame>
+				<Frame>1.146235</Frame>
+				<Frame>2.110114</Frame>
+				<Frame>2.917688</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+				<Frame>3.256350</Frame>
+			</ChannelScalar>
+			<ChannelQuaternion Pivot="8" Type="Orientation" FirstFrame="16">
+				<Frame X="-0.081591" Y="-0.000000" Z="-0.000000" W="0.996666"/>
+				<Frame X="-0.272952" Y="-0.000000" Z="-0.000000" W="0.962028"/>
+				<Frame X="-0.487250" Y="-0.000000" Z="-0.000000" W="0.873262"/>
+				<Frame X="-0.647056" Y="-0.000000" Z="-0.000000" W="0.762442"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+				<Frame X="-0.707107" Y="-0.000000" Z="-0.000000" W="0.707107"/>
+			</ChannelQuaternion>
+			<ChannelScalar Pivot="9" Type="YTranslation" FirstFrame="1">
+				<Frame>-0.109377</Frame>
+				<Frame>-0.391973</Frame>
+				<Frame>-0.779488</Frame>
+				<Frame>-1.203620</Frame>
+				<Frame>-1.596068</Frame>
+				<Frame>-1.983573</Frame>
+				<Frame>-2.411668</Frame>
+				<Frame>-2.840243</Frame>
+				<Frame>-3.229191</Frame>
+				<Frame>-3.538401</Frame>
+				<Frame>-3.766430</Frame>
+				<Frame>-3.940017</Frame>
+				<Frame>-4.061328</Frame>
+				<Frame>-4.132526</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+				<Frame>-4.155779</Frame>
+			</ChannelScalar>
+			<ChannelScalar Pivot="9" Type="ZTranslation" FirstFrame="11">
+				<Frame>0.338659</Frame>
+				<Frame>1.146235</Frame>
+				<Frame>2.110113</Frame>
+				<Frame>2.917686</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+			</ChannelScalar>
+			<ChannelQuaternion Pivot="9" Type="Orientation" FirstFrame="11">
+				<Frame X="-0.076685" Y="-0.000000" Z="-0.000000" W="0.997055"/>
+				<Frame X="-0.258749" Y="-0.000000" Z="-0.000000" W="0.965945"/>
+				<Frame X="-0.463221" Y="-0.000000" Z="-0.000000" W="0.886243"/>
+				<Frame X="-0.619184" Y="-0.000000" Z="-0.000000" W="0.785246"/>
+				<Frame X="-0.678361" Y="-0.000000" Z="-0.000000" W="0.734729"/>
+				<Frame X="-0.678361" Y="-0.000000" Z="-0.000000" W="0.734729"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+				<Frame X="-0.674970" Y="-0.000000" Z="-0.000000" W="0.737846"/>
+			</ChannelQuaternion>
+			<ChannelScalar Pivot="10" Type="YTranslation" FirstFrame="1">
+				<Frame>-0.131819</Frame>
+				<Frame>-0.458880</Frame>
+				<Frame>-0.878589</Frame>
+				<Frame>-1.288349</Frame>
+				<Frame>-1.585567</Frame>
+				<Frame>-1.768005</Frame>
+				<Frame>-1.904060</Frame>
+				<Frame>-1.997089</Frame>
+				<Frame>-2.050447</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+				<Frame>-2.067486</Frame>
+			</ChannelScalar>
+			<ChannelScalar Pivot="10" Type="ZTranslation" FirstFrame="6">
+				<Frame>0.338659</Frame>
+				<Frame>1.146235</Frame>
+				<Frame>2.110113</Frame>
+				<Frame>2.917686</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+				<Frame>3.256348</Frame>
+			</ChannelScalar>
+			<ChannelQuaternion Pivot="10" Type="Orientation" FirstFrame="6">
+				<Frame X="-0.076670" Y="-0.000000" Z="-0.000000" W="0.997057"/>
+				<Frame X="-0.258634" Y="-0.000000" Z="-0.000000" W="0.965975"/>
+				<Frame X="-0.462577" Y="-0.000000" Z="-0.000000" W="0.886579"/>
+				<Frame X="-0.617953" Y="-0.000000" Z="-0.000000" W="0.786215"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.676868" Y="-0.000000" Z="-0.000000" W="0.736105"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+				<Frame X="-0.674618" Y="-0.000000" Z="-0.000000" W="0.738167"/>
+			</ChannelQuaternion>
+		</Channels>
+	</W3DAnimation>
+</AssetDeclaration>

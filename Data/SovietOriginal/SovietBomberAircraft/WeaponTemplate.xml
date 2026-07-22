@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- 基洛夫 炸弹武器 -->
+	<WeaponTemplate
+		id="SovietBomberAircraftBombWeapon"
+		AttackRange="5.0"
+		RadiusDamageAffects="ENEMIES"
+		AcceptableAimDelta="180d"
+		CanFireWhileMoving="true"
+		ClipSize="1"
+		ScatterRadius="25"
+		FireSound="SOV_Kirov_BombDrop"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		UseCenterForRangeCheck="true">
+		<FiringDuration
+			MinSeconds=".1s"
+			MaxSeconds=".1s" />
+		<ClipReloadTime
+			MinSeconds="0.8s"
+			MaxSeconds="1.0s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="SovietBomberAircraftBombProjectile"
+				WarheadTemplate="SovietBomberAircraftBombWarhead">
+        <VeterancyProjectiles
+          VeterancyLevel="HEROIC"
+          ProjectileTemplate="SovietBomberAircraftBombProjectile_Veteran"/>
+      </ProjectileNugget>
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+
+	<!-- 基洛夫 炸弹抛射体 -->
+	<WeaponTemplate
+		id="SovietBomberAircraftBombWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+        Flags="NOT_ATTRACTED_BY_MAGNETS" 
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE">
+		<Nuggets>
+			<DamageNugget
+				Damage="400.0"
+				Radius="70.0"
+				DamageTaperOff="0"
+				DamageType="EXPLOSIVE"
+				DeathType="NORMAL" > 
+			<DamageScalarDetails Scalar= "50%">
+					<Filter
+						Rule="ALL"
+						Relationship="ALLIES" />
+			</DamageScalarDetails>	
+			</DamageNugget>
+			 <MetaImpactNugget
+				ShockWaveAmount="50.0"
+				ShockWaveRadius="50.0"
+			   ShockWaveTaperOff="1.0"/>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 基洛夫 对空武器 -->
+	<WeaponTemplate
+		id="SovietBomberAircraftAirWeapon"
+		FireSound="SOV_BullFrog_FlakCanonFire"
+		FireFX="FX_SovBatteryFire"
+		FireVeteranFX="FX_SovBatteryFire_Vet"
+		AttackRange="300.0"
+		WeaponSpeed="999999.0"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE"
+		CanFireWhileMoving="true"
+		ClipSize="6"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		ReAcquireDetailType="PER_CLIP">
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="1.0s"
+			MaxSeconds="1.0s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="5"
+				Radius="15.0"
+				DamageTaperOff="0"
+				DamageType="FLAK"
+				DamageFXType="SOVIET_FLAK"
+				DeathType="NORMAL">
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 基洛夫 死亡武器 -->
+	<WeaponTemplate
+		id="SovietBomberAircraftDeathWeapon"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+        Flags="NOT_ATTRACTED_BY_MAGNETS" 
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE">
+		<Nuggets>
+			<DamageNugget
+				Damage="500.0"
+				Radius="60.0"
+				DamageTaperOff="200"
+				DamageType="EXPLOSIVE"
+				DeathType="NORMAL" > 
+			<DamageScalarDetails Scalar= "50%">
+					<Filter
+						Rule="ALL"
+						Relationship="ALLIES" />
+			</DamageScalarDetails>	
+		</DamageNugget>
+			 <MetaImpactNugget
+				ShockWaveAmount="50.0"
+				ShockWaveRadius="50.0"
+			   ShockWaveTaperOff="1.0"/>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

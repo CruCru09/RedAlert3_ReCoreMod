@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 标枪兵 GameObject -->
+		<Include type="all" source="AlliedAntiVehicleInfantry.xml" />
+		
+		<!-- 标枪兵 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- 标枪兵 技能武器 抛射体 -->
+		<Include type="all" source="AlliedJavelinMissileProjectile.xml" />
+		
+		<!-- 标枪兵 特殊能力F -->
+		<Include type="all" source="SpecialPowerTemplates.xml" />
+	</Includes>
+</AssetDeclaration>

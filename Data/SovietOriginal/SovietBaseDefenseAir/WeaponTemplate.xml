@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!-- 苏联基地防空高射炮 -->
+	<WeaponTemplate
+		id="SovietBaseDefenseAirFlakCannon"
+		AttackRange="300.0"
+		WeaponSpeed="1000.0"
+		FireSound="SOV_FlakCannon_FlakCannonFire"
+		FireFX="FX_SovBatteryFire"
+		FireVeteranFX="FX_SovBatteryFire"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="5"
+		ReAcquireDetailType="PER_CLIP"
+		AutoReloadsClip="AUTO"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY"
+		CanFireWhileMoving="true">
+		<FiringDuration
+			MinSeconds=".2s"
+			MaxSeconds=".2s" />
+		<ClipReloadTime
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<Nuggets>
+				<DamageNugget
+					Damage="25.0"
+					Radius="20.0"
+					DamageTaperOff="0"
+					DelayTimeSeconds="0.0s"
+					DamageType="FLAK"
+					DamageFXType="SOVIET_FLAK"
+					DeathType="EXPLODED" />
+			</Nuggets>
+	</WeaponTemplate>
+	
+		<!-- 苏联基地反导高射炮  -->
+	<WeaponTemplate
+		id="SovietBaseDefenseAntiMissileFlakCannon"
+		AttackRange="300.0"
+		WeaponSpeed="1000.0"
+		AcceptableAimDelta="180d"
+		FireSound="SOV_FlakCannon_FlakCannonFire"
+		FireFX="FX_SovBatteryFire"
+		FireVeteranFX="FX_SovBatteryFire"
+		ClipSize="5"
+		ProjectileCollidesWith="ENEMIES NEUTRAL STRUCTURES WALLS" 
+		RadiusDamageAffects="ENEMIES NEUTRALS PROJECTILES"
+		AutoReloadsClip="AUTO"
+		CanFireWhileMoving="true"
+		RequiredAntiMask="ANTI_SMALL_MISSILE" >
+		<FiringDuration
+			MinSeconds=".2s"
+			MaxSeconds=".2s" />
+		<ClipReloadTime
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+			<Nuggets>
+				<DamageNugget
+					Damage="15.0"
+					Radius="20.0"
+					DamageTaperOff="0"
+					DelayTimeSeconds="0.0s"
+					DamageType="FLAK"
+					DamageFXType="SOVIET_FLAK"
+					DeathType="EXPLODED" />
+			</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

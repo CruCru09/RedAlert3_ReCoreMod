@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- Tu2轰炸机 航空炸弹武器 -->
+	<WeaponTemplate
+		id="SovietSupportBomberTu2BombWeapon"
+		AttackRange="85.0"
+		ContinueAttackRange="30.0"
+		ScaleAttackRangeByAmmoRemaining="true"
+		RadiusDamageAffects="ENEMIES"
+		CanFireWhileMoving="true"
+		ClipSize="18"
+		FireSound="SOV_Kirov_BombDrop"
+		AutoReloadsClip="RETURN_TO_BASE"		
+		Flags="FORCE_EMPTY_ENTIRE_CLIP" 
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		AcceptableAimDelta="180d">
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="20.0s"
+			MaxSeconds="20.0s" />
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="SovietBomberAircraftBombProjectile"
+				WarheadTemplate="SovietSupportBomberTu2BombWarhead" >
+			<VeterancyProjectiles
+				VeterancyLevel="HEROIC"
+				ProjectileTemplate="SovietBomberAircraftBombProjectile_Veteran"/>
+			</ProjectileNugget>
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- Tu2轰炸机 航空炸弹弹头 -->
+	<WeaponTemplate
+		id="SovietSupportBomberTu2BombWarhead"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+        Flags="NOT_ATTRACTED_BY_MAGNETS">
+		<Nuggets>
+			<DamageNugget
+				id="DefaultDamageNugget"
+				Damage="450.0"
+				Radius="100.0"
+				DamageTaperOff="0"
+				DamageType="EXPLOSIVE"
+				DamageFXType="ALLIED_BOMB"
+				DeathType="NORMAL"> 
+				<DamageScalarDetails Scalar= "50%">
+					<Filter
+						Rule="ALL"
+						Relationship="ALLIES" />
+				</DamageScalarDetails>	
+			</DamageNugget>
+			<MetaImpactNugget
+				ShockWaveAmount="50.0"
+				ShockWaveRadius="80.0"
+				ShockWaveTaperOff="1.0"/>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- Tu2轰炸机 死亡武器 -->
+	<WeaponTemplate
+		id="SovietSupportBomberTu2DeathWeapon"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		Flags="NOT_ATTRACTED_BY_MAGNETS" 
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE">
+		<Nuggets>
+			<DamageNugget
+				Damage="4500.0"
+				Radius="80.0"
+				DamageTaperOff="200"
+				DamageType="EXPLOSIVE"
+				DeathType="NORMAL" > 
+			<DamageScalarDetails Scalar= "50%">
+					<Filter
+						Rule="ALL"
+						Relationship="ALLIES" />
+			</DamageScalarDetails>	
+		</DamageNugget>
+			 <MetaImpactNugget
+				ShockWaveAmount="50.0"
+				ShockWaveRadius="80.0"
+				ShockWaveTaperOff="1.0"/>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

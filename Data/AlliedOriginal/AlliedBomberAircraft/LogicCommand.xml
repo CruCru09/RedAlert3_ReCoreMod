@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	
+	<Includes />
+	
+		<!-- 世纪技能命令 -->
+  <LogicCommand
+		Type="SPECIAL_POWER"
+		id="Command_AlliedBomberAircraftReturnToAirfield">
+    <SpecialPower>SpecialPowerReturnToProducer</SpecialPower>
+    <AISpecialPowerInfo Heuristic="SPEED_BOOST" Manager="MICRO_MANAGER"
+      UseInMicroManagerState="RETREAT"
+      UseWhenOutOfAmmo="true"
+      />
+  </LogicCommand>
+  
+</AssetDeclaration>

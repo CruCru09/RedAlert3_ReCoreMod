@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- 标枪兵 技能导弹武器 -->
+	<WeaponTemplate
+		id="AlliedAntiVehicleInfantryMissileLauncher_RadarLock"
+		AttackRange="320.0"
+		MinimumAttackRange="50"
+		WeaponSpeed="400"
+		FireSound="ALL_JavelinSoldier_MissileFire"
+		FireFX="FX_AlliedMissileManFire"
+		FireVeteranFX="FX_AlliedMissileManFireHeroic"
+		AcceptableAimDelta="5d"
+		PreAttackType="PER_TARGET"
+		ReAcquireDetailType="PER_ATTACK"
+		ClipSize="1"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT RELOAD_WHEN_ATTACK_STOPS"
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY ANTI_STRUCTURE"
+		CanFireWhileMoving="false">
+		<!-- Pre Attack Delay is the lock on time -->
+		<PreAttackDelay
+		  MinSeconds="3.5s"
+		  MaxSeconds="3.5s" />
+		<FiringDuration
+			MinSeconds="0.2s"
+			MaxSeconds="0.3s" />
+		<ClipReloadTime
+			MinSeconds="0.6s"
+			MaxSeconds="0.6s" />
+		<WeaponAiHintInfo
+			UseLongLockOnTimeCode="true"
+			MaxSpeedOfTarget="65"/>
+		<Nuggets>
+			<ActivateLaserNugget
+				Lifetime="0.3s"
+				LaserId="1"/>
+			<ProjectileNugget
+				WarheadTemplate="AlliedAntiVehicleInfantryMissileWarhead_RadarLock"
+				ProjectileTemplate="AlliedJavelinMissileProjectile">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="AlliedJavelinMissileProjectile_Veteran"/>
+			</ProjectileNugget>
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="5s"/>
+			<InformTargetNugget
+					 MaxTimeToImpactFudgeFactor="1.6" /> 
+		</Nuggets>
+  </WeaponTemplate>
+  
+	<!-- 标枪兵 技能导弹武器弹头 -->
+	<WeaponTemplate
+		id="AlliedAntiVehicleInfantryMissileWarhead_RadarLock"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY ANTI_STRUCTURE">
+    <Nuggets>
+      <DamageNugget
+				Damage="65.0"
+				Radius="5.0"
+				DamageType="ROCKET"
+				DamageFXType="ALLIED_MISSILE"
+				DeathType="EXPLODED">
+      </DamageNugget>
+     	<SuppressionNugget
+				Radius="20.0"
+				Suppression="2"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

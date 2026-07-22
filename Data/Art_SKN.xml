@@ -1,0 +1,74 @@
+﻿<!-- 
+  Command & Conquer Red Alert 3 ReCore Mod
+  
+  author: Cru
+  license: MIT
+  Release date: 2026.7.22
+  
+  All rights, title, and interest in and to the intellectual property are owned by EA. [ 知识产权的所有权,所有权和利益均归EA所有 ]
+  
+  ReCore is developed based on the Insurrection source code. Should you find this inappropriate, we are prepared to remove all Insurrection-related content from the repository. We hereby uphold and retain the credits and rights pertaining to the Insurrection source code.
+  ReCore 的开发是基于Insurrection的源代码进行的。如果您认为此举不妥当,我们已准备好从存储库中移除所有与Insurrection相关的一切内容。我们在此维护并保留与Insurrection 源代码相关的所有权益与权利。
+  
+  The distribution of this content is intended to be helpful, but we do not take responsibility for any issues that may arise. If you use our related content and it results in copyright disputes or other losses of interest, we are not liable.
+  这些内容的分发希望能帮助到您,但是我们不对出问题的内容做出负责,如果您有使用到我们的相关内容,造成了一定的版权纠纷或其他利益损失,与我们无关
+  
+  For more details, please refer to the MIT Public License.
+  详细参见MIT公共协议
+  
+  At the same time, we also have the right to require that you retain the original copyright notice and permission notice, regardless of whether the distribution is in source code or binary form.
+  同时,我们也有权要求您保留原始版权声明和许可声明,无论以源代码形式还是二进制形式分发
+  
+  Should you breach any of the above terms, we reserve the right to immediately terminate your access to this MOD and require that you delete all associated files in your possession.
+  若您违反上述任何条款,我们保留立即终止您使用本MOD的权利,并有权要求您删除已获取的所有相关文件
+  
+  At the same time, we would like to extend our thanks to the RAT community, the Insurrection source code, and the players who have played this MOD. We also appreciate all the players and creators who are willing to share and exchange technical knowledge. Our gratitude goes out to everyone here!
+  同时,我们想要向RAT社区 Insurrection源代码以及参与过这个MOD的玩家表示感激。我们也感谢所有愿意分享和交流技术知识的玩家和创作者。在这里致谢面向这里的每一个人!
+  
+ -->
+
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 通用模型 -->
+		
+		<!-- FX模型特效 通用命中烟雾特效 -->
+		<Include type="all" source="Art_SKN/FXAutoCannonHitSmoke.w3x" />
+		
+		<!-- FX模型特效 通用火炮炮弹 -->
+		<Include type="all" source="Art_SKN/FX_ArtilleryProjectile.w3x" />
+		
+		<!-- FX模型特效 帝国炮弹 -->
+		<Include type="all" source="Art_SKN/FXJapanShell_Muzzle01.w3x" />
+		<Include type="all" source="Art_SKN/FXJapanShell_Muzzle02.w3x" />
+		<Include type="all" source="Art_SKN/FXJapanShell_Muzzle03.w3x" />
+		<Include type="all" source="Art_SKN/JapanAntiStructureShipCannon.w3x" />
+		
+		<!-- FX模型特效 盟军炮弹 -->
+		<Include type="all" source="Art_SKN/FXAlliesShell_Muzzle01.w3x" />
+		
+		<!-- FX模型特效 盟军导弹 -->
+		<Include type="all" source="Art_SKN/FX_Allied_FireHawkRocket.w3x" />
+		
+		<!-- FX模型特效 苏联炮弹 -->
+		<Include type="all" source="Art_SKN/FXSovietShell_Muzzle01.w3x" />
+		
+		<!-- FX模型特效 坦克炮弹 -->
+		<Include type="all" source="Art_SKN/FXTankShell.w3x" />
+		
+		<!-- FX模型特效 盟军火箭导弹 标枪兵 -->
+		<Include type="all" source="Art_SKN/FX_Allied_RocketMissile.w3x" />
+		
+		<!-- FX模型特效 V4导弹 -->
+		<Include type="all" source="Art_SKN/FX_Soviet_V4RocketMissile.w3x" />
+		
+		<!-- FX模型特效 Mirv导弹 -->
+		<Include type="all" source="Art_SKN/FX_Soviet_MirvRocketMissile.w3x" />
+		
+		<!-- FX模型特效 MIRV导弹 -->
+		<Include type="all" source="Art_SKN/FX_Soviet_MirvRocketMIRV.w3x" />
+		
+		<!-- FX模型特效 苏联导弹 -->
+		<Include type="all" source="Art_SKN/FX_SovietMissile01.w3x" />
+	</Includes>
+</AssetDeclaration>

@@ -1,0 +1,68 @@
+首先， test_11.0 可以作为 MOD 在红警3的控制台里加载
+
+或者，也可以修改红警3的官方 Skudef 文件，把这个 mod 当作补丁一样加载:
+用记事本打开红警3根目录里的 RA3_当前语言_1.12.Skudef
+在“set-exe Data\RA3_1.12.game”的下一行，
+加上 add-config 【test_11.0.Skudef】 的完整路径
+比如说类似这样：
+set-exe Data\RA3_1.12.game
+add-config C:\Users\lanyi\Documents\Red Alert 3\Mods\test\test_11.0.skudef
+add-big Data\Maps12.big
+add-big ...
+...
+保存之后，直接打开原版红警3，应该也能看到天空盒了（
+
+================================================
+
+这个补丁本身就能拉低视角，因此不需要视角修改器。
+但是，就算与视角修改器同时使用，应该也不会有什么问题，但需要注意一点：
+假如在使用视角修改器的时候，按了 Ctrl+X 来升高黑幕，可能会改变显示效果。
+在红警3里，摄像机能看见的距离是有限的。在没有天空盒的原版红警3里，超出最远距离的一切都会变成黑色，这就是所谓的“黑幕高度”。
+但是，在天空盒补丁里，最远距离附近的事物会逐渐渐变为天空背景。假如移除黑幕，会导致渐变效果消失。
+
+================================================
+
+用记事本打开 test_11.0.skudef，可以看见一大堆 add-big EV****.big
+这些 EV 开头的名字，是天空盒的名字
+
+哪个“add-big”在最前面，就使用哪个天空盒
+
+比如说，这样
+mod-game 1.12
+add-big EVSunset_11.0.big
+add-big EVCloudyNight_11.0.big
+add-big ……
+……
+
+就会使用 EVSunset 作为天空盒，因为它排在最前面
+
+================================================
+
+你也可以自己编译 mod、替换现有的天空盒，需要五个步骤（注意，目前只能在这现有的 8 个天空盒之间替换，不能添加）：
+
+0. 绘制一个 tga 格式的图片，作为天空盒。 Textures 文件夹里有一个现成的 tga 文件可供参考
+
+1. 用 Textures 文件夹里的 cmft.bat 从 tga 图片创建 dds 格式的天空盒文件
+
+2. 修改 Textures 文件夹里的 Skyboxes.xml，把里面某个天空盒的路径，设置成你自己的 dds 文件的路径。比如说，假如你要替换 EVDust，那么你需要把 Skyboxes.xml 里的
+<Texture id="EVDust" File="5.dds" Type="CubeTexture" />
+修改成
+<Texture id="EVDust" File="【你的 DDS 文件路径】" Type="CubeTexture" />
+
+3. 把 Skyboxes.xml 重命名为 mod.xml，复制到你的 红警3 Mod SDK 文件夹那边，作为一个 mod 来编译。
+（假如要修改摄像机视角，可能还需要把 CameraSettings.xml 添加到 Data/AdditionalMaps 文件夹并编译全局数据。当然，假如觉得这样太麻烦了，也可以直接使用视角修改器。）
+
+4. 把编译出来的 mod 的 .big 文件也加到 test_11.0.skudef 里，并替换掉原来的 test_11.0.big
+也就是，把原来的 add-big test_11.0.big，替换成 add-big 【你的 big 文件的路径】
+
+5. 把你替换掉的 天空盒的名字 所对应的 big 文件，移到最前面
+这个听起来有点绕，但是其实很简单：
+假设你的 mod 替换掉了名字叫“EVDust”的天空盒
+那么你应该这样修改 test_11.0.skudef ：
+mod-game 1.12
+
+add-big EVDust_11.0.big 
+……
+add-big 【你自己的 mod 的 big 文件的路径】
+add-big Shaders_11.0.big
+

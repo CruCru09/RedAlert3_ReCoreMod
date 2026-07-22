@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+	<Texture id="PortraitSovietSupportBomberTu2" File="Art\PortraitSovietSupportBomberTu2.tga" OutputFormat="A8R8G8B8" GenerateMipMaps="false" AllowAutomaticResize="false"/>
+	<Texture id="ButtonSovietSupportBomberTu2" File="Art\ButtonSovietSupportBomberTu2.tga" OutputFormat="A8R8G8B8" GenerateMipMaps="false" AllowAutomaticResize="false"/>
+	
+	<PackedTextureImage id="PortraitSovietSupportBomberTu2" Texture="PortraitSovietSupportBomberTu2" Rotated="false">
+		<Dimensions x="202" y="152"/>
+		<Coords x="0" y="0"/>
+		<TextureDimensions x="202" y="152"/>
+	</PackedTextureImage>
+
+	<PackedTextureImage id="ButtonSovietSupportBomberTu2" Texture="ButtonSovietSupportBomberTu2" Rotated="false">
+		<Dimensions x="212" y="212"/>
+		<Coords x="0" y="0"/>
+		<TextureDimensions x="212" y="212"/>
+	</PackedTextureImage>
+</AssetDeclaration>

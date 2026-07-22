@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	
+	<Tags />
+	<Includes />
+	
+		<!-- 平民载具 Civilian -->
+	<ArmorTemplate
+		id="Civilian_Vehicle"
+		SideDamageScalar="105"
+		RearDamageScalar="110">
+		<Armor
+			Damage="MELEE"
+			Percent="200" />
+		<Armor
+			Damage="SNIPER"
+			Percent="10" />
+		<Armor
+			Damage="GUN"
+			Percent="25" />		
+		<Armor
+			Damage="AUTO_CANNON"
+			Percent="200" />
+		<Armor
+			Damage="IMPACT"
+			Percent="75" />
+		<Armor
+			Damage="ROCKET"
+			Percent="75" />
+		<Armor
+			Damage="FLAK"
+			Percent="200" />
+		<Armor
+			Damage="CANNON"
+			Percent="200" />
+		<Armor
+			Damage="PRISM"
+			Percent="200" />
+		<Armor
+			Damage="TESLA"
+			Percent="200" />
+		<Armor
+			Damage="EXPLOSIVE"
+			Percent="200" />
+		<Armor
+			Damage="RADIATION"
+			Percent="15" />
+	</ArmorTemplate>
+	
+		<!-- 通用重坦护甲 Civilian -->
+	<ArmorTemplate
+		id="GeneralHeavyTankArmor"
+		SideDamageScalar="135"
+		RearDamageScalar="150">
+		<Armor
+			Damage="MELEE"
+			Percent="0" />
+		<Armor
+			Damage="SNIPER"
+			Percent="0" />
+		<Armor
+			Damage="GUN"
+			Percent="50" />		
+		<Armor
+			Damage="AUTO_CANNON"
+			Percent="25" />
+		<Armor
+			Damage="IMPACT"
+			Percent="75" />
+		<Armor
+			Damage="ROCKET"
+			Percent="100" />
+		<Armor
+			Damage="FLAK"
+			Percent="150" />
+		<Armor
+			Damage="CANNON"
+			Percent="100" />
+		<Armor
+			Damage="PRISM"
+			Percent="100" />
+		<Armor
+			Damage="TESLA"
+			Percent="100" />
+		<Armor
+			Damage="EXPLOSIVE"
+			Percent="250" />
+		<Armor
+			Damage="CONCUSSIVE"
+			Percent="50" />
+		<Armor
+			Damage="RADIATION"
+			Percent="5" />
+	</ArmorTemplate>
+</AssetDeclaration>

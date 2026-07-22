@@ -1,0 +1,14 @@
+mod-game 1.12
+
+add-big EVSunset_11.0.big
+add-big EVCloudyNight_11.0.big
+add-big EVCloudy_11.0.big
+add-big EVSunny_11.0.big
+add-big EVDust_11.0.big
+add-big EVSunset2_11.0.big
+add-big EVSunnyCloudy_11.0.big
+add-big EVFogs_11.0.big
+
+add-big test_11.0.big
+add-big Shaders_11.0.big
+

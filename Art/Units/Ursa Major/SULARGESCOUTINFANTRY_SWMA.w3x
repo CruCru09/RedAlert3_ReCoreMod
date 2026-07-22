@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- There is no guarantee that the extracted animation is correct! - Bibber -->
+	<W3DAnimation
+		id="SULARGESCOUTINFANTRY_SWMA"
+		Hierarchy="SULARGESCOUTINFANTRY_SKL"
+		NumFrames="1"
+		FrameRate="30">
+		<Channels>
+			<ChannelScalar
+				Pivot="1"
+				Type="XTranslation"
+				FirstFrame="0">
+				<Frame>2.605925</Frame>
+			</ChannelScalar>
+			<ChannelScalar
+				Pivot="1"
+				Type="YTranslation"
+				FirstFrame="0">
+				<Frame>-20.429749</Frame>
+			</ChannelScalar>
+			<ChannelScalar
+				Pivot="1"
+				Type="ZTranslation"
+				FirstFrame="0">
+				<Frame>0.362568</Frame>
+			</ChannelScalar>
+			<ChannelQuaternion
+				Pivot="1"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="0.039614" Y="0.006158" Z="0.067318" W="0.996926" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="2"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="0.000000" Y="0.000000" Z="0.163973" W="0.986465" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="3"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="-0.052038" Y="-0.031533" Z="-0.229910" W="0.971308" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="4"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="0.000000" Y="0.000000" Z="0.158341" W="0.987384" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="5"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="0.026117" Y="0.025295" Z="0.091469" W="0.995144" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="6"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="0.000000" Y="0.000000" Z="0.000355" W="1.000000" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="8"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="0.009669" Y="-0.038944" Z="-0.136593" W="0.989814" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="9"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="0.000974" Y="-0.002291" Z="0.285002" W="0.958524" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="10"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="-0.013480" Y="0.134005" Z="-0.884131" W="0.447407" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="12"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="-0.045625" Y="-0.059887" Z="-0.320674" W="0.944193" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="13"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="-0.000783" Y="-0.001986" Z="-0.240793" W="0.970574" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="14"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="-0.094224" Y="0.056092" Z="0.551785" W="0.826746" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="16"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="-0.013385" Y="0.015813" Z="0.109715" W="0.993747" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="17"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="0.000000" Y="0.000000" Z="0.602139" W="0.798392" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="18"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="0.036306" Y="0.006124" Z="0.250343" W="0.967457" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="19"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="-0.005081" Y="-0.021806" Z="0.200558" W="0.979426" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="20"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="0.000000" Y="0.000000" Z="-0.422618" W="0.906308" />
+			</ChannelQuaternion>
+			<ChannelQuaternion
+				Pivot="21"
+				Type="Orientation"
+				FirstFrame="0">
+				<Frame X="-0.008099" Y="-0.019021" Z="0.356778" W="0.933961" />
+			</ChannelQuaternion>
+		</Channels>
+	</W3DAnimation>
+</AssetDeclaration>

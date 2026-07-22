@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 征召兵 GameObject -->
+		<Include type="all" source="SovietAntiInfantryInfantry.xml" />
+		
+	</Includes>
+</AssetDeclaration>

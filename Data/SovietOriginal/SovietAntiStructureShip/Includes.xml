@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 无畏战舰 GameObject -->
+		<Include type="all" source="SovietAntiStructureShip.xml" />
+		
+		<!-- V4 -->
+		<Include type="all" source="SovietAntiStructureShipV4RocketProjectile.xml" />
+		
+		<!-- 移动 -->
+		<Include type="all" source="Locomotor.xml" />
+		
+		<!-- 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+		
+		<!-- 残骸 -->
+		<Include type="all" source="SovietAntiStructureShip_Collapse.xml" />
+		
+		<!-- SKL -->
+		<Include type="all" source="Art/SovietAntiStructureShip_SKL.w3x" />
+		
+		<!-- SKN -->
+		<Include type="all" source="Art/SovietAntiStructureShip_SKN.w3x" />
+		
+		<!-- PREA -->
+		<Include type="all" source="Art/SovietAntiStructureShip_PREA.w3x" />
+		
+		<!-- IDLA -->
+		<Include type="all" source="Art/SovietAntiStructureShip_IDLA.w3x" />
+		
+		<!-- ATKA -->
+		<Include type="all" source="Art/SovietAntiStructureShip_ATKA.w3x" />
+		
+		<!-- COL -->
+		<Include type="all" source="Art/SovietAntiStructureShip_COL.w3x" />
+	</Includes>
+</AssetDeclaration>

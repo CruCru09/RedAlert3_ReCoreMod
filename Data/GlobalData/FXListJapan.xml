@@ -1,0 +1,616 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<!-- 帝国光子导弹击中特效 -->
+	<FXList id="FX_JapanMIRVHit">
+		<NuggetList>
+		<Sound Value="JAP_DefenderVX_MissileImpact" />
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitExplosion">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitGlow">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitLight">
+			</ParticleSystem>
+			
+			<TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "5" >
+			<RandomRange Low="SCORCH_3"
+					High="SCORCH_3" />
+			</TerrainScorch>
+		</NuggetList>
+	</FXList>
+	
+	<!-- 帝国光子导弹击中 地面特效 -->
+	<FXList id="FX_JapanMIRVHitGround">
+		<NuggetList>
+		<Sound Value="JAP_DefenderVX_MissileImpact" />
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitExplosion">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitGlow">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitLight">
+			</ParticleSystem>
+			
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Debris"
+				OrientToObject="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="SmallImpactLrgBeams"
+				OrientToObject="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="SmallImpactLrgBeams02"
+				OrientToObject="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			
+		<!-- Water FX -->
+			<ParticleSystem
+				Particle="MachineGunTorpedoHit_Flash"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="MachineGun_Hit_Water"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="Torpedo_Water_Ripple"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="MachineGun_Hit_Froth"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="MachineGunHit_Spark"
+				OnlyIfOnWater ="true" />
+			<TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "5" >
+			<RandomRange Low="SCORCH_3"
+					High="SCORCH_3" />
+			</TerrainScorch>
+		</NuggetList>
+	</FXList>
+	
+	<!-- 帝国光子导弹击中特效 Vet -->
+	<FXList id="FX_JapanMIRVHit_Vet">
+		<NuggetList>
+		<Sound Value="JAP_DefenderVX_MissileImpact" />
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitExplosion_Vet">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitGlow_Vet">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitLight_Vet">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitBits_Vet">
+			</ParticleSystem>
+			
+			<TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "5" >
+			<RandomRange Low="SCORCH_3"
+					High="SCORCH_3" />
+			</TerrainScorch>
+		</NuggetList>
+	</FXList>
+	
+	<!-- 帝国光子导弹击中 地面特效 Vet -->
+	<FXList id="FX_JapanMIRVHitGround_Vet">
+		<NuggetList>
+		<Sound Value="JAP_DefenderVX_MissileImpact" />
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitExplosion_Vet">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitGlow_Vet">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitLight_Vet">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitBits_Vet">
+			</ParticleSystem>
+			
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Debris"
+				OrientToObject="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="SmallImpactLrgBeams"
+				OrientToObject="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="SmallImpactLrgBeams02"
+				OrientToObject="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			
+		<!-- Water FX -->
+			<ParticleSystem
+				Particle="MachineGunTorpedoHit_Flash"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="MachineGun_Hit_Water"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="Torpedo_Water_Ripple"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="MachineGun_Hit_Froth"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="MachineGunHit_Spark"
+				OnlyIfOnWater ="true" />
+			<TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "5" >
+			<RandomRange Low="SCORCH_3"
+					High="SCORCH_3" />
+			</TerrainScorch>
+		</NuggetList>
+	</FXList>
+	
+	<!-- 帝国自动空炮命中 Type=JAPAN_GUN -->
+	<FXList id="FX_JapanAutoAirCannonHit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitFlash"/>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitExplosion"/>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitSparkUp"
+				OrientToObject = "true"
+				Ricochet="true"/>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitLight">
+			</ParticleSystem>
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_JapanAutoAirCannonHitCrit" inheritFrom="FX_JapanAutoAirCannonHit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="CritHit"
+				OrientToObject="true"
+				Ricochet="true"/>
+		</NuggetList>
+	</FXList>
+	<FXList id="FX_JapanAutoAirCannonHitCritS" inheritFrom="FX_JapanAutoAirCannonHit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="CritHitS"
+				OrientToObject="true"
+				Ricochet="true"/>
+		</NuggetList>
+	</FXList>
+	
+	<!-- 帝国自动炮命中 Type=JAPAN_AUTOCANNON -->
+	<FXList id="FX_JapanAutoCannonHit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitFlash"/>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitExplosion"/>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitSpark"
+				OrientToObject = "true"
+				Ricochet="true"/>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitLight">
+			</ParticleSystem>
+		</NuggetList>
+	</FXList>
+	
+	<FXList id="FX_JapanAutoCannonHitCrit" inheritFrom="FX_JapanAutoCannonHit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="CritHit"
+				OrientToObject="true"
+				Ricochet="true"/>
+		</NuggetList>
+	</FXList>
+	<FXList id="FX_JapanAutoCannonHitCritS" inheritFrom="FX_JapanAutoCannonHit">
+		<NuggetList>
+			<ParticleSystem
+				Particle="CritHitS"
+				OrientToObject="true"
+				Ricochet="true"/>
+		</NuggetList>
+	</FXList>
+	
+	<!-- 帝国自动炮命中 Vet Type=JAPAN_AUTOCANNON -->
+	<FXList id="FX_JapanAutoCannonHit_Vet">
+		<NuggetList>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitFlashVet"/>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitSpark"
+				OrientToObject = "true"/>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitLightVet">
+			</ParticleSystem>      
+		</NuggetList>
+	</FXList>
+	
+	<!-- 帝国VX导弹击中 -->
+	<FXList id="FX_JAP_ChopperMissileHit">
+		<NuggetList>
+		<Sound Value="JAP_ChopperVX_MissileImpact" />
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitMed_Flash"
+				OnlyIfOnLand ="true" >
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitExplosion">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitGlow">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitLight">
+			</ParticleSystem>
+			
+			<TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "5" >
+			<RandomRange Low="SCORCH_3"
+					High="SCORCH_3" />
+			</TerrainScorch>
+		</NuggetList>
+	</FXList>
+	
+	<!-- 帝国VX导弹击中 Vet -->
+	<FXList id="FX_JAP_ChopperMissileHitVet">
+		<NuggetList>
+		<Sound Value="JAP_ChopperVX_MissileImpact" />
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitMed_Flash"
+				OnlyIfOnLand ="true" >
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitExplosion_Vet">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitGlow_Vet">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitLight_Vet">
+			</ParticleSystem>
+			
+		<TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "5" >
+			<RandomRange Low="SCORCH_3"
+					High="SCORCH_3" />
+		</TerrainScorch>
+		</NuggetList>
+	</FXList>
+	
+	<!-- 帝国VX导弹击中 地面特效 -->
+	<FXList id="FX_JAP_ChopperMissileHitGround">
+		<NuggetList>
+		<Sound Value="JAP_ChopperVX_MissileImpact" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Debris"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="SmallImpactLrgBeams"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="SmallImpactLrgBeams02"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitRing">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitDirt"
+				OnlyIfOnLand ="true" >
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitMed_Flash"
+				OnlyIfOnLand ="true" >
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitExplosion">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitGlow">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitLight">
+			</ParticleSystem>
+			
+		<!-- Water FX -->
+			<ParticleSystem
+				Particle="FX_WaterHit_Flash"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="FX_Hit_water"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="FX_Water_Ripple"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="FDX_Hit_Froth"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="FX_WATER_Hit_Spark"
+				OnlyIfOnWater ="true" />
+		<TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "5" >
+			<RandomRange Low="SCORCH_3"
+					High="SCORCH_3" />
+		</TerrainScorch>
+		</NuggetList>
+	</FXList>
+	
+	<!-- 帝国VX导弹击中 地面特效 Vet -->
+	<FXList id="FX_JAP_ChopperMissileHitGroundVet">
+		<NuggetList>
+		<Sound Value="JAP_ChopperVX_MissileImpact" />
+			<ParticleSystem
+				Particle="Rocket_Med_Hit_Debris"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="SmallImpactLrgBeams"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="SmallImpactLrgBeams02"
+				OrientToObject="true"
+				Ricochet="true"
+				OnlyIfOnLand ="true" >
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitRing">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitDirt"
+				OnlyIfOnLand ="true" >
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitMed_Flash"
+				OnlyIfOnLand ="true" >
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitExplosion_Vet">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitGlow_Vet">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanMIRVHitLight_Vet">
+			</ParticleSystem>
+			
+		<!-- Water FX -->
+			<ParticleSystem
+				Particle="FX_WaterHit_Flash"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="FX_Hit_water"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="FX_Water_Ripple"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="FDX_Hit_Froth"
+				OnlyIfOnWater ="true" />
+			<ParticleSystem
+				Particle="FX_WATER_Hit_Spark"
+				OnlyIfOnWater ="true" />
+		<TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "5" >
+			<RandomRange Low="SCORCH_3"
+					High="SCORCH_3" />
+		</TerrainScorch>
+		</NuggetList>
+	</FXList>
+	
+		<!-- 帝国机枪开火 New -->
+	<FXList id="FX_JapanAutoCannonMuzzleFlashNew">
+		<NuggetList>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonMuzzleNew"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonMuzzleFlashNew"
+				OrientToObject = "true">
+				<Offset x="0.0" y="0.0" z="0.0" />
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonFireLightNew"
+				OrientToObject = "true">
+			</ParticleSystem>
+		</NuggetList>
+	</FXList>
+	
+  <!-- 帝国机枪FXGroup 地面特效 NOD_MACHINEGUN -->
+  <FXList id="FX_JapanAutoCannonHitGround">
+    <NuggetList>
+      <ParticleSystem
+				Particle="FXJapanAutoCannonHitFlash"/>
+      <ParticleSystem
+				Particle="FXJapanAutoCannonHitExplosion"/>
+      <ParticleSystem
+				Particle="FXJapanAutoCannonHitSpark"
+				OrientToObject = "true"/>
+      <ParticleSystem
+				Particle="FXJapanAutoCannonHitLight">
+      </ParticleSystem> 
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke"
+				OnlyIfOnLand ="true" >
+			</ParticleSystem>
+			
+		<!-- Water FX -->
+      <ParticleSystem
+				Particle="MachineGunTorpedoHit_Flash"
+				OnlyIfOnWater ="true" />
+      <ParticleSystem
+				Particle="MachineGun_Hit_Water"
+				OnlyIfOnWater ="true" />
+      <ParticleSystem
+        Particle="Torpedo_Water_Ripple"
+		OnlyIfOnWater ="true" />
+      <ParticleSystem
+        Particle="MachineGun_Hit_Froth"
+		OnlyIfOnWater ="true" />
+      <ParticleSystem
+        Particle="MachineGunHit_Spark"
+		OnlyIfOnWater ="true" />
+    </NuggetList>
+  </FXList>
+  
+	<!-- 帝国机枪FXGroup Vet 地面特效 NOD_MACHINEGUN -->
+	<FXList id="FX_JapanAutoCannonHitGround_Vet">
+		<NuggetList>
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke">
+			</ParticleSystem>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitFlashVet"/>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitSpark"
+				OrientToObject = "true"/>
+			<ParticleSystem
+				Particle="FXJapanAutoCannonHitLightVet">
+			</ParticleSystem>      
+			<ParticleSystem
+				Particle="FX_JAP_ChopperMissileHitSmoke"
+				OnlyIfOnLand ="true" >
+			</ParticleSystem>
+			
+		<!-- Water FX -->
+      <ParticleSystem
+				Particle="MachineGunTorpedoHit_Flash"
+				OnlyIfOnWater ="true" />
+      <ParticleSystem
+				Particle="MachineGun_Hit_Water"
+				OnlyIfOnWater ="true" />
+      <ParticleSystem
+        Particle="Torpedo_Water_Ripple"
+		OnlyIfOnWater ="true" />
+      <ParticleSystem
+        Particle="MachineGun_Hit_Froth"
+		OnlyIfOnWater ="true" />
+      <ParticleSystem
+        Particle="MachineGunHit_Spark"
+		OnlyIfOnWater ="true" />
+		</NuggetList>
+	</FXList>
+	
+  <!-- 将军大型炮弹命中特效 -->
+  <FXList id="FX_JapanLargeArtilleryHit">
+    <NuggetList>
+      <ParticleSystem
+				Particle="FX_JapanLargeArtilleryHit_Fire05" />
+      <ParticleSystem
+				Particle="FX_LargeArtilleryHit_Ring01" />
+      <ParticleSystem
+				Particle="FX_LargeArtilleryHit_Fire02" />
+      <ParticleSystem
+				Particle="FX_LargeArtilleryHit_Embers" />
+      <ParticleSystem
+				Particle="SovietBuildingHitLight" />
+      <ParticleSystem
+				Particle="FX_LargeArtilleryHit_Debris"
+				OnlyIfOnLand ="true" />
+				
+      <!-- Water FX -->
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWake"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <ParticleSystem
+        Particle="SovietV4RocketExplosionWaterMist"
+        OnlyIfOnWater ="true">
+      </ParticleSystem>
+      <Sound Value="ALL_CenturyBomber_BombExplosion" />
+	  
+      <TerrainScorch
+				Type		= "TERRAIN_MAPPED"
+				Radius		= "25" >
+        <RandomRange Low="SCORCH_9"
+					High="SCORCH_16" />
+      </TerrainScorch>
+	  
+			<ViewShake 
+				Type = "STRONG" />
+    </NuggetList>
+  </FXList>
+</AssetDeclaration>

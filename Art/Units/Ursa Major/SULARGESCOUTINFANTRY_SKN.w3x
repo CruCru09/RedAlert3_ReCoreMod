@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<W3DContainer
+		id="SULARGESCOUTINFANTRY_SKN"
+		Hierarchy="SULARGESCOUTINFANTRY_SKL">
+		<SubObject
+			SubObjectID="OBBOX01"
+			BoneIndex="0">
+			<RenderObject>
+				<CollisionBox>SULARGESCOUTINFANTRY_SKN.OBBOX01</CollisionBox>
+			</RenderObject>
+		</SubObject>
+		<SubObject
+			SubObjectID="SOVIETSCOUTINFANTRY"
+			BoneIndex="0">
+			<RenderObject>
+				<Mesh>SULARGESCOUTINFANTRY_SKN.SOVIETSCOUTINFANTRY</Mesh>
+			</RenderObject>
+		</SubObject>
+	</W3DContainer>
+</AssetDeclaration>

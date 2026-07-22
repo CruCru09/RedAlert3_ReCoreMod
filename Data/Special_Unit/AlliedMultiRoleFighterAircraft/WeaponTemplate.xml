@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!-- 阿波罗战斗机 X型 导弹 -->
+	<WeaponTemplate
+		id="AlliedMultiRoleFighterAircraftMissile"
+		AttackRange="440.0"
+		WeaponSpeed="700"
+		AcceptableAimDelta="20d"
+		PreAttackType="PER_SHOT"
+		ClipSize="6"
+		AutoReloadsClip="RETURN_TO_BASE"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		FireSound="SOV_MigFighter_MissileFire"
+		FireFX="FX_SovietMigMissilesFire"
+		FireVeteranFX="FX_SovietMigMissilesFire_Vet"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY"
+		CanFireWhileMoving="true"
+		InstantLoadClipOnActivate="true"
+ 		>
+		<PreAttackDelay
+			MinSeconds="1.4s"
+			MaxSeconds="1.4s" />
+		<FiringDuration
+			MinSeconds="0.35s"
+			MaxSeconds="0.35s" />
+		<ClipReloadTime
+			MinSeconds="10s"
+			MaxSeconds="10s" />
+		<Nuggets>
+			<ProjectileNugget
+				WarheadTemplate="AlliedMultiRoleFighterAircraftMissileWarhead"
+				ProjectileTemplate="AlliedMultiRoleFighterAircraftMissileProjectile">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="SovietInterceptorAircraftMissileProjectile_Veteran"/>
+			</ProjectileNugget>
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+	
+		<!-- 阿波罗战斗机 X型 导弹弹头 -->
+	<WeaponTemplate
+		id="AlliedMultiRoleFighterAircraftMissileWarhead"
+		ProjectileCollidesWith="ENEMIES"
+		RadiusDamageAffects="ENEMIES NEUTRALS"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY">
+		<Nuggets>
+			<DamageNugget
+				id="DefaultDamageNugget"
+				Damage="90.0"
+				Radius="10"
+				DamageTaperOff="5.0"
+				DamageType="EXPLOSIVE"
+				DeathType="EXPLODED">
+			<DamageScalarDetails Scalar= "150%">
+					<Filter
+					Rule="NONE">
+						<IncludeThing>SovietBomberAircraft</IncludeThing>
+					</Filter>		
+			</DamageScalarDetails>
+			<DamageScalarDetails Scalar= "125%">
+					<Filter
+					Rule="NONE">
+						<IncludeThing>SovietFighterAircraft</IncludeThing>
+						<IncludeThing>JapanAntiInfantryVehicle</IncludeThing>
+						<IncludeThing>AlliedFighterAircraft</IncludeThing>
+					</Filter>		
+			</DamageScalarDetails>
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 阿波罗战斗机 X型 激光制导 -->
+    <WeaponTemplate
+		id="AlliedMultiRoleFighterAircraftTargetPainter"
+		AttackRange="440.0"
+		CanFireWhileMoving="true"
+		WeaponSpeed="999999.0"
+		RadiusDamageAffects="ENEMIES"
+		AcceptableAimDelta="20d"
+		ReAcquireDetailType="PER_CLIP"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT NOT_ATTRACTED_BY_MAGNETS"
+		RequiredAntiMask="ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY"
+		>
+		<FiringDuration
+			MinSeconds="1s"
+			MaxSeconds="1s" />
+		<Nuggets>
+			<!-- for visual display only -->
+			<ActivateLaserNugget
+				Lifetime="1.1s"
+				LaserId="1"/>
+
+      <!-- Normal Attribute Modifier -->
+      <AttributeModifierNugget
+				DamageFXType="ALLIED_PAINTER"
+				AttributeModifierName="AttributeMod_TargetPainted">
+        <ForbiddenUpgrade>Upgrade_AlliedHighTechnology</ForbiddenUpgrade>
+      </AttributeModifierNugget>
+			
+			<!-- Normal Weapon -->
+			<SpecialPowerNugget
+				SpecialPowerTemplate="SpecialPower_PaintTargetTrigger">
+				<ForbiddenUpgrade>Upgrade_AlliedHighTechnology</ForbiddenUpgrade>
+			</SpecialPowerNugget>
+
+      <!-- High Technology Attribute Modifier -->
+      <AttributeModifierNugget
+				DamageFXType="ALLIED_PAINTER"
+				AttributeModifierName="AttributeMod_TargetPainted_HighTechnology">
+        <RequiredUpgrade>Upgrade_AlliedHighTechnology</RequiredUpgrade>      
+    </AttributeModifierNugget>
+			<!-- High Technology Special power weapon -->
+			<SpecialPowerNugget
+				SpecialPowerTemplate="SpecialPower_PaintTargetTrigger_HighTechnology">
+				<RequiredUpgrade>Upgrade_AlliedHighTechnology</RequiredUpgrade>
+			</SpecialPowerNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 阿波罗战斗机 X型 鱼雷发射器 -->
+	<WeaponTemplate
+		id="AlliedMultiRoleFighterAircraftTorpedoLauncher"
+		AttackRange="250.0"
+		WeaponSpeed="250"
+		FireSound="ALL_ACVRiptide_TorpedoFire"
+		CanFireWhileMoving="true"
+		PreAttackType="PER_SHOT"
+		ClipSize="2"
+		AutoReloadsClip="RETURN_TO_BASE"
+		AcceptableAimDelta="20d"
+        Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		InstantLoadClipOnActivate="true"
+		RequiredAntiMask="ANTI_WATER ANTI_SUBMERGED ANTI_STRUCTURE"
+		ForbiddenAntiMask="ANTI_GROUND">
+		<FiringDuration
+			MinSeconds="0.45s"
+			MaxSeconds="0.45s" />
+		<ClipReloadTime
+			MinSeconds="6s"
+			MaxSeconds="6s" />
+		<Nuggets>
+			<ProjectileNugget
+				id="AlliedMultiRoleFighterAircraftLauncherProjectileNugget"
+				ProjectileTemplate="AlliedMultiRoleFighterAircraftTorpedoProjectile"
+				WarheadTemplate="AlliedMultiRoleFighterAircraftTorpedoWarhead">
+        		<VeterancyProjectiles
+          			VeterancyLevel="HEROIC"
+          			ProjectileTemplate="AlliedMultiRoleFighterAircraftTorpedoProjectile"/>
+      		</ProjectileNugget>
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+	
+	<!-- 阿波罗战斗机 X型 鱼雷弹头 -->
+	<WeaponTemplate
+		id="AlliedMultiRoleFighterAircraftTorpedoWarhead"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_WATER ANTI_SUBMERGED ANTI_STRUCTURE"
+        Flags="NOT_ATTRACTED_BY_MAGNETS" >
+		<Nuggets>
+			<DamageNugget
+				Damage="220.0"
+				Radius="15.0" 
+				DamageType="CONCUSSIVE"
+				DeathType="EXPLODED" />
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

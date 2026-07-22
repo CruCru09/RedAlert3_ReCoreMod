@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<WeaponTemplate
+		id="ScatterableWeapon">
+		<ScatterRadiusVsType
+			Radius="70.0"
+			RequiredModelConditions="SHRINK_EFFECT">
+			<Filter
+				Rule="ANY"
+				Include="INFANTRY AIRCRAFT VEHICLE HUGE_VEHICLE" />
+		</ScatterRadiusVsType>
+	</WeaponTemplate>
+	
+		<!-- 将军战舰 主炮武器 -->
+	<WeaponTemplate
+		id="JapanAntiStructureShipWeapon"
+		AttackRange="750.0"
+		MinimumAttackRange="200"
+		WeaponSpeed="750"
+		ScatterRadius="60"		
+		FireSound="JAP_ShogunBattleship_WeaponFire"
+		FireFX="FX_HeavyConnonFire"
+		FireVeteranFX="FX_HeavyConnonFire"
+		RadiusDamageAffects="ENEMIES"
+		CanFireWhileMoving="true"
+		ClipSize="3"
+		ReAcquireDetailType="PRE_FIRE"
+		Flags="RELOAD_WHEN_ATTACK_STOPS FORCE_EMPTY_ENTIRE_CLIP"
+		ShotsPerBarrel="1"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		WeaponRecoil="1d"
+		AcceptableAimDelta="1d"
+		RevealShroudOnFire="true">
+		<FiringDuration
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<ClipReloadTime
+			MinSeconds="7.0s"
+			MaxSeconds="8.0s"
+		/>
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="JapanAntiStructureShipWeaponProjectile"
+				WarheadTemplate="JapanAntiStructureShipWeaponWarhead">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="JapanAntiStructureShipWeaponProjectileVeteran"/>
+			</ProjectileNugget>
+			<SuppressionNugget
+				Radius="100.0"
+				Suppression="100"
+				DurationSeconds="5s" 
+			/>
+		</Nuggets>
+	</WeaponTemplate>
+
+		<!-- 将军战舰 主炮武器 抛射体 -->
+	<WeaponTemplate
+		id="JapanAntiStructureShipWeaponWarhead"
+		ProjectileCollidesWith = "ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_STRUCTURE ANTI_WATER ANTI_GROUND"
+		Flags="NOT_ATTRACTED_BY_MAGNETS">
+		<Nuggets>
+			<DamageNugget
+				Damage="110.0"
+				Radius="40.0"
+				DamageTaperOff="0.0"
+				DamageType="EXPLOSIVE"
+				DamageFXType="JAPAN_CANNON"
+				DeathType="NORMAL"> 
+			<DamageScalarDetails Scalar= "50%">
+					<Filter
+						Rule="ALL"
+						Relationship="ALLIES" />
+			</DamageScalarDetails>	
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+		<!-- 将军战舰 主炮武器 Upgrade -->
+	<WeaponTemplate
+		id="JapanAntiStructureShipWeapon_Upgrade"
+		AttackRange="750.0"
+		MinimumAttackRange="200"
+		WeaponSpeed="750"
+		ScatterRadius="60"		
+		FireSound="JAP_ShogunBattleship_WeaponFire"
+		FireFX="FX_JapanAntiStructureGunFire"
+		FireVeteranFX="FX_JapanAntiStructureGunFire_Vet"
+		RadiusDamageAffects="ENEMIES"
+		CanFireWhileMoving="true"
+		ClipSize="3"
+		ReAcquireDetailType="PRE_FIRE"
+		Flags="RELOAD_WHEN_ATTACK_STOPS FORCE_EMPTY_ENTIRE_CLIP"
+		ShotsPerBarrel="1"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		WeaponRecoil="1d"
+		AcceptableAimDelta="1d"
+		RevealShroudOnFire="true">
+		<FiringDuration
+			MinSeconds="0.25s"
+			MaxSeconds="0.25s" />
+		<ClipReloadTime
+			MinSeconds="8.0s"
+			MaxSeconds="9.0s"
+		/>
+		<Nuggets>
+			<ProjectileNugget
+				ProjectileTemplate="JapanAntiStructureShipWeaponProjectile_Upgrade"
+				WarheadTemplate="JapanAntiStructureShipWeaponUpgradeWarhead">
+				<VeterancyProjectiles
+					VeterancyLevel="HEROIC"
+					ProjectileTemplate="JapanAntiStructureShipWeaponProjectile_UpgradeVeteran"/>
+			</ProjectileNugget>
+			<SuppressionNugget
+				Radius="100.0"
+				Suppression="100"
+				DurationSeconds="5s" 
+			/>
+		</Nuggets>
+	</WeaponTemplate>
+	
+		<!-- 将军战舰 主炮武器 抛射体 Upgrade -->
+	<WeaponTemplate
+		id="JapanAntiStructureShipWeaponUpgradeWarhead"
+		ProjectileCollidesWith = "ALLIES ENEMIES NEUTRAL STRUCTURES WALLS"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_STRUCTURE ANTI_WATER ANTI_GROUND"
+		Flags="NOT_ATTRACTED_BY_MAGNETS">
+		<Nuggets>
+			<DamageNugget
+				Damage="140.0"
+				Radius="50.0"
+				DamageTaperOff="0.0"
+				DamageType="EXPLOSIVE"
+				DamageFXType="JAPAN_CANNON"
+				DeathType="NORMAL"> 
+			<DamageScalarDetails Scalar= "50%">
+					<Filter
+						Rule="ALL"
+						Relationship="ALLIES" />
+			</DamageScalarDetails>	
+		</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+		<!-- 将军战舰 机枪武器 -->
+	<WeaponTemplate
+		id="JapanAntiStructureShipGunGround"
+		AttackRange="300.0"
+		ScatterRadius="5"
+		WeaponSpeed="999999.0"
+		FireSound="JAP_DefenderVX_WeaponFireLand"
+		FireFX="FX_JapanAutoCannonMuzzleFlashNew"
+		FireVeteranFX="FX_JapanAutoCannonMuzzleFlashNew"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="12"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_WATER ANTI_GROUND ANTI_STRUCTURE"
+		CanFireWhileMoving="true"
+		ReAcquireDetailType="PER_CLIP"	
+		>
+    <FiringDuration
+			MinSeconds="0.13s"
+			MaxSeconds="0.13s" />
+    <ClipReloadTime
+			MinSeconds="2.1s"
+			MaxSeconds="2.1s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="2.0"
+				Radius="0.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="AUTO_CANNON"
+				DamageFXType="NOD_MACHINEGUN"
+				DeathType="NORMAL">
+			<DamageScalarDetails Scalar= "50%">
+					<Filter
+						Rule="NONE"
+						Include="INFANTRY" />
+				</DamageScalarDetails>
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+		<!-- 将军战舰 机枪武器Air 对空 -->
+	<WeaponTemplate
+		id="JapanAntiStructureShipGunAir"
+		AttackRange="280.0"
+		ScatterRadius="5"
+		WeaponSpeed="999999.0"
+		FireSound="JAP_DefenderVX_WeaponFireLand"
+		FireFX="FX_JapanAutoCannonMuzzleFlashNew"
+		FireVeteranFX="FX_JapanAutoCannonMuzzleFlashNew"
+		RadiusDamageAffects="ENEMIES"
+		ClipSize="12"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		RequiredAntiMask="ANTI_AIRBORNE_INFANTRY ANTI_AIRBORNE_VEHICLE"
+		CanFireWhileMoving="true"
+		ReAcquireDetailType="PER_CLIP"	
+		>
+    <FiringDuration
+			MinSeconds="0.13s"
+			MaxSeconds="0.13s" />
+    <ClipReloadTime
+			MinSeconds="2.1s"
+			MaxSeconds="2.1s" />
+		<Nuggets>
+			<DamageNugget
+				Damage="2.0"
+				Radius="0.0"
+				DelayTimeSeconds="0.0s"
+				DamageType="AUTO_CANNON"
+				DamageFXType="JAPAN_AUTOCANNON"
+				DeathType="NORMAL">
+			<DamageScalarDetails Scalar= "50%">
+					<Filter
+						Rule="NONE"
+						Include="INFANTRY" />
+				</DamageScalarDetails>
+			</DamageNugget>
+		</Nuggets>
+	</WeaponTemplate>
+	
+		<!-- 将军战舰 副炮武器 -->
+	<WeaponTemplate
+		id="JapanAntiStructureShipCannon"
+		inheritFrom="ScatterableWeapon"
+		AttackRange="600.0"
+		MinimumAttackRange="80"
+		WeaponSpeed="1000"
+		WeaponRecoil="1d"
+		ClipSize="1"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="true"
+		ReAcquireDetailType="PRE_FIRE"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		FireSound="JAP_Tsunami_CannonFire"
+		FireFX="FX_ConnonFire"
+		FireVeteranFX="FX_ConnonFire"		
+ 		>
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="2.25s"
+			MaxSeconds="2.25s" />
+		<Nuggets>
+			<ProjectileNugget
+				WarheadTemplate="JapanAntiStructureShipCannonWarhead"
+				ProjectileTemplate="JapanAntiStructureShipCannonProjectile">
+                <VeterancyProjectiles
+                    VeterancyLevel="HEROIC"
+                    ProjectileTemplate="JapanAntiStructureShipCannonProjectile_Veteran"/>
+            </ProjectileNugget>
+            <!--DamageNugget
+				Damage="20.0"
+				DamageType="CANNON"
+				DeathType="EXPLODED" />
+            <SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="3s" /-->
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+	
+		<!-- 将军战舰 副炮武器 弹头 -->
+	<WeaponTemplate
+		id="JapanAntiStructureShipCannonWarhead"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+        Flags="NOT_ATTRACTED_BY_MAGNETS" 
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
+		<Nuggets>
+			<DamageNugget
+				Damage="50.0"
+				DamageType="CANNON"
+				DeathType="EXPLODED" />
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+	
+		<!-- 将军战舰 副炮武器 Upgrade -->
+	<WeaponTemplate
+		id="JapanAntiStructureShipCannon_Upgrade"
+		inheritFrom="ScatterableWeapon"
+		AttackRange="600.0"
+		MinimumAttackRange="80"
+		WeaponSpeed="1000"
+		WeaponRecoil="1d"
+		ClipSize="1"
+		AutoReloadsClip="AUTO"
+		Flags="ATTACK_NEEDS_LINE_OF_SIGHT"
+		CanFireWhileMoving="true"
+		ReAcquireDetailType="PRE_FIRE"
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER"
+		FireSound="JAP_Tsunami_CannonFire"
+		FireFX="FX_JapanTankGun"
+		FireVeteranFX="FX_JapanTankGunHeroic"		
+ 		>
+		<FiringDuration
+			MinSeconds="0.1s"
+			MaxSeconds="0.1s" />
+		<ClipReloadTime
+			MinSeconds="2.25s"
+			MaxSeconds="2.25s" />
+		<Nuggets>
+			<ProjectileNugget
+				WarheadTemplate="JapanAntiStructureShipCannon_UpgradeWarhead"
+				ProjectileTemplate="JapanAntiStructureShipCannon_UpgradeProjectile">
+                <VeterancyProjectiles
+                    VeterancyLevel="HEROIC"
+                    ProjectileTemplate="JapanAntiStructureShipCannon_UpgradeProjectile_Veteran"/>
+            </ProjectileNugget>
+            <!--DamageNugget
+				Damage="20.0"
+				DamageType="CANNON"
+				DamageFXType="JAPAN_CANNON"
+				DeathType="EXPLODED" />
+            <SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="3s" /-->
+			<InformTargetNugget />
+		</Nuggets>
+	</WeaponTemplate>
+	
+		<!-- 将军战舰 副炮武器 弹头 Upgrade -->
+	<WeaponTemplate
+		id="JapanAntiStructureShipCannon_UpgradeWarhead"
+		RadiusDamageAffects="ALLIES ENEMIES NEUTRALS"
+        Flags="NOT_ATTRACTED_BY_MAGNETS" 
+		RequiredAntiMask="ANTI_GROUND ANTI_STRUCTURE ANTI_WATER">
+		<Nuggets>
+			<DamageNugget
+				Damage="60.0"
+				DamageType="CANNON"
+				DamageFXType="JAPAN_CANNON"
+				DeathType="EXPLODED" />
+			<SuppressionNugget
+				Radius="20.0"
+				Suppression="10"
+				DurationSeconds="3s" />
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

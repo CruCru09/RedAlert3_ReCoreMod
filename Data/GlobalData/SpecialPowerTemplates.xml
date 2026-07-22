@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<Include
+			type="all"
+			source="DATA:GlobalData/GlobalDefines.xml" />
+	</Includes>
+	<!-- 时空裂缝 -->
+	<SpecialPowerTemplate
+		id="SpecialPowerChrono_Base"
+		TargetType="LOCATION" 		
+		Flags="IS_PLAYER_POWER WATER_OK NEEDS_OBJECT_FILTER NOT_IN_NANOSWARM">
+		<ObjectFilter
+				Rule="ANY"
+				Include="INFANTRY VEHICLE TIME_BOMB"				
+				StatusBitFlagsExclude="AIRBORNE_TARGET NOT_IN_WORLD">
+			<IncludeThing>AlliedTimeBombLvl1</IncludeThing>
+			<IncludeThing>AlliedTimeBombLvl2</IncludeThing>
+			<IncludeThing>AlliedTimeBombLvl3</IncludeThing>
+		</ObjectFilter>
+	</SpecialPowerTemplate>
+	
+	<SpecialPowerTemplate
+		id="SpecialPowerChronoRift_Base"
+		inheritFrom="SpecialPowerChrono_Base"
+		ReloadTime="120s"
+		EvaEventToPlayWhenSelectingTarget="SelectSpecialPowerTarget"
+		Flags="-NEEDS_OBJECT_FILTER">
+		<ObjectFilter
+			Rule="ANY"
+			Include="INFANTRY VEHICLE STRUCTURE PROJECTILE TIME_BOMB"
+			Exclude="ORE_NODE"
+			StatusBitFlagsExclude="AIRBORNE_TARGET UNDER_IRON_CURTAIN IN_NANOHIVE NOT_IN_WORLD">
+			<IncludeThing>AlliedTimeBombLvl1</IncludeThing>
+			<IncludeThing>AlliedTimeBombLvl2</IncludeThing>
+			<IncludeThing>AlliedTimeBombLvl3</IncludeThing>
+			<ExcludeThing>NanoSwarmHiveEffect</ExcludeThing>
+		</ObjectFilter>
+		<GameDependency
+			id="Allied_ChronoRift_GameDependency">
+			<RequiredObject>AlliedConstructionYard</RequiredObject>
+		</GameDependency>
+	</SpecialPowerTemplate>
+	
+	<SpecialPowerTemplate
+		id="SpecialPowerChronoRiftSelectLvl1"
+		RadiusCursorRadius="100"
+		inheritFrom="SpecialPowerChronoRift_Base"
+		RequiredPlayerTech="PlayerTech_Allied_ChronoRift_Rank1">		
+		<ForbiddenPlayerTech>PlayerTech_Allied_ChronoRift_Rank2</ForbiddenPlayerTech>
+		<ForbiddenPlayerTech>PlayerTech_Allied_ChronoRift_Rank3</ForbiddenPlayerTech>		
+	</SpecialPowerTemplate>
+	<SpecialPowerTemplate
+		id="SpecialPowerChronoRiftTeleportLvl1"
+		RadiusCursorRadius="100"
+		inheritFrom="SpecialPowerChronoRift_Base"
+		RequiredPlayerTech="PlayerTech_Allied_ChronoRift_Rank1">		
+		<ForbiddenPlayerTech>PlayerTech_Allied_ChronoRift_Rank2</ForbiddenPlayerTech>
+		<ForbiddenPlayerTech>PlayerTech_Allied_ChronoRift_Rank3</ForbiddenPlayerTech>		
+	</SpecialPowerTemplate>
+
+	<SpecialPowerTemplate
+		id="SpecialPowerChronoRiftSelectLvl2"
+		RadiusCursorRadius="150"
+		inheritFrom="SpecialPowerChronoRift_Base"
+		RequiredPlayerTech="PlayerTech_Allied_ChronoRift_Rank2">		
+		<ForbiddenPlayerTech>PlayerTech_Allied_ChronoRift_Rank3</ForbiddenPlayerTech>		
+	</SpecialPowerTemplate>
+	<SpecialPowerTemplate
+		id="SpecialPowerChronoRiftTeleportLvl2"
+		RadiusCursorRadius="150"
+		inheritFrom="SpecialPowerChronoRift_Base"
+		RequiredPlayerTech="PlayerTech_Allied_ChronoRift_Rank2">		
+		<ForbiddenPlayerTech>PlayerTech_Allied_ChronoRift_Rank3</ForbiddenPlayerTech>		
+	</SpecialPowerTemplate>
+
+	<SpecialPowerTemplate
+		id="SpecialPowerChronoRiftSelectLvl3"
+		RadiusCursorRadius="250"
+		inheritFrom="SpecialPowerChronoRift_Base"
+		RequiredPlayerTech="PlayerTech_Allied_ChronoRift_Rank3">		
+	</SpecialPowerTemplate>
+
+	<SpecialPowerTemplate
+		id="SpecialPowerChronoRiftTeleportLvl3"
+		RadiusCursorRadius="250"
+		inheritFrom="SpecialPowerChronoRift_Base"
+		RequiredPlayerTech="PlayerTech_Allied_ChronoRift_Rank3">		
+	</SpecialPowerTemplate>
+</AssetDeclaration>

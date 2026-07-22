@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- There is no guarantee that the extracted animation is correct! - Bibber -->
+	<W3DAnimation id="FXHEALINGAURA" Hierarchy="FXHEALINGAURA" NumFrames="51" FrameRate="30">
+		<Channels>
+			<ChannelScalar Pivot="1" Type="Visibility" FirstFrame="0">
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.000000</Frame>
+				<Frame>0.011955</Frame>
+				<Frame>0.045521</Frame>
+				<Frame>0.094533</Frame>
+				<Frame>0.158625</Frame>
+				<Frame>0.234028</Frame>
+				<Frame>0.316217</Frame>
+				<Frame>0.404438</Frame>
+				<Frame>0.493413</Frame>
+				<Frame>0.580881</Frame>
+				<Frame>0.663824</Frame>
+				<Frame>0.738472</Frame>
+				<Frame>0.801811</Frame>
+				<Frame>0.851576</Frame>
+				<Frame>0.883999</Frame>
+				<Frame>0.895310</Frame>
+				<Frame>0.895310</Frame>
+				<Frame>0.895310</Frame>
+				<Frame>0.895310</Frame>
+				<Frame>0.898392</Frame>
+				<Frame>0.898418</Frame>
+			</ChannelScalar>
+		</Channels>
+	</W3DAnimation>
+</AssetDeclaration>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+		<!-- 火炮开火音效 -->
+	<AudioFile id="ArtilleryFire01" File="ArtilleryFire01.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	<AudioFile id="ArtilleryFire02" File="ArtilleryFire02.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	<AudioFile id="ArtilleryFire03" File="ArtilleryFire03.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	<AudioFile id="ArtilleryFire04" File="ArtilleryFire04.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	
+		<!-- 炮弹击中音效 -->
+	<AudioFile id="105mmShell_HitA_MS" File="105mmShell_HitA_MS.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	<AudioFile id="105mmShell_HitB" File="105mmShell_HitB.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	<AudioFile id="105mmShell_HitC" File="105mmShell_HitC.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	
+		<!-- 火炮炮弹爆炸 -->
+	<AudioFile id="ArtilleryExplosion01" File="ArtilleryExplosion01.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	<AudioFile id="ArtilleryExplosion02" File="ArtilleryExplosion02.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	
+		<!-- 炮弹击中建筑 -->
+	<AudioFile id="Shell_Explosion01" File="Shell_Explosion01.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	
+		<!-- 坦克爆炸 A -->
+	<AudioFile id="TankExplosion_A" File="TankExplosion_A.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	
+		<!-- 炮弹击中地面 -->
+	<AudioFile id="ShellsHitGround01" File="ShellsHitGround01.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	<AudioFile id="ShellsHitGround02" File="ShellsHitGround02.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	<AudioFile id="ShellsHitGround03" File="ShellsHitGround03.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	
+		<!-- 雷达锁定Beep -->
+	<AudioFile id="RadarLockBeep" File="RadarLockBeep.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	
+		<!-- 183口径开炮音效 -->
+	<AudioFile id="183CaliberFire" File="183CaliberFire.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	
+		<!-- 中口径开炮音效 -->
+	<AudioFile id="MediumCaliberFire" File="MediumCaliberFire.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	
+		<!-- 坦克引擎怠速音效 -->
+	<AudioFile id="TankEngineIdle" File="TankEngineIdle.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	
+		<!-- 坦克移动引擎音效 -->
+	<AudioFile id="TankEngineMoveLoop" File="TankEngineMoveLoop.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	
+		<!-- 飞机引擎音效 -->
+	<AudioFile id="FighterEngineLoop" File="FighterEngineLoop.wav" GUIPreset="Default" PCCompression="XAS" IsStreamedOnPC="false" />
+	
+</AssetDeclaration>

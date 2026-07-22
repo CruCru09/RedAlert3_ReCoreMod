@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<Includes>
+		<!-- 双刃直升机 GameObject -->
+		<Include type="all" source="SovietAntiGroundAircraft.xml" />
+		
+		<!-- 双刃直升机 抛射体SKN -->
+		<Include type="all" source="Art/SovietAntiGroundAircraftLightProjectile.w3x" />
+		
+		<!-- 双刃直升机 抛射体 -->
+		<Include type="all" source="SovietAntiGroundAircraftWeaponProjectile.xml" />
+		
+		<!-- 双刃直升机 武器 -->
+		<Include type="all" source="WeaponTemplate.xml" />
+	</Includes>
+</AssetDeclaration>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Tags></Tags>
+	<Includes>
+		<Include type="all" source="DATA:GlobalData/GlobalDefines.xml" /> 
+		<!-- Base Object -->
+		<Include type="instance" source="DATA:BaseObjects/BaseVehicle.xml" />
+	</Includes>
+	<GameObject
+		id="ReCore_Bus01"
+		inheritFrom="BaseVehicle"
+		SelectPortrait="Portrait_PresidentLimo"
+		ButtonImage="Button_PresidentLimo"
+		Side="Civilian"
+		BuildTime="10"
+		CommandSet="AlliedAntiStructureVehicleCommandSet"
+		KindOf="SELECTABLE CAN_ATTACK CAN_CAST_REFLECTIONS SCORE VEHICLE CAN_BE_FAVORITE_UNIT"
+		EditorSorting="DESTRUCTIBLE_PROPS"
+		Browser="REGION Mount_Rushmore_MR DESTRUCTIBLE_PROPS"
+		EditorName="ReCore_Bus01"
+		Description="DESC:ReCore_Bus01"
+		TypeDescription="TYPE:ReCore_Bus01">
+		<DisplayName
+			xai:joinAction="Replace" xmlns:xai="uri:ea.com:eala:asset:instance">Name:ReCore_Bus01</DisplayName>
+		<ObjectResourceInfo>
+			<BuildCost Account="=$ACCOUNT_ORE" Amount="600"/>
+		</ObjectResourceInfo>
+		<ArmorSet
+			Armor="Civilian_Vehicle"
+			DamageFX="VehicleDamageFX" />
+		<LocomotorSet
+			Locomotor="CivilianBusLocomotor"
+			Condition="NORMAL"
+			Speed="80.0" />
+		<SkirmishAIInformation
+			UnitBuilderStandardCombatUnit="false" />
+		<Draws>
+			<TruckDraw
+				id="ModuleTag_Draw"
+				LeftFrontTireBone="WheelLeftA"
+				RightFrontTireBone="WheelRightA"
+				LeftRearTireBone="WheelLeftB"
+				RightRearTireBone="WheelRightB"
+				TireRotationMultiplier="0.25"
+				TireRotationMultiplierFront="0.25"
+				OkToChangeModelColor="true"
+				InitialRecoilSpeed="0.1"
+				MaxRecoilDistance="0.1"
+				RecoilDamping="2.0"
+				RecoilSettleSpeed="1.0">
+				
+					<TreadTerrainParticles>DefaultTankTerrainParticleMapping</TreadTerrainParticles>
+				
+			<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+				<Model
+					Name="Bus01_SKN" />
+			</ModelConditionState>
+			
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="REALLYDAMAGED">
+					<Model
+						Name="Bus01_SKN" />
+					<Texture
+						Original="Bus"
+						New="Bus_Col" />
+					<ParticleSysBone
+						BoneName="Bone_Damage_01"
+						FXParticleSystemTemplate="VehicleDamageSmoke"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="Bone_Damage_01"
+						FXParticleSystemTemplate="VehicleDamageFire"
+						FollowBone="true" />
+					<ParticleSysBone
+						BoneName="Bone_Damage_01"
+						FXParticleSystemTemplate="VehicleDamageFire02"
+						FollowBone="true" />
+				</ModelConditionState>
+			</TruckDraw>
+			
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_HeadLightL"
+				AttachToBoneInAnotherModule="HeadLightA"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="" />
+				</ModelConditionState>
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="NIGHT">
+					<Model
+						Name="EX_Headlights" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+			
+			<ScriptedModelDraw
+				id="ModuleTag_Draw_HeadLightR"
+				AttachToBoneInAnotherModule="HeadLightB"
+				OkToChangeModelColor="true">
+				<ModelConditionState
+					ParseCondStateType="PARSE_DEFAULT">
+					<Model
+						Name="" />
+				</ModelConditionState>
+				<ModelConditionState
+					ParseCondStateType="PARSE_NORMAL"
+					ConditionsYes="NIGHT">
+					<Model
+						Name="EX_Headlights" />
+				</ModelConditionState>
+			</ScriptedModelDraw>
+		</Draws>
+		
+		<Behaviors>
+			<Physics
+				id="ModuleTag_Physics" />
+			<CreateObjectDie
+				id="ModuleTag_CreateObjectDie"
+				CreationList="ReCore_Bus01_Collapse_Die_OCL">
+				<DieMuxData
+					DeathTypes="ALL"/>
+			</CreateObjectDie>
+			<DestroyDie
+				id="ModuleTag_Die">
+				<DieMuxData
+					DeathTypes="ALL" />
+			</DestroyDie>
+			<FXListBehavior
+				id="ModuleTag_FXList">
+				<DieMuxData
+					DeathTypes="ALL" />
+				<Event
+					Index="onDeath"
+					FX="FX_AlliedChieftanDie" />
+			</FXListBehavior>
+			
+		</Behaviors>
+		<AI>
+			<AIUpdate
+				id="ModuleTag_AI"
+				AutoAcquireEnemiesWhenIdle="YES"
+				StateMachine="UnitAIStateMachine">
+				<UnitAITargetChooserData
+					CanPickDynamicTargets="false" />
+			</AIUpdate>
+		</AI>
+		<Body>
+			<ActiveBody
+				id="ModuleTag_Body"
+				MaxHealth="400" />
+		</Body>
+		
+    <Geometry
+	IsSmall="false">
+<Shape 
+	Type= "BOX"
+	MajorRadius = "35.90042"
+	MinorRadius = "15.1331"
+	Height = "15.49735" >
+	<Offset
+			x="-0.013123"
+			y="0.000000"
+			z="0.0" />
+</Shape>
+    </Geometry>
+	
+		<VisionInfo
+			VisionRange="105"
+			ShroudClearingRange="=$STANDARD_SHROUD_CLEAR" />
+		<CrusherInfo
+			id="id_CrusherInfo"
+			CrushEqualLevelProps="true"
+			CrusherLevel="0"
+			CrushableLevel="20" />
+	</GameObject>
+	
+			
+	<ObjectCreationList
+		id="ReCore_Bus01_Collapse_Die_OCL">
+		<CreateObject
+			Options="IGNORE_ALL_OBJECTS"
+			Disposition="LIKE_EXISTING RANDOM_FORCE"
+			Count="1"
+			MinForceMagnitude="1.0"
+			MaxForceMagnitude="2.0"
+			MinForcePitch="90d"
+			MaxForcePitch="75d">
+			<CreateObject>ReCore_Bus01_Collapse</CreateObject>
+		</CreateObject>
+	</ObjectCreationList>
+</AssetDeclaration>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<!-- 后坐力附加武器 -->
+	<WeaponTemplate
+		id="RecoilAttachWeapon"
+		AttackRange="10.0"
+		ChaseWeapon="true"
+		WeaponSpeed="999999.0"
+		FireFX=""
+		FireVeteranFX=""
+		ReAcquireDetailType="PRE_FIRE"
+		ClipSize="1"
+		AcceptableAimDelta="10d"
+		Flags="NOT_ATTRACTED_BY_MAGNETS"
+		CanFireWhileMoving="true"
+		RadiusDamageAffects="ENEMIES NEUTRALS"
+		RequiredAntiMask="ANTI_GROUND ANTI_WATER"
+		ForbiddenAntiMask="ANTI_STRUCTURE ANTI_SUBMERGED ANTI_AIRBORNE_VEHICLE ANTI_AIRBORNE_INFANTRY">
+		<Nuggets>
+				<AttachNugget
+					AttachModuleId="ModuleTag_AttachUpdate"
+					ForbiddenTargetObjectStatus="AIRBORNE_TARGET VEHICLE_ATTACHED SPECIAL_ARMOR_ACTIVE UNDER_IRON_CURTAIN"
+					Radius="10">
+				<SpecialObjectFilter
+					Rule="ANY"
+					Include="VEHICLE"
+					Exclude="INFANTRY STRUCTURE"
+					Relationship="ENEMIES NEUTRAL">
+					<ExcludeThing>SovietScoutVehicle</ExcludeThing>
+				</SpecialObjectFilter>
+				</AttachNugget>
+		</Nuggets>
+	</WeaponTemplate>
+</AssetDeclaration>

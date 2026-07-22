@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Includes>
+		<Include type="all" source="AlliedOutPost.xml" />
+		<Include type="all" source="AlliedWarFactory.xml" />
+		<Include type="all" source="JapanBarracks.xml" />
+		<Include type="all" source="JapanNavalYard.xml" />
+		<Include type="all" source="JapanNavalYardRepairDrone.xml" />
+		<Include type="all" source="JapanWarFactory.xml" />
+      </Includes>
+</AssetDeclaration>
